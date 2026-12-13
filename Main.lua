@@ -1,1 +1,2232 @@
-local _lc=(function(v0,v1,v2,v3)local v4={}return function(v5)local v6=v4[v5]if v6==nil then local v7=v3[v5]local v8={}for v9=1,#v7[1] do v8[v9]=v1((v0(v7[1],v9)-v7[2]-v9*v7[3])%256)end v6=v2(v8)v4[v5]=v6 end return v6 end end)(string.byte,string.char,table.concat,{{"\252\237\183\164\101\071\029",215,213},{"\079\177\254\065\147\218\021\097\173",174,74},{"\033\017\215\137\104\066\019\211\154\105",2,205},{"\180\245\010\058\052\124\161\201\235\237\034\082\121\143\172\209",60,35},{"\094\091\044\249\173\144\110\067\007\210\165",69,209},{"\116\068\237\185\089\026\163\133\045",112,180},{"\020\002\170\109\041\051\201\016\001\201\123",26,185},{"\208\140\110\035\001\205\139\102\039\238\144\081\029\235\182\139\079\033\236\184\130\079\022\232\179\124\075\024",146,204},{"\252\049\064\106\141\156\218\241\242\058",155,32},{"\118",218,61},{"\255\176\115\033\203\057\036\220\135\053",241,175},{"\024\193\144\050\253\182\097\041\215\139\026\200\129\060\244\180\105\035\224\153\080\010\191\122",237,185},{"\242\160\116\027\235\169\089\038\217\146\038\217\151\087\020\217\146\081\015\206\142\079\009\203",194,190},{"\194\042\184\025\163\027\133\012\121\236\058\167\031\153\016\143\003\124\249\109\224\091\208\081",216,120},{"\203\138\111\039\008\215\152\118\058\004\169\109\060\013\219\177\123\075\027\233\185\139\084\035",138,207},{"\244\040\130\175\005\073\127\210\011\074\100\157\225\039\106\181\244\057\126\193\006\075\143\213",62,68},{"\043\101\122\166\112\176\248\011\043\081",186,30},{"\204\199\180\133\108\006\010\022\237\209\187",154,226},{"\062\213\107\238\098\160\074\242\106\255\130",110,131},{"\034\005\199\144",20,198},{"\074\153\207\008\076\099\176\233\030\100",192,56},{"\089",217,59},{"\051\242\143\036",71,158},{"\073\103",215,44},{"\244\081\194\060\165",16,112},{"\125\102\032\224\160\030",125,189},{"\122\146\049\057\136\214\102\126\205\026\185\193\020\094\253\005\084\162\050\074\153\230\133\141\224\042\201\209\032\110\254\022\101\178\081\089\164",203,81},{"\165\093\255\157\087\245\164\076",150,169},{"\063\020\173\209\139\035\253\255",18,210},{"\039\115\191\005\100\166\249",120,75},{"\204\173\091\252\160",249,165},{"\039\013\190\107\049\235\158\082\249\207\136\070\219\165\111\042",38,185},{"\068\131\146\111\168\181\143\153\160",16,12},{"\219",184,197},{"\054\215\111\008\159\067\026\190\085\239\064",115,155},{"\241\207\152\093",198,202},{"\095\080\064\020\245\223\153\168\125",43,225},{"\070\108\076\071\059\027\001\211\226\199",20,241},{"\226\023\015\036\037",147,9},{"\162\050\200\144\047\199\090\003",177,156},{"\007\148\055\241\136\030\179\070",25,153},{"\022\209\092\249\142\012\184\080\234\136",54,151},{"\133\207\027\080\097\175\233\037\101",248,57},{"\239\164\040\189\084\235\118\193\156\051\203\078\237\115\000\148\040\131\021\167",17,146},{"\242\241\238\228\237\237\229\199\200",182,246},{"\183\208\231\243\032\053\064\083",97,16},{"\098\254\164\119\014\185\102\010\187\105",101,168},{"\104\075\029\213\187\155\151\091\061\012\214\195",78,213},{"\174\219\220\216\221\238",100,4},{"\159\177\161\150\079\097\071\064\051\243\009\243\216\198\192",107,237},{"\231\222\176\137",205,214},{"\206\037",55,79},{"\057\132\154\172\215\246\014\039",211,30},{"\176\119\027\194\108\015\179\090\012",194,166},{"\095\023\173\072\167\095\235\138\035",133,147},{"\064\067\000\216\169\102\041\216\198\166\121\061\022\236",49,206},{"\174\089\234\076\251\156",202,144},{"\226\086\204\043\092\242\084\183\021\119",43,99},{"\070\086\079\062\054\038\043\010\219\001\239",5,244},{"\066\134\064",186,166},{"\044\000\174\093\250\130\095\004",62,171},{"\147",224,91},{"\217\051\129\204",70,70},{"\233\108\230\088\180\047\166",35,112},{"\192\249\047\086\114\158\190\241",70,39},{"\033\167\009\026\171\031\128\215\062\162",130,94},{"\211\098\222\080\210\081\118\067\169\051\161\024\160\014\140\254\048\234\112\223\020\213\079\211\058\192\066\099\031\164\028\141\009\128\007\125\229\113\223\094\214",7,121},{"\024\247\193\121\071\247\195",16,193},{"\086\062\011\188\131\083\018\199\168\102\044\247\182",67,198},{"\249\129\008\125\242\106\223\092\205\036\200\047\179\035",46,120},{"\008\032\075\128\167\203\244\029\058",143,36},{"\054\017\251\255\240\216\151\147\146\111\092\066",250,231},{"\203\096\001\181\077\246\152",213,163},{"\116\075\237\245\200\151\017\203\216\163\108\058\169\178\125\060\014\218\089\019\026\237\169\043\022\234\173\067\082\029\219\170",123,198},{"\146\130\058\016\211\145\114",122,201},{"\214\038\095\163\215\033\010\135\208\002\250\123\182\247\062\103\164\234\031\022\157\211\035\072\139\204\254\073",70,60},{"\086\059\243\164\096\023\220",90,185},{"\051\091\123\073\144\165\184\215\240\252\021\212\055\076\092\102\124\146\158\191\127\211\243\252\203\031\070\088\102\042\137\159\164\186",208,19},{"\155\122\052\232\168\104\030\233",142,189},{"\086\180\230\044\094\149\213\017\066\135",218,57},{"\176\169\160\117\103\076\220\019\231\218\181\160\136\024\081\048\008\233\224\181\167\056\093\078\040\200\242\217\204\157\143",128,228},{"\145\227\014\066\140\180\249",5,55},{"\029\117\205",151,88},{"\250\107\222\058\104\245\094",70,96},{"\206\126\183\028\146\066\123\224\086\006",56,113},{"\091\212\030\131\218\222\096\209\060\072\159\246",180,87},{"\173\116\040\210\140\067\193\154\079",169,177},{"\013\141\014\132\174\071\226\085\201\071",64,118},{"\156\205\255\038\036\112\148\185\232",30,39},{"\055\248\122\035\095\024\180\078",96,147},{"\029\042\033\185\200\217\190\183\152\134\128\025\056\062\030\027\009",233,236},{"\254\128\194\002\091\164\235\245\138\216\048\041\123\195\082\162\246\070\155\145\239\059\136\202",109,77},{"\121\004\105\235\094\163\053\177\241\135\241\111\213\072",181,113},{"\217\084\185\191\030\115\252\125\198\045\053\195\042\149\228\060\165",55,90},{"\068\179\032",152,102},{"\023\029\046\077\094\113\124\152\161\181\199\150\188\209",146,19},{"\132",180,171},{"\169\027\105\102\228\059\150\213\029\118\108\230\065\156\232",30,74},{"\076\230\126\217\157\079\229\105\243",117,145},{"\227\152\087\067\251\183\096\054\015\198\141\077",205,193},{"\238\187\108\011\176\023",239,172},{"\190\154\116\017\022\222\172",165,211},{"\233\113\214\048\147\006\032\183\064\164\011\105",47,103},{"\124\047\188\079\239\046\229\133\020\130\008\192\091\244\092\226\181\084\220\042\009\147\046\199\004\218\125\012\149\044\183\002\230\107\251\153\046\178\073\224\107",162,146},{"\035\228\130\021\177\093\224\162\063\223\118",48,160},{"\170\239\035\042\134\230\016\072\137\185\239",46,55},{"\044\014\223\168\165\108\065\031\236\191",19,212},{"\038\142\193\058\190\030",156,87},{"\150\047\164\203\072",232,108},{"\073\097\087\082\238\004\028\008\007\000",15,243},{"\108\235\099\199\238\096\198\086\231\093\202\035\156\253\107",178,108},{"\222\140\005\196\142\052\121\072\218\114",14,157},{"\099\143\153\168\088\133\175\185\192\123\180\176\178",21,7},{"\055\173\001\090\084\202\058\142\221\233\108\178\254",159,81},{"\027\101\130\176\134\223\021\077\110\063\150\176\208",173,37},{"\191\216\218\231\228\247",102,5},{"\174\177\136\092\062\205\232\207\180\053\090\046\028\223\192\159\111\005\033\014\231\193\150\111\251\022\253\205\099\141\105\054\030\248\127\154\051\088\044\026\155\125\158\123\003\045\000\212\182\069\068\249\226\173\185\170\130\093\067\252\235\198\157\133\011\244\191\197\184\147\123\034\039\009\143\120\067\079\064\024\243\217\128\133\103\246\213",145,218},{"\130\076\243\162\086\254\104\068\011\195\121",127,175},{"\099\163\192\229\015\045\066\091",234,37},{"\188\015\074\146\153\254\064",54,58},{"\092\008\155\049\210\052\244\145",117,149},{"\167\111\036\207\138\066\160\115\077\003",162,178},{"\079\092\060\021\249\216\114\161\117\098\059\229\198\167",43,225},{"\228\057\149\203",74,71},{"\075\090\079\054\051\018",25,238},{"\056\118\170\200\255\034",187,43},{"\242\174\101\000\184",247,169},{"\009\242\166\086\188\157\117\028\212",19,181},{"\215\237\254\255",115,27},{"\193\236",126,35},{"\236\252\221\210\195\170",177,238},{"\125\054",103,198},{"\164",103,20},{"\131\175\206\240\229\088\125\147\196\217\011\232\011\046",22,35},{"\115\116\058\007\216\168",96,206},{"\034\136\205\014\083\151",151,66},{"\176\243\108\242\098\241\102\009\174\048\179\052\114\033\191\070\195\073\199\090\199\004\142\202\234\128\151\016\211\098\218\024\189\104\237\115\231\036\174\096\179\044\002\127\002\052\248\121\012\060\000\149\022\152\021\150\029",184,130},{"\240\052\174\052\166\054\172\099\243\120\012\132\010\134\196\154\025\147\036\083\024\165\029\162\045\101\029\148\238\119\244\152\080\194\079\213\169\009\026\213\103\227\024\239\103\245\112\236",247,131},{"\065\025\039\065\071\107\117\175\248\013\037\055\076\022\121\147\162\193\137\233\005\206\046\074\103\124\144\088\176\212\225\180\031\049\073\016\105\127\167",180,23},{"\014\248\024\068\092\146\174\251\069\109\155\190\229\033\059\099\072\164\223\023\064\094\140\174\227\185\054\076\118\093\204\254\042\001\094\155\193\242\019\074\032\079\114\198\009\070\088\136\182\213\013",111,41},{"\250\206\038\218",226,54},{"\115\093\125\168\193\247\019\093\174\219\183\020\074\132\162\201\001\214\047\105\163\206\163\031\058\114\071\196\232\194\019\089\126\170\143\190\225\050\136\169\198\252\038\073\109\132\202\243\033\038\096\154\197",212,41},{"\253\035\129\233\063\178\011\149\024\143\238\009\117\213\111\243\072\187\038\137\224\087\176\031\139\157\073\190\029\120\239\074\182\027\051\237\064\167\030",33,102},{"\096\196\098\009\158\080\232\179\115\035\200\106\020\178\016\008\174\064\246\156\238\220\134\049\212\118\204\119\022\018\169\073\239\161\244\229\141\036\204\114\036",69,165},{"\157\156\215\026\075\153\205\062\148\226\222\083\150\215\036\107\165\236\217\093\170\234\035\103\166\243\237\034\168\252\053\117\185\252\233\048\107\237\066\130\190\176\061\129\180\248",230,65},{"\208\119\201\087\212\053\174\009\109",68,108},{"\210\024\045\083\119\153\146\155",99,35},{"\112\040\231\128\041\169\057",115,170},{"\112\072\006\182\124\036\218\103\004",117,183},{"\127\242\073\071\223\058\146\221\037\077\133",223,82},{"\169\008\093\156\244\056\131\165\215",11,76},{"\107\103\094\057\049\198\003\231\129\174\152\130\102\099\067\052",48,233},{"\001\133\206\030\114\197\007\087\100\223\057\134\214",107,81},{"\027\156\252\088\184\023\101\193\218\097\199\032\124",117,93},{"\193\197\172\118\096\060\022\177\186\162\125\091",153,223},{"\056\128\039\092\032\089\076",25,250},{"\213",142,225},{"\218",117,247},{"\248\147\251\084\196\047\155\227\095\209\054\166",79,104},{"\115\054\239\155\082",112,175},{"\101\119\088\074\062\050\026\194\250\238\227\195\191\162\140\125\110\038\021\004\229\217\007\183\166",42,239}});if _G.STARLIGHT_V7_UNLOAD then pcall(_G.STARLIGHT_V7_UNLOAD)end local _b=cloneref or function(_a)return _a end local _c=_b(game:GetService(_lc(1)))local _d=_b(game:GetService(_lc(2)))local _e=_b(game:GetService(_lc(3)))local _f=_b(game:GetService(_lc(4)))local _g=_b(game:GetService(_lc(5)))local _h=_c.LocalPlayer local _i=_d.CurrentCamera local _j=_h:WaitForChild(_lc(6))local _k=_lc(7)local _l=_lc(8)local _m=(1209-1174)local _n=tostring(_h.UserId)local _o=_lc(9).._n.._lc(10)local _p=_lc(9).._n.._lc(11)local _q={aim=_lc(12),visuals=_lc(13),settings=_lc(14),configs=_lc(15),logs=_lc(16),}local function _r()return _f.TouchEnabled and not _f.KeyboardEnabled end local _s=_r()local _t={[_lc(17)]={bg=Color3.fromRGB((1717-1707),(1228-1217),(8422-8409)),bgTransp=0.08,sidebar=Color3.fromRGB((5040-5027),(8743-8729),(2626-2609)),sidebarTransp=0.10,card=Color3.fromRGB((-4594+4611),(-9195+9213),(541-519)),cardTransp=0.12,control=Color3.fromRGB((-6764+6788),(8305-8279),(7875-7844)),stroke=Color3.fromRGB((10006-9968),(1508-1467),(-7837+7885)),text=Color3.fromRGB((-6823+7063),(-6000+6243),(-3239+3487)),subText=Color3.fromRGB((8314-8182),(-9641+9779),(7018-6868)),accent=Color3.fromRGB((739-499),(7392-7149),(5710-5462)),accentDark=Color3.fromRGB((20-9),(1617-1605),(5815-5800)),trackOff=Color3.fromRGB((4287-4251),(-8776+8815),(-7771+7817)),},[_lc(18)]={bg=Color3.fromRGB((-7183+7187),(2612-2608),(-5686+5691)),bgTransp=0.04,sidebar=Color3.fromRGB((1544-1538),(8886-8880),(-8699+8706)),sidebarTransp=0.05,card=Color3.fromRGB((-6080+6090),(4508-4498),(2498-2486)),cardTransp=0.06,control=Color3.fromRGB((946-930),(-5549+5565),(6507-6488)),stroke=Color3.fromRGB((1845-1817),(-1044+1072),(7676-7643)),text=Color3.fromRGB((-8505+8750),(-1421+1668),(4287-4037)),subText=Color3.fromRGB((-9641+9763),(-6905+7032),(4223-4085)),accent=Color3.fromRGB((-4681+4926),(622-375),(2886-2636)),accentDark=Color3.fromRGB((-9392+9396),(-1017+1021),(5888-5883)),trackOff=Color3.fromRGB((-4348+4374),(7645-7619),(7773-7743)),},[_lc(19)]={bg=Color3.fromRGB((-1774+1786),(-5977+5990),(2075-2059)),bgTransp=0.34,sidebar=Color3.fromRGB((1421-1407),(-7944+7959),(6914-6895)),sidebarTransp=0.38,card=Color3.fromRGB((-4325+4345),(-5197+5219),(-4990+5017)),cardTransp=0.36,control=Color3.fromRGB((2923-2895),(-5810+5840),(-1118+1154)),stroke=Color3.fromRGB((-8902+8954),(1971-1915),(-2414+2480)),text=Color3.fromRGB((9438-9198),(32+211),(-2793+3041)),subText=Color3.fromRGB((-6569+6709),(9559-9413),(-3846+4004)),accent=Color3.fromRGB((4910-4670),(6936-6693),(617-369)),accentDark=Color3.fromRGB((7056-7044),(5320-5307),(-7495+7511)),trackOff=Color3.fromRGB((-8105+8149),(1896-1848),(7405-7349)),},}local _u={Theme=_lc(17),SilentAim=false,WallCheck=false,TeamCheck=false,ShowFOV=false,FOVPixels=_m,FOVStyle=(3444-3443),SmartHitChance=false,HitChance=(-4733+4805),ShowHitTag=false,HitSmooth=0.82,AimPartMode=_lc(20),FOVColor={(-7669+7904),(-2738+2978),(-9195+9443)},SpinSpeed=(11125-9725),ESPEnabled=false,Box3D=false,GlowChams=false,ESPInfo=false,MaxDist=(-3514+4514),BoxColor={(-2721+2956),(6943-6703),(-3415+3663)},ChamsPrimary={(-7737+7862),(5048-4863),(-3129+3374)},ChamsSecondary={(2948-2713),(7021-6781),(-444+692)},TextColor={(-2899+3139),(2677-2433),(-1042+1292)},StreamProof=false,Keybinds={ToggleUI=_lc(21),SilentAim=_lc(22),WallCheck=_lc(23),SmartHitChance=_lc(23),ESPEnabled=_lc(23),Box3D=_lc(23),GlowChams=_lc(23),StreamProof=_lc(24),},}local function _v(_w)if type(_w)~=_lc(25)then return _w end local _x={}for _y,_z in pairs(_w)do _x[_y]=_v(_z)end return _x end local function _A(_B)if typeof(_B)==_lc(26)then return _B end if type(_B)==_lc(25)and#_B>=(3238-3235)then return Color3.fromRGB(math.clamp(tonumber(_B[(-6565+6566)])or(748-513),(-3717+3717),(8246-7991)),math.clamp(tonumber(_B[(-664+666)])or(-2760+3000),(3642-3642),(425-170)),math.clamp(tonumber(_B[(-3600+3603)])or(-9566+9814),(5405-5405),(3180-2925)))end return Color3.fromRGB((-8055+8290),(-7193+7433),(8607-8359))end local function _C(_D,_E)local _F,_H,_I=_D:match(_lc(27))if _F and _H and _I then return{math.clamp(tonumber(_F),(-8574+8574),(1988-1733)),math.clamp(tonumber(_H),(8063-8063),(6734-6479)),math.clamp(tonumber(_I),(4053-4053),(10140-9885)),}end return _E end local _J=_v(_u)local _K=(type(writefile)==_lc(28))and(type(readfile)==_lc(28))and(type(isfile)==_lc(28))and(type(listfiles)==_lc(28))and(type(delfile)==_lc(28))local function _L(_M)local _N=tostring(_M or""):gsub(_lc(29),"")return _N~=""and _N or _lc(30)end local function _O(_P)return _o.._L(_P).._lc(31)end local function _Q(_R)local _S=_L(_R)local _T=_g:JSONEncode(_J)if _K then pcall(writefile,_O(_S),_T)end return _S end local function _U(_V)local _W=_L(_V)local _X=_O(_W)if not(_K and pcall(isfile,_X)and isfile(_X))then return false end local _Y,_Z=pcall(readfile,_X)if not _Y or not _Z then return false end local _ba,_bb=pcall(function()return _g:JSONDecode(_Z)end)if not _ba or type(_bb)~=_lc(25)then return false end for _bc,_bd in pairs(_bb)do if _u[_bc]~=nil then _J[_bc]=_v(_bd)end end if type(_J.Keybinds)~=_lc(25)then _J.Keybinds=_v(_u.Keybinds)else for _be,_bf in pairs(_u.Keybinds)do if _J.Keybinds[_be]==nil then _J.Keybinds[_be]=_bf end end end if not _t[_J.Theme]then _J.Theme=_lc(17)end _J.FOVPixels=math.clamp(tonumber(_J.FOVPixels)or _m,(2164-2154),(4283-3683))_J.HitChance=math.clamp(tonumber(_J.HitChance)or(-2613+2685),(-3362+3372),(5163-5069))_J.FOVStyle=math.clamp(tonumber(_J.FOVStyle)or(62-61),(-7791+7792),(-2570+2575))if _J.AimPartMode~=_lc(20)and _J.AimPartMode~=_lc(32)then _J.AimPartMode=_lc(20)end return true end local function _bg(_bh)local _bi=_L(_bh)local _bj=_O(_bi)if _K and pcall(isfile,_bj)and isfile(_bj)then pcall(delfile,_bj)return true end return false end local function _bk(_bl,_bm)local _bn=_L(_bl)local _bo=_L(_bm)if _bn==_bo then return _bo end local _bp=_O(_bn)if _K and pcall(isfile,_bp)and isfile(_bp)then local _bq,_br=pcall(readfile,_bp)if _bq and _br then pcall(writefile,_O(_bo),_br)pcall(delfile,_bp)return _bo end end return _Q(_bo)end local function _bs()local _bt={}if not _K then return _bt end local _bu,_bv=pcall(listfiles,"")if not _bu or type(_bv)~=_lc(25)then return _bt end for _bw,_bx in ipairs(_bv)do local _by=tostring(_bx):match(_lc(33))or tostring(_bx)local _bz=_by:match(_lc(34).._o.._lc(35))if _bz and _bz~=_lc(36)then table.insert(_bt,_bz)end end table.sort(_bt)return _bt end local _bA=false local _bB=_lc(30)local function _bC(_bD,_bE)if not _K then return end pcall(writefile,_p,_g:JSONEncode({enabled=_bD and true or false,name=_L(_bE or _bB),}))end if _K and pcall(isfile,_p)and isfile(_p)then local _bF,_bG=pcall(readfile,_p)if _bF and _bG then local _bH,_bI=pcall(function()return _g:JSONDecode(_bG)end)if _bH and type(_bI)==_lc(25)and _bI.enabled and _U(_bI.name)then _bA=true _bB=_L(_bI.name)end end end local _bJ=Instance.new(_lc(37))_bJ.Name=_lc(38)_bJ.ResetOnSpawn=false _bJ.IgnoreGuiInset=true _bJ.ZIndexBehavior=Enum.ZIndexBehavior.Sibling _bJ.Parent=_j local _bK=Instance.new(_lc(39))_bK.Size=UDim2.new((-783+784),(-8886+8886),(-8487+8488),(-9871+9871))_bK.BackgroundColor3=Color3.fromRGB((4056-4048),(7871-7862),(-9523+9534))_bK.BackgroundTransparency=0.08 _bK.BorderSizePixel=(9235-9235)_bK.ZIndex=(-6180+6240)_bK.Parent=_bJ local _bL=Instance.new(_lc(39))_bL.Size=UDim2.new((5172-5172),(-4066+4476),(-6772+6772),(-1096+1301))_bL.AnchorPoint=Vector2.new(0.5,0.5)_bL.Position=UDim2.new(0.5,(7912-7912),0.5,(9183-9183))_bL.BackgroundColor3=Color3.fromRGB((4135-4121),(-6148+6163),(-2136+2154))_bL.BackgroundTransparency=0.06 _bL.BorderSizePixel=(4232-4232)_bL.ClipsDescendants=true _bL.ZIndex=(-1735+1796)_bL.Parent=_bK Instance.new(_lc(40),_bL).CornerRadius=UDim.new((-4049+4049),(6014-6000))local _bM=Instance.new(_lc(41),_bL)_bM.Color=Color3.fromRGB((-4553+4593),(7982-7939),(65-15))_bM.Thickness=(9749-9748)local _bN=Instance.new(_lc(39))_bN.Size=UDim2.new((-8238+8239),(8514-8514),(-6440+6441),(-8071+8071))_bN.BackgroundTransparency=(5140-5139)_bN.ZIndex=(-4374+4436)_bN.Parent=_bL local _bO={}for _bP=(-8337+8338),(152-132)do local _bQ=Instance.new(_lc(39))local _bR=(_bP%(-4849+4852)==(5343-5343))and(9314-9310)or(8558-8555)_bQ.Size=UDim2.new((-5938+5938),_bR,(7604-7604),_bR)_bQ.Position=UDim2.new((_bP*0.05)%0.94+0.03,(-8032+8032),((_bP*0.13)%0.85),(-737+737))_bQ.BackgroundColor3=Color3.fromRGB((10174-9934),(-6895+7139),(-6896+7146))_bQ.BackgroundTransparency=0.25 _bQ.BorderSizePixel=(-3615+3615)_bQ.ZIndex=(24+38)_bQ.Parent=_bN Instance.new(_lc(40),_bQ).CornerRadius=UDim.new((-2009+2010),(5432-5432))table.insert(_bO,{obj=_bQ,x=((_bP*0.05)%0.92+0.04),y=((_bP*0.17)%1.0),speed=0.28+((_bP%(-9109+9114))*0.08),})end local _bS=Instance.new(_lc(39))_bS.Size=UDim2.new((4860-4860),(9482-9424),(4934-4934),(7600-7542))_bS.Position=UDim2.new(0.5,-(-2503+2532),(4345-4345),(-2362+2382))_bS.BackgroundColor3=Color3.fromRGB((2780-2760),(8733-8711),(4512-4486))_bS.BorderSizePixel=(-5458+5458)_bS.ClipsDescendants=true _bS.ZIndex=(3018-2955)_bS.Parent=_bL Instance.new(_lc(40),_bS).CornerRadius=UDim.new((-3636+3636),(6217-6205))local _bT=Instance.new(_lc(41),_bS)_bT.Color=Color3.fromRGB((-2605+2663),(4133-4071),(8064-7992))_bT.Thickness=(3658-3657)local _bU=Instance.new(_lc(42))_bU.Size=UDim2.new((3486-3485),-(530-524),(-2001+2002),-(5525-5519))_bU.Position=UDim2.new((-9877+9877),(2939-2936),(-613+613),(155-152))_bU.BackgroundTransparency=(6494-6493)_bU.Image=_l _bU.ScaleType=Enum.ScaleType.Fit _bU.ZIndex=(-5164+5228)_bU.Parent=_bS Instance.new(_lc(40),_bU).CornerRadius=UDim.new((-7562+7562),(9557-9547))local _bV=Instance.new(_lc(43))_bV.Size=UDim2.new((1691-1690),-(-5485+5517),(95-95),(1550-1522))_bV.Position=UDim2.new((-7018+7018),(8718-8702),(-2084+2084),(376-290))_bV.BackgroundTransparency=(9767-9766)_bV.Text=_k _bV.TextColor3=Color3.fromRGB((-2738+2983),(6629-6381),(6988-6733))_bV.TextSize=(-1047+1067)_bV.Font=Enum.Font.GothamBold _bV.ZIndex=(-5946+6009)_bV.Parent=_bL local _bW=Instance.new(_lc(43))_bW.Size=UDim2.new((-5910+5911),-(-1220+1252),(4277-4277),(3547-3529))_bW.Position=UDim2.new((-8601+8601),(5561-5545),(2103-2103),(9624-9508))_bW.BackgroundTransparency=(8771-8770)_bW.Text=_lc(44)_bW.TextColor3=Color3.fromRGB((-8276+8421),(-283+435),(9847-9681))_bW.TextSize=(-8523+8534)_bW.Font=Enum.Font.Gotham _bW.ZIndex=(4244-4181)_bW.Parent=_bL local _bX=Instance.new(_lc(39))_bX.Size=UDim2.new((-3961+3962),-(7642-7578),(3842-3842),(-6766+6772))_bX.Position=UDim2.new((535-535),(1598-1566),(-2647+2647),(3835-3681))_bX.BackgroundColor3=Color3.fromRGB((2521-2489),(-9033+9068),(2764-2722))_bX.BorderSizePixel=(7005-7005)_bX.ZIndex=(4863-4800)_bX.Parent=_bL Instance.new(_lc(40),_bX).CornerRadius=UDim.new((1337-1336),(-451+451))local _bY=Instance.new(_lc(39))_bY.Size=UDim2.new((-7420+7420),(-6410+6410),(-6196+6197),(5582-5582))_bY.BackgroundColor3=Color3.fromRGB((8693-8451),(8282-8037),(-9503+9753))_bY.BorderSizePixel=(6241-6241)_bY.ZIndex=(-797+861)_bY.Parent=_bX Instance.new(_lc(40),_bY).CornerRadius=UDim.new((-1398+1399),(-624+624))local _bZ=Instance.new(_lc(39))_bZ.Name=_lc(45)_bZ.AnchorPoint=Vector2.new(0.5,0.5)_bZ.Position=UDim2.new(0.5,(-3099+3099),0.5,(5933-5933))_bZ.Size=UDim2.new((2573-2573),_J.FOVPixels*(-6624+6626),(-6003+6003),_J.FOVPixels*(-6569+6571))_bZ.BackgroundTransparency=(-5475+5476)_bZ.BorderSizePixel=(8971-8971)_bZ.Visible=false _bZ.Parent=_bJ Instance.new(_lc(40),_bZ).CornerRadius=UDim.new((3529-3528),(199-199))local _ca=Instance.new(_lc(41),_bZ)_ca.Thickness=(-3368+3370)_ca.Transparency=(-1599+1599)local _cb=Instance.new(_lc(39))_cb.Name=_lc(46)_cb.AnchorPoint=Vector2.new(0.5,0.5)_cb.Position=UDim2.new(0.5,(4164-4164),0.5,(-3155+3155))_cb.Size=UDim2.new((6465-6464),-(1042-1038),(8964-8963),-(-524+528))_cb.BackgroundTransparency=0.08 _cb.BorderSizePixel=(-9199+9199)_cb.Parent=_bZ Instance.new(_lc(40),_cb).CornerRadius=UDim.new((9318-9317),(1138-1138))local _cc=Instance.new(_lc(47),_cb)_cc.Transparency=NumberSequence.new({NumberSequenceKeypoint.new(0.00,0.85),NumberSequenceKeypoint.new(0.25,0.05),NumberSequenceKeypoint.new(0.50,0.85),NumberSequenceKeypoint.new(0.75,0.05),NumberSequenceKeypoint.new(1.00,0.85),})local _cd=Instance.new(_lc(39))_cd.AnchorPoint=Vector2.new(0.5,0.5)_cd.Position=UDim2.new(0.5,(8403-8403),0.5,(-5412+5412))_cd.Size=UDim2.new(0.80,(-4989+4989),0.80,(-3138+3138))_cd.BackgroundTransparency=(1139-1138)_cd.Parent=_bZ Instance.new(_lc(40),_cd).CornerRadius=UDim.new((2116-2115),(6348-6348))local _ce=Instance.new(_lc(41),_cd)_ce.Thickness=1.6 _ce.Transparency=(2920-2920)local _cf=Instance.new(_lc(39))_cf.AnchorPoint=Vector2.new(0.5,0.5)_cf.Position=UDim2.new(0.5,(-7631+7631),0.5,(8990-8990))_cf.Size=UDim2.new(0.60,(-4496+4496),0.60,(-4318+4318))_cf.BackgroundTransparency=(-462+463)_cf.Rotation=(-3231+3276)_cf.Parent=_bZ local _cg=Instance.new(_lc(41),_cf)_cg.Thickness=1.5 _cg.Transparency=(455-455)local _ch=Instance.new(_lc(39))_ch.AnchorPoint=Vector2.new(0.5,0.5)_ch.Position=UDim2.new(0.5,(1580-1580),0.5,(5359-5359))_ch.Size=UDim2.new(1.14,(-6952+6952),(6028-6028),(4397-4395))_ch.BorderSizePixel=(-3637+3637)_ch.Parent=_bZ local _ci=Instance.new(_lc(39))_ci.AnchorPoint=Vector2.new(0.5,0.5)_ci.Position=UDim2.new(0.5,(5567-5567),0.5,(2489-2489))_ci.Size=UDim2.new((8522-8522),(3037-3035),1.14,(-3717+3717))_ci.BorderSizePixel=(5482-5482)_ci.Parent=_bZ local function _cj(_ck)_ck=math.clamp(tonumber(_ck)or(6877-6876),(-3480+3481),(4229-4224))_J.FOVStyle=_ck _cd.Visible=(_ck==(-1321+1323)or _ck==(6950-6945))_cf.Visible=(_ck==(-8301+8304)or _ck==(9262-9257))_ch.Visible=(_ck==(-2695+2699)or _ck==(6074-6069))_ci.Visible=(_ck==(-1317+1321)or _ck==(-9294+9299))end local _cl=Instance.new(_lc(39))_cl.Name=_lc(48)_cl.Size=UDim2.new((-9199+9200),(8683-8683),(7380-7379),(3216-3216))_cl.BackgroundTransparency=(4566-4565)_cl.Parent=_bJ local _cm=Instance.new(_lc(49))_cm.Name=_lc(50)_cm.Parent=_bJ local _cn={{(-6517+6518),(-8448+8450)},{(-7998+8000),(2124-2121)},{(-8803+8806),(9445-9441)},{(7473-7469),(1590-1589)},{(-7870+7875),(-7108+7114)},{(-4348+4354),(663-656)},{(-7133+7140),(5913-5905)},{(1042-1034),(-3925+3930)},{(-6491+6492),(7677-7672)},{(3161-3159),(-79+85)},{(8190-8187),(3339-3332)},{(-9685+9689),(3483-3475)},}local _co={}local _cp={}local _cq=nil local _cr=nil local _cs=(536-536)local _ct=nil local _cu=(2103-2103)local function _cv()local _cw=_d.CurrentCamera or _i return Vector2.new(_cw.ViewportSize.X*0.5,_cw.ViewportSize.Y*0.5)end local function _cx(_cy)if not _J.TeamCheck then return false end if _cy.Team and _h.Team then return _cy.Team==_h.Team end return false end local function _cz(_cA)if not _cA then return false end if _cA:GetAttribute(_lc(51))then return false end local _cB=_cA:GetAttribute(_lc(52))if _cB and _cB<=(-5428+5428)then return false end local _cC=_cA:FindFirstChildOfClass(_lc(53))if _cC and _cC.Health<=(-3403+3403)then return false end return true end local function _cD(_cE)if not _cE then return nil end if _J.AimPartMode==_lc(32)then return _cE:FindFirstChild(_lc(32))or _cE:FindFirstChild(_lc(20))end return _cE:FindFirstChild(_lc(20))or _cE:FindFirstChild(_lc(32))end local function _cF(_cG,_cH,_cI)if not _J.WallCheck then return true end local _cJ=_d.CurrentCamera or _i local _cK=RaycastParams.new()_cK.FilterType=Enum.RaycastFilterType.Exclude _cK.IgnoreWater=true local _cL={_cJ}if _h.Character then table.insert(_cL,_h.Character)end if _cI then table.insert(_cL,_cI)end _cK.FilterDescendantsInstances=_cL local _cM=_d:Raycast(_cG,_cH.Position-_cG,_cK)if not _cM then return true end return _cI and _cM.Instance and _cM.Instance:IsDescendantOf(_cI)end local function _cN(_cO,_cP,_cQ)local _cR=math.clamp(math.round(tonumber(_J.HitChance)or(-3211+3283)),(3335-3325),(-2076+2170))if not _J.SmartHitChance then return math.min(_cR,(7617-7523))end local _cS=((3345-3344)-math.clamp(_cP/math.max(_J.FOVPixels,(-4950+4951)),(-4570+4570),(3847-3846)))*(-1036+1046)local _cT=(_cO>=(-2167+2202)and _cO<=(7314-7134))and(-6101+6109)or(_cO>(-3773+3953)and(-6731+6735)or(-980+982))local _cU=_cQ and(-4885+4889)or-(7309-7285)return math.clamp(math.round((1848-1796)+_cS+_cT+_cU),(3621-3611),(-8356+8448))end local function _cV(_cW,_cX)local _cY=_cW.CFrame local _cZ,_da=1.35,1.05 local _db=(_cX.Position.Y+_cX.Size.Y*0.5+0.3)-_cW.Position.Y local _dc=-3.1 local _dd={Vector3.new(-_cZ,_db,-_da),Vector3.new(_cZ,_db,-_da),Vector3.new(_cZ,_db,_da),Vector3.new(-_cZ,_db,_da),Vector3.new(-_cZ,_dc,-_da),Vector3.new(_cZ,_dc,-_da),Vector3.new(_cZ,_dc,_da),Vector3.new(-_cZ,_dc,_da),}local _de={}for _df,_dg in ipairs(_dd)do _de[_df]=_cY:PointToWorldSpace(_dg)end return _de end local function _dh(_di)if _di==_h or _co[_di]then return end local _dj={}for _dk=(7530-7529),(-8618+8630)do local _dl=Instance.new(_lc(39))_dl.AnchorPoint=Vector2.new(0.5,0.5)_dl.BorderSizePixel=(-1060+1060)_dl.BackgroundTransparency=0.05 _dl.Visible=false _dl.Parent=_cl _dj[_dk]=_dl end local _dm=Instance.new(_lc(54))_dm.Name=_lc(55)_dm.FillTransparency=0.22 _dm.OutlineTransparency=(-8382+8382)_dm.DepthMode=Enum.HighlightDepthMode.AlwaysOnTop _dm.Enabled=false _dm.Parent=_cm local _dn=Instance.new(_lc(43))_dn.BackgroundTransparency=(2194-2193)_dn.Size=UDim2.new((1115-1115),(-9056+9231),(-7497+7497),(-186+202))_dn.AnchorPoint=Vector2.new(0.5,(-6604+6605))_dn.TextSize=(9902-9891)_dn.Font=Enum.Font.GothamBold _dn.TextStrokeTransparency=0.2 _dn.Visible=false _dn.Parent=_cl local _do=Instance.new(_lc(43))_do.BackgroundTransparency=(-4912+4913)_do.Size=UDim2.new((-2838+2838),(4976-4912),(-1662+1662),(3324-3306))_do.AnchorPoint=Vector2.new(0.5,(-4782+4783))_do.TextSize=(-7673+7686)_do.Font=Enum.Font.GothamBold _do.TextColor3=Color3.fromRGB((-3875+4110),(-5067+5307),(-942+1190))_do.TextStrokeTransparency=0.15 _do.Visible=false _do.Parent=_cl _co[_di]={edges=_dj,hl=_dm,statsLbl=_dn,pctLbl=_do}end local function _dp(_dq)local _dr=_co[_dq]if not _dr then return end for _ds,_dt in ipairs(_dr.edges)do pcall(function()_dt:Destroy()end)end pcall(function()_dr.hl:Destroy()end)pcall(function()_dr.statsLbl:Destroy()end)pcall(function()_dr.pctLbl:Destroy()end)_co[_dq]=nil end local function _du(_dv)for _dw,_dx in ipairs(_dv.edges)do _dx.Visible=false end _dv.hl.Enabled=false _dv.statsLbl.Visible=false _dv.pctLbl.Visible=false end local function _dy(_dz,_dA,_dB,_dC,_dD)local _dE=_dB-_dA local _dF=_dE.Magnitude if _dF<(7326-7325)or _dF>(7311-4811)then _dz.Visible=false return end local _dG=(_dA+_dB)*0.5 _dz.Visible=true _dz.Size=UDim2.new((-380+380),_dF,(7443-7443),_dD)_dz.Position=UDim2.new((3838-3838),_dG.X,(-70+70),_dG.Y)_dz.Rotation=math.deg(math.atan2(_dE.Y,_dE.X))_dz.BackgroundColor3=_dC end local function _dH()local _dI=_J.FOVPixels local _dJ,_dK,_dL=nil,nil,(-4894+4894)local _dM=_d.CurrentCamera or _i local _dN=_cv()local _dO=_dM.CFrame.Position local _dP=_h.Character and _h.Character:FindFirstChild(_lc(32))for _dQ,_dR in ipairs(_c:GetPlayers())do if _dR==_h or _cx(_dR)then continue end local _dS=_dR.Character if not _cz(_dS)then continue end local _dT=_cD(_dS)local _dU=_dS:FindFirstChild(_lc(32))if not _dT or not _dU then continue end local _dV,_dW=_dM:WorldToViewportPoint(_dT.Position)if _dW and _dV.Z>(-5456+5456)then local _dX=(Vector2.new(_dV.X,_dV.Y)-_dN).Magnitude local _dY=_cF(_dO,_dT,_dS)if _dX<=_dI and _dY then _dI=_dX _dJ=_dT _dK=_dR local _dZ=_dP and(_dP.Position-_dU.Position).Magnitude or(-6395+6435)_dL=_cN(_dZ,_dX,_dY)end end end return _dJ,_dK,_dL end local _ea=Instance.new(_lc(39))_ea.Name=_lc(56)_ea.Size=UDim2.new((6402-6402),(-4279+4959),(1578-1578),(4972-4527))_ea.Position=UDim2.new(0.5,-(2330-1990),0.5,-(2690-2468))_ea.BackgroundColor3=Color3.fromRGB((8781-8771),(7981-7970),(8472-8459))_ea.BackgroundTransparency=0.08 _ea.BorderSizePixel=(-7583+7583)_ea.Active=true _ea.Visible=false _ea.Parent=_bJ Instance.new(_lc(40),_ea).CornerRadius=UDim.new((-8078+8078),(1106-1095))local _eb=Instance.new(_lc(41),_ea)_eb.Color=Color3.fromRGB((3084-3046),(7672-7631),(4780-4732))_eb.Thickness=(2885-2884)local _ec=Instance.new(_lc(39))_ec.Name=_lc(57)_ec.Size=UDim2.new((-9235+9236),(7452-7452),(-6409+6409),(-9489+9525))_ec.Position=UDim2.new((943-943),(-995+995),(1922-1922),(-1381+1381))_ec.BackgroundColor3=Color3.fromRGB((2353-2339),(6610-6595),(-7671+7689))_ec.BackgroundTransparency=0.1 _ec.BorderSizePixel=(-9258+9258)_ec.Parent=_ea Instance.new(_lc(40),_ec).CornerRadius=UDim.new((2207-2207),(-9893+9904))local _ed=Instance.new(_lc(41),_ec)_ed.Color=Color3.fromRGB((-3436+3472),(3353-3314),(-3085+3131))_ed.Thickness=(9660-9659)local _ee=Instance.new(_lc(39))_ee.Size=UDim2.new((-6789+6789),(1959-1739),(-5832+5833),(266-266))_ee.AnchorPoint=Vector2.new(0.5,0.5)_ee.Position=UDim2.new(0.5,(-6835+6835),0.5,(-7513+7513))_ee.BackgroundTransparency=(-1126+1127)_ee.Parent=_ec local _ef=Instance.new(_lc(42))_ef.Size=UDim2.new((8764-8764),(8584-8564),(-8009+8009),(6451-6431))_ef.Position=UDim2.new(0.5,-(-5722+5784),0.5,-(9081-9071))_ef.BackgroundTransparency=(9738-9737)_ef.Image=_l _ef.ScaleType=Enum.ScaleType.Fit _ef.Parent=_ee Instance.new(_lc(40),_ef).CornerRadius=UDim.new((-3090+3090),(-2723+2728))local _eg=Instance.new(_lc(43))_eg.Size=UDim2.new((5956-5956),(7549-7419),(-5739+5740),(-4226+4226))_eg.Position=UDim2.new(0.5,-(-9289+9325),(-9986+9986),(-4586+4586))_eg.BackgroundTransparency=(8974-8973)_eg.Text=_k _eg.TextColor3=Color3.fromRGB((-5585+5825),(-6652+6895),(-5680+5928))_eg.TextSize=(-6072+6085)_eg.Font=Enum.Font.GothamBold _eg.TextXAlignment=Enum.TextXAlignment.Left _eg.Parent=_ee local _eh=Instance.new(_lc(39))_eh.Size=UDim2.new((4681-4681),(-2921+2977),(-1703+1703),(-4089+4111))_eh.Position=UDim2.new((7909-7908),-(6216-6152),0.5,-(8509-8498))_eh.BackgroundTransparency=(7163-7162)_eh.Parent=_ec local _ei=Instance.new(_lc(58))_ei.Name=_lc(59)_ei.Size=UDim2.new((5017-5017),(3374-3350),(83-83),(-960+982))_ei.Position=UDim2.new((-5048+5048),(-1886+1886),(-6606+6606),(4413-4413))_ei.BackgroundColor3=Color3.fromRGB((-5719+5743),(-2312+2338),(-3+34))_ei.Text=_lc(60)_ei.TextColor3=Color3.fromRGB((-2139+2379),(-2162+2405),(-5666+5914))_ei.TextSize=(2889-2878)_ei.Font=Enum.Font.GothamBold _ei.BorderSizePixel=(4951-4951)_ei.Parent=_eh Instance.new(_lc(40),_ei).CornerRadius=UDim.new((3698-3698),(-720+725))local _ej=Instance.new(_lc(41),_ei)_ej.Color=Color3.fromRGB((7136-7091),(5084-5036),(-1593+1649))_ej.Thickness=(5303-5302)local _ek=Instance.new(_lc(58))_ek.Name=_lc(61)_ek.Size=UDim2.new((-5672+5672),(-7287+7311),(-7207+7207),(-5303+5325))_ek.Position=UDim2.new((-6053+6053),(-5770+5800),(-561+561),(4907-4907))_ek.BackgroundColor3=Color3.fromRGB((-4774+4806),(-665+683),(7016-6995))_ek.Text=_lc(62)_ek.TextColor3=Color3.fromRGB((-3477+3725),(1596-1466),(-3231+3361))_ek.TextSize=(-7312+7323)_ek.Font=Enum.Font.GothamBold _ek.BorderSizePixel=(2712-2712)_ek.Parent=_eh Instance.new(_lc(40),_ek).CornerRadius=UDim.new((-8956+8956),(-2899+2904))local _el=Instance.new(_lc(41),_ek)_el.Color=Color3.fromRGB((-1470+1545),(8841-8805),(-2030+2072))_el.Thickness=(-4448+4449)local _em=Instance.new(_lc(39))_em.Size=UDim2.new((-8903+8903),(1078-904),(-9865+9866),-(-4236+4272))_em.Position=UDim2.new((4948-4948),(-4779+4779),(7257-7257),(5190-5154))_em.BackgroundColor3=Color3.fromRGB((-8288+8301),(-7385+7399),(-6370+6387))_em.BackgroundTransparency=0.10 _em.BorderSizePixel=(2447-2447)_em.Parent=_ea Instance.new(_lc(40),_em).CornerRadius=UDim.new((8226-8226),(44-34))local _en=Instance.new(_lc(41),_em)_en.Color=Color3.fromRGB((-1833+1867),(6979-6942),(4398-4354))_en.Thickness=(3434-3433)local function _eo(_ep,_eq)local _er=Instance.new(_lc(43))_er.Size=UDim2.new((-2900+2901),-(9896-9872),(-9547+9547),(3947-3931))_er.Position=UDim2.new((138-138),(3075-3061),(4310-4310),_eq)_er.BackgroundTransparency=(-8757+8758)_er.Text=_ep _er.TextColor3=Color3.fromRGB((-3988+4120),(2806-2668),(6868-6718))_er.TextSize=(8617-8606)_er.Font=Enum.Font.GothamMedium _er.TextXAlignment=Enum.TextXAlignment.Left _er.Parent=_em return _er end local _es=_eo(_lc(63),(-5607+5619))local _et=_eo(_lc(64),(-6810+6886))local _eu=_eo(_lc(65),(3604-3464))local _ev=Instance.new(_lc(39))_ev.Size=UDim2.new((9765-9764),-(1988-1796),(-2955+2956),-(1649-1595))_ev.Position=UDim2.new((-6834+6834),(3151-2969),(3408-3408),(9391-9347))_ev.BackgroundTransparency=(-5757+5758)_ev.Parent=_ea local _ew=Instance.new(_lc(39))_ew.Size=UDim2.new((4020-4019),(-4444+4444),(5599-5599),(8431-8389))_ew.BackgroundTransparency=(-3815+3816)_ew.Parent=_ev local _ex=Instance.new(_lc(42))_ex.Size=UDim2.new((-7843+7843),(7084-7064),(1675-1675),(2105-2085))_ex.Position=UDim2.new((-1128+1128),(-2487+2489),(-7458+7458),(169-163))_ex.BackgroundTransparency=(-9774+9775)_ex.Image=_q.aim _ex.Parent=_ew local _ey=Instance.new(_lc(43))_ey.Size=UDim2.new((-2736+2737),-(3626-3590),(-8951+8951),(5651-5633))_ey.Position=UDim2.new((-2698+2698),(-3501+3531),(-6469+6469),(-4577+4578))_ey.BackgroundTransparency=(6121-6120)_ey.Text=_lc(66)_ey.TextColor3=Color3.fromRGB((4688-4448),(-4608+4851),(4802-4554))_ey.TextSize=(414-400)_ey.Font=Enum.Font.GothamBold _ey.TextXAlignment=Enum.TextXAlignment.Left _ey.Parent=_ew local _ez=Instance.new(_lc(43))_ez.Size=UDim2.new((-5278+5279),-(-6756+6792),(-5241+5241),(8700-8684))_ez.Position=UDim2.new((5071-5071),(-4962+4992),(-2399+2399),(8269-8248))_ez.BackgroundTransparency=(-2508+2509)_ez.Text=_lc(67)_ez.TextColor3=Color3.fromRGB((-8330+8462),(1993-1855),(-4131+4281))_ez.TextSize=(9588-9577)_ez.Font=Enum.Font.Gotham _ez.TextXAlignment=Enum.TextXAlignment.Left _ez.Parent=_ew local _eA=Instance.new(_lc(58))_eA.Size=UDim2.new((-8661+8661),(2053-1965),(4841-4841),(4860-4836))_eA.Position=UDim2.new((1117-1117),(-2212+2212),(-3585+3585),(-7916+7964))_eA.BackgroundColor3=Color3.fromRGB((-1217+1241),(-1517+1543),(-798+829))_eA.BackgroundTransparency=0.12 _eA.Text=_lc(68)_eA.TextColor3=Color3.fromRGB((2607-2367),(-4309+4552),(8620-8372))_eA.TextSize=(-721+732)_eA.Font=Enum.Font.GothamMedium _eA.BorderSizePixel=(-4180+4180)_eA.Parent=_ev Instance.new(_lc(40),_eA).CornerRadius=UDim.new((7092-7092),(-3413+3419))local _eB=Instance.new(_lc(58))_eB.Name=_lc(69)_eB.Size=UDim2.new((-4598+4598),(6195-6067),(6838-6838),(-8641+8673))_eB.AnchorPoint=Vector2.new(0.5,(3853-3853))_eB.Position=UDim2.new(0.5,(9573-9573),(5651-5651),(8836-8824))_eB.BackgroundColor3=Color3.fromRGB((2960-2946),(4354-4339),(-8070+8088))_eB.BackgroundTransparency=0.08 _eB.Text=_k _eB.TextColor3=Color3.fromRGB((3746-3506),(7054-6810),(5583-5333))_eB.TextSize=(-4908+4919)_eB.Font=Enum.Font.GothamBold _eB.BorderSizePixel=(-1406+1406)_eB.Active=true _eB.Visible=false _eB.ZIndex=(-7337+7362)_eB.Parent=_bJ Instance.new(_lc(40),_eB).CornerRadius=UDim.new((-3462+3462),(8976-8968))local _eC=Instance.new(_lc(41),_eB)_eC.Color=Color3.fromRGB((8752-8707),(862-814),(-8933+8989))_eC.Thickness=(-1411+1412)local _eD,_eE,_eF=false,nil,nil _eB.InputBegan:Connect(function(_eG)if _eG.UserInputType==Enum.UserInputType.MouseButton1 or _eG.UserInputType==Enum.UserInputType.Touch then _eD=true _eE=_eG.Position _eF=_eB.Position _eG.Changed:Connect(function()if _eG.UserInputState==Enum.UserInputState.End then _eD=false end end)end end)_f.InputChanged:Connect(function(_eH)if _eD and(_eH.UserInputType==Enum.UserInputType.MouseMovement or _eH.UserInputType==Enum.UserInputType.Touch)then local _eI=_eH.Position-_eE _eB.Position=UDim2.new(_eF.X.Scale,_eF.X.Offset+_eI.X,_eF.Y.Scale,_eF.Y.Offset+_eI.Y)end end)local function _eJ(_eK)local _eL,_eM,_eN=false,nil,nil _eK.InputBegan:Connect(function(_eO)if _eO.UserInputType==Enum.UserInputType.MouseButton1 or _eO.UserInputType==Enum.UserInputType.Touch then _eL=true _eM=_eO.Position _eN=_ea.Position _eO.Changed:Connect(function()if _eO.UserInputState==Enum.UserInputState.End then _eL=false end end)end end)_f.InputChanged:Connect(function(_eP)if _eL and(_eP.UserInputType==Enum.UserInputType.MouseMovement or _eP.UserInputType==Enum.UserInputType.Touch)then local _eQ=_eP.Position-_eM _ea.Position=UDim2.new(_eN.X.Scale,_eN.X.Offset+_eQ.X,_eN.Y.Scale,_eN.Y.Offset+_eQ.Y)end end)end _eJ(_ec)_eJ(_em)local _eR={}local _eS={}local _eT={}local _eU={}local _eV={}local _eW={}local _eX={}local _eY={}local _eZ={}local function _fa()local _fb=_t[_J.Theme]or _t[_lc(17)]_ea.BackgroundColor3=_fb.bg _ea.BackgroundTransparency=_fb.bgTransp _eb.Color=_fb.stroke _ec.BackgroundColor3=_fb.sidebar _ec.BackgroundTransparency=_fb.sidebarTransp _ed.Color=_fb.stroke _eg.TextColor3=_fb.text _ei.BackgroundColor3=_fb.control _ei.TextColor3=_fb.text _ej.Color=_fb.stroke _em.BackgroundColor3=_fb.sidebar _em.BackgroundTransparency=_fb.sidebarTransp _en.Color=_fb.stroke _eB.BackgroundColor3=_fb.sidebar _eB.BackgroundTransparency=_fb.sidebarTransp _eB.TextColor3=_fb.text _eC.Color=_fb.stroke _eA.BackgroundColor3=_fb.control _eA.BackgroundTransparency=math.clamp(_fb.cardTransp,0.05,0.65)_eA.TextColor3=_fb.text for _fc,_fd in ipairs({_es,_et,_eu})do _fd.TextColor3=_fb.subText end _ey.TextColor3=_fb.text _ez.TextColor3=_fb.subText _ex.ImageColor3=_fb.text for _fe,_ff in ipairs(_eT)do _ff.BackgroundColor3=_fb.card _ff.BackgroundTransparency=_fb.cardTransp local _fg=_ff:FindFirstChildOfClass(_lc(41))if _fg then _fg.Color=_fb.stroke end end for _fh,_fi in ipairs(_eU)do _fi.BackgroundColor3=_fb.control _fi.BackgroundTransparency=math.clamp(_fb.cardTransp,0.05,0.65)_fi.TextColor3=_fb.text end for _fj,_fk in ipairs(_eV)do _fk.TextColor3=_fb.text end for _fl,_fm in ipairs(_eW)do _fm.TextColor3=_fb.subText end for _fn,_fo in pairs(_eS)do local _fp=(_eR[_fn]and _eR[_fn].root.Visible)_fo.BackgroundColor3=_fp and _fb.control or _fb.sidebar _fo.BackgroundTransparency=_fp and 0.08 or _fb.sidebarTransp _fo.TextColor3=_fp and _fb.text or _fb.subText local _fq=_fo:FindFirstChildOfClass(_lc(42))if _fq then _fq.ImageColor3=_fp and _fb.text or _fb.subText end local _fr=_fo:FindFirstChildOfClass(_lc(43))if _fr then _fr.TextColor3=_fp and _fb.text or _fb.subText end end for _fs,_ft in ipairs(_eX)do _ft()end for _fu,_fv in ipairs(_eY)do _fv()end for _fw,_fx in ipairs(_eZ)do _fx()end end local function _fy(_fz)local _fA=Instance.new(_lc(39))_fA.Name=_fz _fA.Size=UDim2.new((-7297+7298),(-9464+9464),(1259-1258),-(6722-6642))_fA.Position=UDim2.new((8051-8051),(8223-8223),(2248-2248),(-841+921))_fA.BackgroundTransparency=(-6858+6859)_fA.Visible=false _fA.Parent=_ev local function _fB(_fC)local _fD=Instance.new(_lc(70))_fD.Size=UDim2.new(0.49,(7369-7369),(7983-7982),(-2868+2868))_fD.Position=UDim2.new(_fC,(7448-7448),(4288-4288),(1102-1102))_fD.BackgroundColor3=Color3.fromRGB((-2067+2084),(9293-9275),(8123-8101))_fD.BackgroundTransparency=0.12 _fD.BorderSizePixel=(2130-2130)_fD.ScrollBarThickness=(917-915)_fD.ScrollBarImageColor3=Color3.fromRGB((2778-2708),(-7841+7916),(9448-9362))_fD.CanvasSize=UDim2.new((-3421+3421),(-2559+2559),(-1491+1491),(6893-6893))_fD.AutomaticCanvasSize=Enum.AutomaticSize.Y _fD.Parent=_fA Instance.new(_lc(40),_fD).CornerRadius=UDim.new((-9566+9566),(-8312+8320))local _fE=Instance.new(_lc(41),_fD)_fE.Color=Color3.fromRGB((-432+468),(1062-1023),(-1994+2040))_fE.Thickness=(-471+472)table.insert(_eT,_fD)local _fF=Instance.new(_lc(71),_fD)_fF.PaddingLeft=UDim.new((-7079+7079),(-1690+1702))_fF.PaddingRight=UDim.new((2419-2419),(-6554+6566))_fF.PaddingTop=UDim.new((-6121+6121),(5857-5847))_fF.PaddingBottom=UDim.new((6733-6733),(1820-1810))local _fG=Instance.new(_lc(72),_fD)_fG.Padding=UDim.new((-5243+5243),(5782-5775))local _fH=Instance.new(_lc(43))_fH.Size=UDim2.new((-4186+4187),(9251-9251),(1325-1325),(-9297+9313))_fH.BackgroundTransparency=(6536-6535)_fH.Text=_lc(73)_fH.TextColor3=Color3.fromRGB((2624-2492),(-282+420),(-7341+7491))_fH.TextSize=(-3900+3910)_fH.Font=Enum.Font.GothamBold _fH.TextXAlignment=Enum.TextXAlignment.Left _fH.Parent=_fD table.insert(_eW,_fH)return _fD end local _fI=_fB((-7571+7571))local _fJ=_fB(0.51)_eR[_fz]={root=_fA,left=_fI,right=_fJ}return _fI,_fJ end local _fK={[_lc(66)]={sub=_lc(67),pill=_lc(68),icon=_q.aim},[_lc(64)]={sub=_lc(74),pill=_lc(75),icon=_q.visuals},[_lc(65)]={sub=_lc(76),pill=_lc(65),icon=_q.settings},[_lc(77)]={sub=_lc(78),pill=_lc(79),icon=_q.configs},[_lc(80)]={sub=_lc(81),pill=_lc(82),icon=_q.logs},}local function _fL(_fM)for _fN,_fO in pairs(_eR)do _fO.root.Visible=(_fN==_fM)end local _fP=_fK[_fM]if _fP then _ey.Text=_fM _ez.Text=_fP.sub _eA.Text=_fP.pill _ex.Image=_fP.icon end _fa()end local _fQ={{name=_lc(66),y=(-8185+8217),icon=_q.aim},{name=_lc(64),y=(-1198+1294),icon=_q.visuals},{name=_lc(65),y=(-421+581),icon=_q.settings},{name=_lc(77),y=(9535-9343),icon=_q.configs},{name=_lc(80),y=(507-283),icon=_q.logs},}for _fR,_fS in ipairs(_fQ)do local _fT=Instance.new(_lc(58))_fT.Size=UDim2.new((-7410+7411),-(1015-999),(-9724+9724),(7994-7966))_fT.Position=UDim2.new((-2076+2076),(4188-4180),(4754-4754),_fS.y)_fT.BackgroundColor3=Color3.fromRGB((-9025+9038),(-149+163),(-4035+4052))_fT.BackgroundTransparency=0.10 _fT.Text=""_fT.BorderSizePixel=(-8922+8922)_fT.Parent=_em Instance.new(_lc(40),_fT).CornerRadius=UDim.new((-2768+2768),(-9743+9749))local _fU=Instance.new(_lc(42))_fU.Size=UDim2.new((3788-3788),(-339+353),(-6027+6027),(-4912+4926))_fU.Position=UDim2.new((-3955+3955),(132-122),0.5,-(9108-9101))_fU.BackgroundTransparency=(1348-1347)_fU.Image=_fS.icon _fU.Parent=_fT local _fV=Instance.new(_lc(43))_fV.Size=UDim2.new((9848-9847),-(5059-5025),(-7746+7747),(-25+25))_fV.Position=UDim2.new((684-684),(-8557+8587),(9974-9974),(-6073+6073))_fV.BackgroundTransparency=(7503-7502)_fV.Text=_fS.name _fV.TextColor3=Color3.fromRGB((-4122+4272),(8721-8566),(-9457+9623))_fV.TextSize=(8921-8909)_fV.Font=Enum.Font.GothamMedium _fV.TextXAlignment=Enum.TextXAlignment.Left _fV.TextTruncate=Enum.TextTruncate.AtEnd _fV.Parent=_fT _eS[_fS.name]=_fT _fT.MouseButton1Click:Connect(function()_fL(_fS.name)end)end local _fW=nil local _fX={}local function _fY(_fZ,_ga,_gb,_gc,_gd,_ge)local _gf=_t[_J.Theme]or _t[_lc(17)]local _gg=_gb~=nil and _gb~=""local _gh=Instance.new(_lc(39))_gh.Size=UDim2.new((-8187+8188),(6834-6834),(3318-3318),_gg and(1479-1437)or(-9597+9625))_gh.BackgroundTransparency=(9258-9257)_gh.Parent=_fZ local _gi=(not _s and _gc)and(3083-2991)or(-8193+8237)local _gj=Instance.new(_lc(43))_gj.Size=UDim2.new((-5398+5399),-_gi,(-9143+9143),(-5037+5054))_gj.Position=UDim2.new((-188+188),(-6208+6208),(6433-6433),_gg and(-7452+7453)or(-2908+2913))_gj.BackgroundTransparency=(6930-6929)_gj.Text=_ga _gj.TextColor3=_gf.text _gj.TextSize=(2565-2553)_gj.Font=Enum.Font.GothamMedium _gj.TextXAlignment=Enum.TextXAlignment.Left _gj.TextTruncate=Enum.TextTruncate.AtEnd _gj.Parent=_gh table.insert(_eV,_gj)if _gg then local _gk=Instance.new(_lc(43))_gk.Size=UDim2.new((2703-2702),-(-565+611),(397-397),(-1409+1425))_gk.Position=UDim2.new((-3370+3370),(6265-6265),(-5849+5849),(-3354+3375))_gk.BackgroundTransparency=(-258+259)_gk.Text=_gb _gk.TextColor3=_gf.subText _gk.TextSize=(5731-5721)_gk.Font=Enum.Font.Gotham _gk.TextXAlignment=Enum.TextXAlignment.Left _gk.TextTruncate=Enum.TextTruncate.AtEnd _gk.Parent=_gh table.insert(_eW,_gk)end local _gl=Instance.new(_lc(58))_gl.Size=UDim2.new((8074-8074),(-5544+5582),(6082-6082),(3222-3202))_gl.Position=UDim2.new((9056-9055),-(-1853+1891),0.5,-(4581-4571))_gl.Text=""_gl.BorderSizePixel=(-5367+5367)_gl.Parent=_gh Instance.new(_lc(40),_gl).CornerRadius=UDim.new((6871-6870),(-2594+2594))local _gm=Instance.new(_lc(39))_gm.Size=UDim2.new((9682-9682),(5155-5141),(6065-6065),(-2353+2367))_gm.BorderSizePixel=(7544-7544)_gm.Parent=_gl Instance.new(_lc(40),_gm).CornerRadius=UDim.new((1657-1656),(-9826+9826))local function _gn()local _go=_t[_J.Theme]or _t[_lc(17)]local _gp=_gd()_gl.BackgroundColor3=_gp and _go.accent or _go.trackOff _gm.BackgroundColor3=_gp and _go.accentDark or _go.text _gm.Position=_gp and UDim2.new((1497-1496),-(6588-6571),0.5,-(7740-7733))or UDim2.new((2406-2406),(-5239+5242),0.5,-(-2276+2283))end _gn()table.insert(_eX,_gn)_gl.MouseButton1Click:Connect(function()_ge(not _gd())_gn()end)if(not _s)and _gc then local _gq=Instance.new(_lc(58))_gq.Size=UDim2.new((-8568+8568),(3540-3496),(202-202),(6896-6876))_gq.Position=UDim2.new((-2626+2627),-(9556-9470),0.5,-(9269-9259))_gq.BackgroundColor3=_gf.control _gq.TextColor3=_gf.subText _gq.TextSize=(-6065+6075)_gq.Font=Enum.Font.GothamMedium _gq.BorderSizePixel=(3384-3384)_gq.Parent=_gh Instance.new(_lc(40),_gq).CornerRadius=UDim.new((-2274+2274),(9432-9427))table.insert(_eU,_gq)local function _gr()_gq.Text=tostring(_J.Keybinds[_gc]or _lc(23))end _gr()_fX[_gc]=_gr _gq.MouseButton1Click:Connect(function()_fW=_gc _gq.Text=_lc(83)end)end return _gn end local function _gs(_gt,_gu,_gv,_gw,_gx,_gy,_gz)local _gA=_t[_J.Theme]or _t[_lc(17)]local _gB=Instance.new(_lc(39))_gB.Size=UDim2.new((6019-6018),(4421-4421),(1695-1695),(7284-7248))_gB.BackgroundTransparency=(-5654+5655)_gB.Parent=_gt local _gC=Instance.new(_lc(43))_gC.Size=UDim2.new(0.7,(-8148+8148),(-2153+2153),(3833-3817))_gC.Position=UDim2.new((-3829+3829),(-7544+7544),(-2761+2761),(-5534+5534))_gC.BackgroundTransparency=(6079-6078)_gC.Text=_gu _gC.TextColor3=_gA.text _gC.TextSize=(4537-4525)_gC.Font=Enum.Font.GothamMedium _gC.TextXAlignment=Enum.TextXAlignment.Left _gC.TextTruncate=Enum.TextTruncate.AtEnd _gC.Parent=_gB table.insert(_eV,_gC)local _gD=Instance.new(_lc(43))_gD.Size=UDim2.new(0.28,(-6079+6079),(5484-5484),(-2739+2755))_gD.Position=UDim2.new(0.72,(-8897+8897),(-6286+6286),(5981-5981))_gD.BackgroundTransparency=(-1997+1998)_gD.TextColor3=_gA.subText _gD.TextSize=(9095-9084)_gD.Font=Enum.Font.GothamMedium _gD.TextXAlignment=Enum.TextXAlignment.Right _gD.Parent=_gB table.insert(_eW,_gD)local _gE=Instance.new(_lc(39))_gE.Size=UDim2.new((9327-9326),(-9901+9901),(-6291+6291),(9193-9190))_gE.Position=UDim2.new((1897-1897),(-6242+6242),(779-779),(-4996+5020))_gE.BackgroundColor3=_gA.trackOff _gE.BorderSizePixel=(1414-1414)_gE.Parent=_gB local _gF=Instance.new(_lc(39))_gF.Size=UDim2.new((-8043+8043),(-694+705),(-2112+2112),(-1531+1542))_gF.AnchorPoint=Vector2.new(0.5,0.5)_gF.Position=UDim2.new((4503-4503),(-3298+3298),0.5,(-3608+3608))_gF.BackgroundColor3=_gA.accent _gF.BorderSizePixel=(-9152+9152)_gF.Parent=_gE Instance.new(_lc(40),_gF).CornerRadius=UDim.new((-3384+3385),(-2635+2635))local function _gG()local _gH=_t[_J.Theme]or _t[_lc(17)]_gE.BackgroundColor3=_gH.trackOff _gF.BackgroundColor3=_gH.accent local _gI=math.clamp(math.round(tonumber(_gx())or _gv),_gv,_gw)local _gJ=(_gI-_gv)/math.max(_gw-_gv,(9247-9246))_gF.Position=UDim2.new(_gJ,(-1832+1832),0.5,(7462-7462))_gD.Text=tostring(_gI)..(_gz or"")end _gG()table.insert(_eY,_gG)local _gK=false _gE.InputBegan:Connect(function(_gL)if _gL.UserInputType==Enum.UserInputType.MouseButton1 or _gL.UserInputType==Enum.UserInputType.Touch then _gK=true local _gM=math.clamp((_gL.Position.X-_gE.AbsolutePosition.X)/math.max(_gE.AbsoluteSize.X,(8000-7999)),(2891-2891),(-3228+3229))_gy(math.clamp(math.round(_gv+_gM*(_gw-_gv)),_gv,_gw))_gG()end end)_f.InputChanged:Connect(function(_gN)if _gK and(_gN.UserInputType==Enum.UserInputType.MouseMovement or _gN.UserInputType==Enum.UserInputType.Touch)then local _gO=math.clamp((_gN.Position.X-_gE.AbsolutePosition.X)/math.max(_gE.AbsoluteSize.X,(9217-9216)),(-7326+7326),(4945-4944))_gy(math.clamp(math.round(_gv+_gO*(_gw-_gv)),_gv,_gw))_gG()end end)_f.InputEnded:Connect(function(_gP)if _gP.UserInputType==Enum.UserInputType.MouseButton1 or _gP.UserInputType==Enum.UserInputType.Touch then _gK=false end end)return _gG end local function _gQ(_gR,_gS,_gT,_gU)local _gV=_t[_J.Theme]or _t[_lc(17)]local _gW=Instance.new(_lc(39))_gW.Size=UDim2.new((-4886+4887),(-4734+4734),(4826-4826),(5069-5041))_gW.BackgroundTransparency=(-1123+1124)_gW.Parent=_gR local _gX=Instance.new(_lc(43))_gX.Size=UDim2.new(0.42,(6260-6260),(-5793+5794),(998-998))_gX.BackgroundTransparency=(-5114+5115)_gX.Text=_gS _gX.TextColor3=_gV.text _gX.TextSize=(9930-9919)_gX.Font=Enum.Font.GothamMedium _gX.TextXAlignment=Enum.TextXAlignment.Left _gX.TextTruncate=Enum.TextTruncate.AtEnd _gX.Parent=_gW table.insert(_eV,_gX)local _gY=Instance.new(_lc(84))_gY.Size=UDim2.new(0.55,(6701-6701),(5452-5452),(-8227+8249))_gY.Position=UDim2.new(0.45,(-6505+6505),0.5,-(-7225+7236))_gY.BackgroundColor3=_gV.control _gY.TextColor3=_gV.text _gY.TextSize=(-1814+1824)_gY.Font=Enum.Font.Code _gY.BorderSizePixel=(6919-6919)_gY.ClearTextOnFocus=false _gY.Parent=_gW Instance.new(_lc(40),_gY).CornerRadius=UDim.new((2645-2645),(-8241+8247))table.insert(_eU,_gY)local function _gZ()local _ha=_gT()_gY.Text=string.format(_lc(85),_ha[(-8248+8249)]or(-8140+8375),_ha[(-7095+7097)]or(1049-809),_ha[(-4217+4220)]or(-8909+9157))end _gZ()_gY.FocusLost:Connect(function()_gU(_C(_gY.Text,_gT()))_gZ()end)return _gZ end local function _hb(_hc,_hd,_he,_hf)local _hg=_t[_J.Theme]or _t[_lc(17)]local _hh=Instance.new(_lc(39))_hh.Size=UDim2.new((6611-6610),(-3001+3001),(9553-9553),(_hf and#_hf>(2375-2375))and(-8965+9013)or(-8958+8986))_hh.BackgroundColor3=_hg.control _hh.BackgroundTransparency=0.2 _hh.BorderSizePixel=(1583-1583)_hh.Parent=_hc Instance.new(_lc(40),_hh).CornerRadius=UDim.new((5737-5737),(6712-6706))table.insert(_eT,_hh)local _hi=Instance.new(_lc(43))_hi.Size=UDim2.new(0.58,-(4765-4757),(9189-9189),(3884-3864))_hi.Position=UDim2.new((-9300+9300),(5345-5337),(-5255+5255),(7702-7698))_hi.BackgroundTransparency=(-9372+9373)_hi.Text=_hd _hi.TextColor3=_hg.text _hi.TextSize=(7819-7808)_hi.Font=Enum.Font.GothamMedium _hi.TextXAlignment=Enum.TextXAlignment.Left _hi.TextTruncate=Enum.TextTruncate.AtEnd _hi.Parent=_hh table.insert(_eV,_hi)local _hj=Instance.new(_lc(58))_hj.Size=UDim2.new((6383-6383),(410-334),(6518-6518),(1490-1470))_hj.Position=UDim2.new((-2976+2977),-(6485-6403),(8982-8982),(591-587))_hj.BackgroundColor3=_hg.card _hj.TextColor3=_hg.text _hj.TextSize=(-3830+3840)_hj.Font=Enum.Font.GothamBold _hj.BorderSizePixel=(-910+910)_hj.Parent=_hh Instance.new(_lc(40),_hj).CornerRadius=UDim.new((164-164),(-9834+9839))table.insert(_eU,_hj)local function _hk()_hj.Text=tostring(_J.Keybinds[_he]or _lc(23))end _hk()local _hl=_fX[_he]_fX[_he]=function()if _hl then _hl()end _hk()end _hj.MouseButton1Click:Connect(function()_fW=_he _hj.Text=_lc(86)end)if _hf and#_hf>(-8462+8462)then local _hm=Instance.new(_lc(39))_hm.Size=UDim2.new((-4738+4739),-(4575-4559),(9971-9971),(8939-8921))_hm.Position=UDim2.new((-7859+7859),(-8308+8316),(2314-2314),(-6723+6749))_hm.BackgroundTransparency=(-5748+5749)_hm.Parent=_hh local _hn=#_hf local _ho=(-1866+1870)local _hp=_ho*(_hn-(-7643+7644))for _hq,_hr in ipairs(_hf)do local _hs=Instance.new(_lc(58))_hs.Size=UDim2.new((-8086+8087)/_hn,-_hp/_hn,(-3992+3993),(-3281+3281))_hs.Position=UDim2.new((_hq-(3344-3343))/_hn,(_hq-(-5310+5311))*(_ho-_hp/_hn),(-5710+5710),(5860-5860))_hs.BackgroundColor3=_hg.card _hs.TextColor3=_hg.subText _hs.Text=_hr _hs.TextSize=(6377-6368)_hs.Font=Enum.Font.GothamMedium _hs.BorderSizePixel=(8680-8680)_hs.Parent=_hm Instance.new(_lc(40),_hs).CornerRadius=UDim.new((-7526+7526),(5259-5255))table.insert(_eU,_hs)_hs.MouseButton1Click:Connect(function()_J.Keybinds[_he]=_hr if _fX[_he]then _fX[_he]()end end)end end end local _ht,_hu=_fy(_lc(66))local _hv,_hw=_fy(_lc(64))local _hx,_hy=_fy(_lc(65))local _hz,_hA=_fy(_lc(77))local _hB,_hC=_fy(_lc(80))local _hE=_fY(_ht,_lc(66),nil,_lc(87),function()return _J.SilentAim end,function(_hD)_J.SilentAim=_hD end)local _hG=_fY(_ht,_lc(88),nil,_lc(89),function()return _J.WallCheck end,function(_hF)_J.WallCheck=_hF end)local _hI=_fY(_ht,_lc(90),nil,nil,function()return _J.ShowFOV end,function(_hH)_J.ShowFOV=_hH end)local _hK=_fY(_ht,_lc(91),_lc(92),_lc(93),function()return _J.SmartHitChance end,function(_hJ)_J.SmartHitChance=_hJ end)local _hM=_fY(_ht,_lc(94),nil,nil,function()return _J.ShowHitTag end,function(_hL)_J.ShowHitTag=_hL end)local _hN=Instance.new(_lc(39))_hN.Size=UDim2.new((2643-2642),(-5085+5085),(9953-9953),(6965-6937))_hN.BackgroundTransparency=(-3229+3230)_hN.Parent=_ht local _hO=Instance.new(_lc(43))_hO.Size=UDim2.new(0.18,(-8949+8949),(-2458+2459),(9861-9861))_hO.BackgroundTransparency=(1143-1142)_hO.Text=_lc(95)_hO.TextColor3=Color3.fromRGB((-3796+4036),(8884-8641),(-5204+5452))_hO.TextSize=(-8052+8064)_hO.Font=Enum.Font.GothamMedium _hO.TextXAlignment=Enum.TextXAlignment.Left _hO.Parent=_hN table.insert(_eV,_hO)local _hP=Instance.new(_lc(84))_hP.Size=UDim2.new((57-57),(-6184+6230),(7505-7505),(-2215+2237))_hP.Position=UDim2.new(0.19,(-7202+7202),0.5,-(-9797+9808))_hP.BackgroundColor3=Color3.fromRGB((-6704+6728),(1062-1036),(-9607+9638))_hP.Text=tostring(_J.FOVPixels)_hP.TextColor3=Color3.fromRGB((-4685+4925),(910-667),(2759-2511))_hP.TextSize=(-8141+8152)_hP.Font=Enum.Font.GothamBold _hP.BorderSizePixel=(5318-5318)_hP.Parent=_hN Instance.new(_lc(40),_hP).CornerRadius=UDim.new((-3255+3255),(6570-6564))table.insert(_eU,_hP)local _hQ=Instance.new(_lc(43))_hQ.Size=UDim2.new(0.54,(-3440+3440),(-9238+9239),(9082-9082))_hQ.Position=UDim2.new(0.46,(-5168+5168),(-8145+8145),(-3215+3215))_hQ.BackgroundTransparency=(8396-8395)_hQ.Text=_lc(96)_hQ.TextColor3=Color3.fromRGB((-8932+9064),(187-49),(-2061+2211))_hQ.TextSize=(2866-2856)_hQ.Font=Enum.Font.Gotham _hQ.TextXAlignment=Enum.TextXAlignment.Right _hQ.Parent=_hN table.insert(_eW,_hQ)_hP.FocusLost:Connect(function()local _hR=tonumber(_hP.Text)if _hR then _J.FOVPixels=math.clamp(_hR,(-341+351),(-6406+7006))end _hP.Text=tostring(_J.FOVPixels)end)local _hT=_gs(_ht,_lc(91),(-9961+9971),(-1347+1441),function()return _J.HitChance end,function(_hS)_J.HitChance=math.min(_hS,(-4466+4560))end,_lc(97))local _hU=Instance.new(_lc(39))_hU.Size=UDim2.new((9450-9449),(4888-4888),(9720-9720),(-6229+6285))_hU.BackgroundColor3=Color3.fromRGB((323-299),(5869-5843),(8701-8670))_hU.BackgroundTransparency=0.15 _hU.BorderSizePixel=(3325-3325)_hU.Parent=_hu Instance.new(_lc(40),_hU).CornerRadius=UDim.new((3430-3430),(-6532+6539))local _hV=Instance.new(_lc(43))_hV.Size=UDim2.new((-7525+7526),-(727-711),(-1495+1495),(5546-5530))_hV.Position=UDim2.new((-7928+7928),(-8750+8760),(-1500+1500),(4027-4023))_hV.BackgroundTransparency=(-2322+2323)_hV.Text=_lc(98)_hV.TextColor3=Color3.fromRGB((2446-2206),(5913-5670),(-7580+7828))_hV.TextSize=(7682-7671)_hV.Font=Enum.Font.GothamBold _hV.TextXAlignment=Enum.TextXAlignment.Left _hV.Parent=_hU table.insert(_eV,_hV)local _hW=Instance.new(_lc(39))_hW.Size=UDim2.new((4407-4406),-(7045-7029),(5983-5983),(4712-4688))_hW.Position=UDim2.new((-7301+7301),(3710-3702),(6713-6713),(8584-8560))_hW.BackgroundTransparency=(5887-5886)_hW.Parent=_hU local _hX={{id=_lc(20),label=_lc(20)},{id=_lc(32),label=_lc(32)},}local _hY={}local function _hZ()local _ia=_t[_J.Theme]or _t[_lc(17)]_hU.BackgroundColor3=_ia.control _hU.BackgroundTransparency=math.clamp(_ia.cardTransp,0.05,0.65)for _ib,_ic in ipairs(_hX)do local _id=_hY[_ic.id]if _id then local _ie=(_J.AimPartMode==_ic.id)_id.BackgroundColor3=_ie and _ia.accent or _ia.card _id.BackgroundTransparency=_ie and 0.05 or math.clamp(_ia.cardTransp,0.05,0.65)_id.TextColor3=_ie and _ia.accentDark or _ia.text end end end table.insert(_eZ,_hZ)for _if,_ig in ipairs(_hX)do local _ih=Instance.new(_lc(58))_ih.Size=UDim2.new(0.485,(4661-4661),(-4629+4630),(653-653))_ih.Position=UDim2.new((_if-(9326-9325))*0.515,(7924-7924),(-8255+8255),(5794-5794))_ih.Text=_ig.label _ih.TextSize=(9420-9410)_ih.Font=Enum.Font.GothamMedium _ih.BorderSizePixel=(8510-8510)_ih.Parent=_hW Instance.new(_lc(40),_ih).CornerRadius=UDim.new((4591-4591),(-2634+2639))_hY[_ig.id]=_ih _ih.MouseButton1Click:Connect(function()_J.AimPartMode=_ig.id _hZ()end)end local _ii=Instance.new(_lc(39))_ii.Size=UDim2.new((7445-7444),(-2611+2611),(1911-1911),(-1965+2061))_ii.BackgroundColor3=Color3.fromRGB((8870-8846),(-9802+9828),(-4007+4038))_ii.BackgroundTransparency=0.15 _ii.BorderSizePixel=(-7745+7745)_ii.Parent=_hu Instance.new(_lc(40),_ii).CornerRadius=UDim.new((3996-3996),(610-603))local _ij=Instance.new(_lc(43))_ij.Size=UDim2.new((-8988+8989),-(-2788+2804),(-934+934),(-8041+8057))_ij.Position=UDim2.new((6844-6844),(6718-6708),(7258-7258),(3548-3543))_ij.BackgroundTransparency=(9514-9513)_ij.Text=_lc(99)_ij.TextColor3=Color3.fromRGB((4220-3980),(793-550),(2132-1884))_ij.TextSize=(-7335+7346)_ij.Font=Enum.Font.GothamBold _ij.TextXAlignment=Enum.TextXAlignment.Left _ij.Parent=_ii table.insert(_eV,_ij)local _ik=Instance.new(_lc(39))_ik.Size=UDim2.new((6117-6116),-(-5568+5584),(1972-1972),(7431-7367))_ik.Position=UDim2.new((2617-2617),(4328-4320),(-474+474),(-4607+4632))_ik.BackgroundTransparency=(4216-4215)_ik.Parent=_ii local _il=Instance.new(_lc(100),_ik)_il.CellSize=UDim2.new(0.315,(4404-4404),(-4413+4413),(-5784+5813))_il.CellPadding=UDim2.new(0.025,(2844-2844),(-4297+4297),(2901-2895))local _im={}local function _in()local _io=_t[_J.Theme]or _t[_lc(17)]_ii.BackgroundColor3=_io.control _ii.BackgroundTransparency=math.clamp(_io.cardTransp,0.05,0.65)for _ip,_iq in ipairs(_im)do local _ir=(_ip==_J.FOVStyle)_iq.BackgroundColor3=_ir and _io.accent or _io.card _iq.BackgroundTransparency=_ir and 0.05 or math.clamp(_io.cardTransp,0.05,0.65)_iq.TextColor3=_ir and _io.accentDark or _io.text end end table.insert(_eZ,_in)for _is=(-1398+1399),(1270-1265)do local _it=Instance.new(_lc(58))_it.Text=_lc(101)..tostring(_is)_it.TextSize=(-2132+2143)_it.Font=Enum.Font.GothamMedium _it.BorderSizePixel=(-257+257)_it.Parent=_ik Instance.new(_lc(40),_it).CornerRadius=UDim.new((-9274+9274),(8010-8004))_im[_is]=_it _it.MouseButton1Click:Connect(function()_cj(_is)_in()end)end local _iv=_gQ(_hu,_lc(102),function()return _J.FOVColor end,function(_iu)_J.FOVColor=_iu end)local _ix=_fY(_hu,_lc(103),_lc(104),_lc(105),function()return _J.StreamProof end,function(_iw)_J.StreamProof=_iw end)local _iz=_fY(_hv,_lc(106),nil,_lc(107),function()return _J.ESPEnabled end,function(_iy)_J.ESPEnabled=_iy end)local _iB=_fY(_hv,_lc(108),nil,_lc(109),function()return _J.Box3D end,function(_iA)_J.Box3D=_iA end)local _iD=_fY(_hv,_lc(110),nil,_lc(55),function()return _J.GlowChams end,function(_iC)_J.GlowChams=_iC end)local _iF=_fY(_hv,_lc(111),nil,nil,function()return _J.ESPInfo end,function(_iE)_J.ESPInfo=_iE end)local _iH=_gQ(_hw,_lc(112),function()return _J.BoxColor end,function(_iG)_J.BoxColor=_iG end)local _iJ=_gQ(_hw,_lc(113),function()return _J.ChamsPrimary end,function(_iI)_J.ChamsPrimary=_iI end)local _iL=_gQ(_hw,_lc(114),function()return _J.ChamsSecondary end,function(_iK)_J.ChamsSecondary=_iK end)local _iN=_gQ(_hw,_lc(115),function()return _J.TextColor end,function(_iM)_J.TextColor=_iM end)local _iO=Instance.new(_lc(39))_iO.Size=UDim2.new((3276-3275),(1337-1337),(8848-8848),(2895-2787))_iO.BackgroundColor3=Color3.fromRGB((4935-4911),(-6624+6650),(-7076+7107))_iO.BackgroundTransparency=0.15 _iO.BorderSizePixel=(8305-8305)_iO.Parent=_hx Instance.new(_lc(40),_iO).CornerRadius=UDim.new((1286-1286),(1296-1289))local _iP=Instance.new(_lc(43))_iP.Size=UDim2.new((-8038+8039),-(604-588),(9786-9786),(8266-8248))_iP.Position=UDim2.new((-1558+1558),(-5259+5269),(-8073+8073),(-5127+5133))_iP.BackgroundTransparency=(1279-1278)_iP.Text=_lc(116)_iP.TextColor3=Color3.fromRGB((-742+982),(7401-7158),(9549-9301))_iP.TextSize=(-7463+7475)_iP.Font=Enum.Font.GothamBold _iP.TextXAlignment=Enum.TextXAlignment.Left _iP.Parent=_iO table.insert(_eV,_iP)local _iQ=Instance.new(_lc(39))_iQ.Size=UDim2.new((-6234+6235),-(2796-2780),(-5396+5396),(7301-7229))_iQ.Position=UDim2.new((5722-5722),(-6917+6925),(2459-2459),(-1041+1069))_iQ.BackgroundTransparency=(7999-7998)_iQ.Parent=_iO local _iR=Instance.new(_lc(100),_iQ)_iR.CellSize=UDim2.new(0.485,(7165-7165),(7076-7076),(-3832+3864))_iR.CellPadding=UDim2.new(0.03,(-9256+9256),(8271-8271),(5630-5624))local _iS={_lc(17),_lc(18),_lc(19)}local _iT={}local function _iU()local _iV=_t[_J.Theme]or _t[_lc(17)]_iO.BackgroundColor3=_iV.control _iO.BackgroundTransparency=math.clamp(_iV.cardTransp,0.05,0.65)for _iW,_iX in ipairs(_iS)do local _iY=_iT[_iX]if _iY then local _iZ=(_J.Theme==_iX)_iY.BackgroundColor3=_iZ and _iV.accent or _iV.card _iY.BackgroundTransparency=_iZ and 0.05 or math.clamp(_iV.cardTransp,0.05,0.65)_iY.TextColor3=_iZ and _iV.accentDark or _iV.text end end end table.insert(_eZ,_iU)for _ja,_jb in ipairs(_iS)do local _jc=Instance.new(_lc(58))_jc.Text=_jb _jc.TextSize=(-9966+9977)_jc.Font=Enum.Font.GothamMedium _jc.BorderSizePixel=(4655-4655)_jc.Parent=_iQ Instance.new(_lc(40),_jc).CornerRadius=UDim.new((718-718),(4662-4656))_iT[_jb]=_jc _jc.MouseButton1Click:Connect(function()_J.Theme=_jb _fa()end)end local _jd=Instance.new(_lc(43))_jd.Size=UDim2.new((6117-6116),(4763-4763),(8104-8104),(3490-3458))_jd.BackgroundTransparency=(1976-1975)_jd.Text=_lc(117)_jd.TextColor3=Color3.fromRGB((4016-3884),(5307-5169),(2714-2564))_jd.TextSize=(5239-5229)_jd.Font=Enum.Font.Gotham _jd.TextWrapped=true _jd.TextXAlignment=Enum.TextXAlignment.Left _jd.Parent=_hx table.insert(_eW,_jd)_hb(_hy,_lc(118),_lc(119),{_lc(21),_lc(120),_lc(121),_lc(22)})_hb(_hy,_lc(122),_lc(87),{_lc(22),_lc(21),_lc(23)})_hb(_hy,_lc(88),_lc(89),{_lc(23),_lc(22),_lc(121)})_hb(_hy,_lc(106),_lc(107),{_lc(23),_lc(21),_lc(121)})_hb(_hy,_lc(108),_lc(109),{_lc(23),_lc(22),_lc(120)})_hb(_hy,_lc(110),_lc(55),{_lc(23),_lc(121),_lc(23)})local _je=Instance.new(_lc(84))_je.Size=UDim2.new((-1515+1516),(2417-2417),(-6369+6369),(-3818+3846))_je.BackgroundColor3=Color3.fromRGB((-1423+1447),(2521-2495),(7185-7154))_je.Text=_bB _je.PlaceholderText=_lc(123)_je.TextColor3=Color3.fromRGB((950-710),(9932-9689),(7541-7293))_je.TextSize=(-1584+1595)_je.Font=Enum.Font.GothamMedium _je.BorderSizePixel=(-8095+8095)_je.ClearTextOnFocus=false _je.Parent=_hz Instance.new(_lc(40),_je).CornerRadius=UDim.new((410-410),(-726+732))table.insert(_eU,_je)local _jf=Instance.new(_lc(39))_jf.Size=UDim2.new((5873-5872),(2799-2799),(8367-8367),(-3921+3947))_jf.BackgroundTransparency=(-5113+5114)_jf.Parent=_hz local _jg=Instance.new(_lc(58))_jg.Size=UDim2.new(0.485,(-860+860),(-4565+4566),(5870-5870))_jg.Position=UDim2.new((7454-7454),(9591-9591),(-6404+6404),(-485+485))_jg.BackgroundColor3=Color3.fromRGB((6424-6400),(335-309),(-3406+3437))_jg.Text=_lc(124)_jg.TextColor3=Color3.fromRGB((3997-3757),(5853-5610),(-7777+8025))_jg.TextSize=(-3688+3699)_jg.Font=Enum.Font.GothamBold _jg.BorderSizePixel=(3875-3875)_jg.Parent=_jf Instance.new(_lc(40),_jg).CornerRadius=UDim.new((-1615+1615),(-6743+6749))table.insert(_eU,_jg)local _jh=Instance.new(_lc(58))_jh.Size=UDim2.new(0.485,(-5326+5326),(-2026+2027),(-426+426))_jh.Position=UDim2.new(0.515,(-6966+6966),(-5808+5808),(7143-7143))_jh.BackgroundColor3=Color3.fromRGB((-6873+6897),(8761-8735),(9212-9181))_jh.Text=_lc(125)_jh.TextColor3=Color3.fromRGB((4313-4073),(4481-4238),(8798-8550))_jh.TextSize=(-1219+1230)_jh.Font=Enum.Font.GothamBold _jh.BorderSizePixel=(-7879+7879)_jh.Parent=_jf Instance.new(_lc(40),_jh).CornerRadius=UDim.new((-7287+7287),(-6277+6283))table.insert(_eU,_jh)local _ji=Instance.new(_lc(39))_ji.Size=UDim2.new((-1993+1994),(-9228+9228),(9373-9373),(-7385+7411))_ji.BackgroundTransparency=(369-368)_ji.Parent=_hz local _jj=Instance.new(_lc(58))_jj.Size=UDim2.new(0.485,(-1882+1882),(509-508),(1842-1842))_jj.Position=UDim2.new((-4504+4504),(-4733+4733),(-4188+4188),(-8916+8916))_jj.BackgroundColor3=Color3.fromRGB((-1008+1032),(6516-6490),(-137+168))_jj.Text=_lc(126)_jj.TextColor3=Color3.fromRGB((-1847+2087),(-5301+5544),(2797-2549))_jj.TextSize=(-5109+5120)_jj.Font=Enum.Font.GothamMedium _jj.BorderSizePixel=(2275-2275)_jj.Parent=_ji Instance.new(_lc(40),_jj).CornerRadius=UDim.new((2251-2251),(7675-7669))table.insert(_eU,_jj)local _jk=Instance.new(_lc(58))_jk.Size=UDim2.new(0.485,(6073-6073),(-6058+6059),(8291-8291))_jk.Position=UDim2.new(0.515,(9830-9830),(8030-8030),(8833-8833))_jk.BackgroundColor3=Color3.fromRGB((-886+910),(-7792+7818),(-911+942))_jk.Text=_lc(127)_jk.TextColor3=Color3.fromRGB((9337-9097),(9925-9682),(1507-1259))_jk.TextSize=(-9514+9525)_jk.Font=Enum.Font.GothamMedium _jk.BorderSizePixel=(4873-4873)_jk.Parent=_ji Instance.new(_lc(40),_jk).CornerRadius=UDim.new((-1702+1702),(-6009+6015))table.insert(_eU,_jk)local _jm=_fY(_hz,_lc(128),nil,nil,function()return _bA end,function(_jl)_bA=_jl _bC(_bA,_bB)end)local _jn=Instance.new(_lc(43))_jn.Size=UDim2.new((-7292+7293),(9846-9846),(-9228+9228),(7201-7183))_jn.BackgroundTransparency=(149-148)_jn.Text=_lc(129).._n.._lc(130)..(_s and _lc(131)or _lc(132)).._lc(133)_jn.TextColor3=Color3.fromRGB((7365-7233),(9049-8911),(8231-8081))_jn.TextSize=(6458-6448)_jn.Font=Enum.Font.Gotham _jn.TextXAlignment=Enum.TextXAlignment.Left _jn.TextTruncate=Enum.TextTruncate.AtEnd _jn.Parent=_hA table.insert(_eW,_jn)local _jo=Instance.new(_lc(70))_jo.Size=UDim2.new((-3830+3831),(-7653+7653),(-1839+1839),(5228-5146))_jo.BackgroundTransparency=(8382-8381)_jo.ScrollBarThickness=(-2185+2185)_jo.CanvasSize=UDim2.new((4679-4679),(7109-7109),(3805-3805),(-5908+5908))_jo.AutomaticCanvasSize=Enum.AutomaticSize.Y _jo.Parent=_hA Instance.new(_lc(72),_jo).Padding=UDim.new((-6649+6649),(7995-7990))local _jp=Instance.new(_lc(84))_jp.Size=UDim2.new((-7185+7186),(1940-1940),(-4642+4642),(4070-4028))_jp.BackgroundColor3=Color3.fromRGB((5025-5001),(332-306),(-2373+2404))_jp.Text=""_jp.PlaceholderText=_lc(134)_jp.TextColor3=Color3.fromRGB((3289-3049),(3030-2787),(-6343+6591))_jp.TextSize=(1466-1456)_jp.Font=Enum.Font.Code _jp.MultiLine=true _jp.TextWrapped=true _jp.BorderSizePixel=(8255-8255)_jp.ClearTextOnFocus=false _jp.Parent=_hA Instance.new(_lc(40),_jp).CornerRadius=UDim.new((8028-8028),(7530-7524))table.insert(_eU,_jp)local _jq=Instance.new(_lc(39))_jq.Size=UDim2.new((4588-4587),(-4962+4962),(-4760+4760),(3146-3122))_jq.BackgroundTransparency=(9551-9550)_jq.Parent=_hA local _jr=Instance.new(_lc(58))_jr.Size=UDim2.new(0.485,(-1454+1454),(-5352+5353),(-8683+8683))_jr.Position=UDim2.new((7923-7923),(1958-1958),(-5050+5050),(-9497+9497))_jr.BackgroundColor3=Color3.fromRGB((9404-9380),(6262-6236),(6495-6464))_jr.Text=_lc(135)_jr.TextColor3=Color3.fromRGB((4914-4674),(-3228+3471),(6135-5887))_jr.TextSize=(-4181+4192)_jr.Font=Enum.Font.GothamMedium _jr.BorderSizePixel=(-3243+3243)_jr.Parent=_jq Instance.new(_lc(40),_jr).CornerRadius=UDim.new((6957-6957),(-4461+4467))table.insert(_eU,_jr)local _js=Instance.new(_lc(58))_js.Size=UDim2.new(0.485,(8134-8134),(3401-3400),(3175-3175))_js.Position=UDim2.new(0.515,(2052-2052),(5891-5891),(-7509+7509))_js.BackgroundColor3=Color3.fromRGB((650-626),(-6350+6376),(7790-7759))_js.Text=_lc(136)_js.TextColor3=Color3.fromRGB((-9339+9579),(6267-6024),(7178-6930))_js.TextSize=(8658-8647)_js.Font=Enum.Font.GothamMedium _js.BorderSizePixel=(-9211+9211)_js.Parent=_jq Instance.new(_lc(40),_js).CornerRadius=UDim.new((6482-6482),(9165-9159))table.insert(_eU,_js)local _jt={_lc(137),_lc(138),_lc(139),_lc(140),}for _ju,_jv in ipairs(_jt)do local _jw=Instance.new(_lc(43))_jw.Size=UDim2.new((-2495+2496),(4867-4867),(-2247+2247),(-5718+5738))_jw.BackgroundTransparency=(-1688+1689)_jw.Text=_lc(141).._jv _jw.TextColor3=Color3.fromRGB((-5792+6032),(-2530+2773),(-3466+3714))_jw.TextSize=(-5665+5676)_jw.Font=Enum.Font.GothamMedium _jw.TextXAlignment=Enum.TextXAlignment.Left _jw.TextTruncate=Enum.TextTruncate.AtEnd _jw.Parent=_hB table.insert(_eV,_jw)end local _jx={_lc(142),_lc(143),_lc(144),_lc(145),}for _jy,_jz in ipairs(_jx)do local _jA=Instance.new(_lc(43))_jA.Size=UDim2.new((-9754+9755),(1028-1028),(1654-1654),(5951-5931))_jA.BackgroundTransparency=(-3517+3518)_jA.Text=_lc(141).._jz _jA.TextColor3=Color3.fromRGB((7291-7159),(216-78),(-490+640))_jA.TextSize=(8291-8280)_jA.Font=Enum.Font.Gotham _jA.TextXAlignment=Enum.TextXAlignment.Left _jA.TextTruncate=Enum.TextTruncate.AtEnd _jA.Parent=_hC table.insert(_eW,_jA)end local _jB=_bB local function _jC()_hP.Text=tostring(_J.FOVPixels)_iv()_iH()_iJ()_iL()_iN()for _jD,_jE in pairs(_fX)do _jE()end _fa()end local function _jF()local _jG=_t[_J.Theme]or _t[_lc(17)]for _jH,_jI in ipairs(_jo:GetChildren())do if _jI:IsA(_lc(58))then _jI:Destroy()end end for _jJ,_jK in ipairs(_bs())do local _jL=Instance.new(_lc(58))_jL.Size=UDim2.new((-3323+3324),(-3759+3759),(-3719+3719),(-4775+4799))_jL.BackgroundColor3=(_jK==_jB)and _jG.accent or _jG.control _jL.Text=_jK..(_jK==_bB and _lc(146)or"")_jL.TextColor3=(_jK==_jB)and _jG.accentDark or _jG.text _jL.TextSize=(286-275)_jL.Font=Enum.Font.GothamMedium _jL.BorderSizePixel=(-6531+6531)_jL.Parent=_jo Instance.new(_lc(40),_jL).CornerRadius=UDim.new((6374-6374),(-3733+3739))_jL.MouseButton1Click:Connect(function()_jB=_jK _je.Text=_jK if _U(_jK)then _bB=_jK if _bA then _bC(true,_bB)end _jC()_jn.Text=_lc(147).._jK end _jF()end)end end _jg.MouseButton1Click:Connect(function()local _jM=_Q(_je.Text)_bB=_jM _jB=_jM _je.Text=_jM if _bA then _bC(true,_jM)end _jn.Text=_lc(148).._jM _jF()end)_jh.MouseButton1Click:Connect(function()local _jN=_L(_jB~=""and _jB or _je.Text)if _bg(_jN)then if _bB==_jN then _bB=_lc(30)end if _jB==_jN then _jB=_lc(30)end _jn.Text=_lc(149).._jN else _jn.Text=_lc(150).._jN end _jF()end)_jj.MouseButton1Click:Connect(function()local _jO=_bk(_jB~=""and _jB or _bB,_je.Text)_bB=_jO _jB=_jO _je.Text=_jO if _bA then _bC(true,_jO)end _jn.Text=_lc(151).._jO _jF()end)_jk.MouseButton1Click:Connect(function()_J=_v(_u)_jC()_jn.Text=_lc(152)end)_jr.MouseButton1Click:Connect(function()local _jP=_g:JSONEncode(_J)_jp.Text=_jP if type(setclipboard)==_lc(28)then pcall(setclipboard,_jP)end _jn.Text=_lc(153)end)_js.MouseButton1Click:Connect(function()local _jQ,_jR=pcall(function()return _g:JSONDecode(_jp.Text)end)if _jQ and type(_jR)==_lc(25)then for _jS,_jT in pairs(_jR)do if _u[_jS]~=nil then _J[_jS]=_v(_jT)end end if not _t[_J.Theme]then _J.Theme=_lc(17)end _jC()_jn.Text=_lc(154)else _jn.Text=_lc(155)end end)_jF()_fL(_lc(66))_ei.MouseButton1Click:Connect(function()_ea.Visible=false _eB.Visible=true end)_ek.MouseButton1Click:Connect(function()if _G.STARLIGHT_V7_UNLOAD then pcall(_G.STARLIGHT_V7_UNLOAD)end end)_eB.MouseButton1Click:Connect(function()_ea.Visible=not _ea.Visible end)table.insert(_cp,_f.InputBegan:Connect(function(_jU,_jV)if _jU.UserInputType==Enum.UserInputType.Keyboard then local _jW=_jU.KeyCode.Name if _fW then if _jU.KeyCode==Enum.KeyCode.Escape or _jU.KeyCode==Enum.KeyCode.Backspace then _J.Keybinds[_fW]=_lc(23)else _J.Keybinds[_fW]=_jW end if _fX[_fW]then _fX[_fW]()end _fW=nil return end if not _jV and not _s then if _jW==tostring(_J.Keybinds.ToggleUI)then _ea.Visible=not _ea.Visible elseif _jW==tostring(_J.Keybinds.SilentAim)then _J.SilentAim=not _J.SilentAim _hE()elseif _jW==tostring(_J.Keybinds.WallCheck)then _J.WallCheck=not _J.WallCheck _hG()elseif _jW==tostring(_J.Keybinds.SmartHitChance)then _J.SmartHitChance=not _J.SmartHitChance _hK()elseif _jW==tostring(_J.Keybinds.ESPEnabled)then _J.ESPEnabled=not _J.ESPEnabled _iz()elseif _jW==tostring(_J.Keybinds.Box3D)then _J.Box3D=not _J.Box3D _iB()elseif _jW==tostring(_J.Keybinds.GlowChams)then _J.GlowChams=not _J.GlowChams _iD()elseif _jW==tostring(_J.Keybinds.StreamProof)then _J.StreamProof=not _J.StreamProof _ix()end end end end))local function _jX(_jY)if _bK.Visible then for _jZ,_ka in ipairs(_bO)do _ka.y+=_ka.speed*_jY if _ka.y>1.05 then _ka.y=-0.05 end _ka.obj.Position=UDim2.new(_ka.x,(3975-3975),_ka.y,(-7880+7880))end end local _kb=_d.CurrentCamera or _i local _kc=_cv()local _kd=_h.Character local _ke=_kd and _kd:FindFirstChild(_lc(32))_cq,_cr,_cs=_dH()local _kf=_cq~=nil if _J.SmartHitChance and _kf and _cr and _cr.Character then local _kg=_cr.Character:FindFirstChild(_lc(32))if _kg and _ke then local _kh=(_ke.Position-_kg.Position).Magnitude local _ki,_kj=_kb:WorldToViewportPoint(_cq.Position)local _kk=(Vector2.new(_ki.X,_ki.Y)-_kc).Magnitude _J.HitChance=_cN(_kh,_kk,true)_hT()end end local _kl=_J.StreamProof==true local _km=_A(_J.FOVColor)local _kn=_A(_J.BoxColor)local _ko=_A(_J.ChamsPrimary)local _kp=_A(_J.ChamsSecondary)local _kq=_A(_J.TextColor)local _kr=_kf and(_J.SpinSpeed*1.65)or _J.SpinSpeed _cu=(_cu+(_kr*_jY))%(7490-7130)_cj(_J.FOVStyle)_bZ.Visible=(not _kl)and _J.ShowFOV and _J.SilentAim _bZ.Size=UDim2.new((-2139+2139),_J.FOVPixels*(320-318),(7955-7955),_J.FOVPixels*(-1952+1954))_bZ.Position=UDim2.new((-2779+2779),_kc.X,(8623-8623),_kc.Y)_ca.Color=_km _cb.BackgroundColor3=_km _cc.Rotation=_cu _ce.Color=_km _cg.Color=_km _ch.BackgroundColor3=_km _ci.BackgroundColor3=_km _cf.Rotation=(-6848+6893)+_cu*0.5 for _ks,_kt in pairs(_co)do local _ku=_ks.Character local _kv=_ku and _ku:FindFirstChild(_lc(20))local _kw=_ku and _ku:FindFirstChild(_lc(32))if(not _kl)and _J.ESPEnabled and not _cx(_ks)and _kv and _kw and _cz(_ku)then local _kx=_ke and(_ke.Position-_kw.Position).Magnitude or(-203+203)if _kx<=_J.MaxDist then _kt.hl.Enabled=_J.GlowChams if _J.GlowChams then _kt.hl.Adornee=_ku _kt.hl.FillColor=_ko _kt.hl.OutlineColor=_kp end local _ky,_kz=_kb:WorldToViewportPoint(_kv.Position+Vector3.new((3304-3304),0.55,(6661-6661)))if _kz and _ky.Z>(74-74)then if _J.Box3D then local _kA=_cV(_kw,_kv)local _kB={}local _kC=true for _kD=(4325-4324),(-7383+7391)do local _kE,_kF=_kb:WorldToViewportPoint(_kA[_kD])if _kE.Z<=(-2148+2148)or not _kF then _kC=false end _kB[_kD]=Vector2.new(_kE.X,_kE.Y)end if _kC then for _kG,_kH in ipairs(_cn)do local _kI=(_kH[(-4107+4108)]<=(-5982+5986)and _kH[(6705-6703)]>(-3350+3354))_dy(_kt.edges[_kG],_kB[_kH[(-9993+9994)]],_kB[_kH[(8251-8249)]],_kn,_kI and 1.8 or 1.4)end else for _kJ,_kK in ipairs(_kt.edges)do _kK.Visible=false end end else for _kL,_kM in ipairs(_kt.edges)do _kM.Visible=false end end if _J.ESPInfo then _kt.statsLbl.Text=string.format(_lc(156),_ks.DisplayName,math.floor(_kx))_kt.statsLbl.Position=UDim2.new((-5061+5061),_ky.X,(-4773+4773),_ky.Y-(6733-6729))_kt.statsLbl.TextColor3=_kq _kt.statsLbl.Visible=true else _kt.statsLbl.Visible=false end if _J.ShowHitTag and _kf and _cr==_ks then _kt.pctLbl.Text=tostring(_cs).._lc(97)_kt.pctLbl.Position=UDim2.new((633-633),_ky.X,(7976-7976),_ky.Y-(9450-9430))_kt.pctLbl.Visible=true else _kt.pctLbl.Visible=false end else for _kN,_kO in ipairs(_kt.edges)do _kO.Visible=false end _kt.statsLbl.Visible=false _kt.pctLbl.Visible=false end else _du(_kt)end else _du(_kt)end end end if hookfunction and debug and debug.info then pcall(function()_ct=hookfunction(os.clock,function(...)if _J.SilentAim and _cq and _cq.Parent then pcall(function()for _kP=(2902-2901),(4465-4453)do local _kQ=debug.info(_kP,_lc(157))if not _kQ then break end local _kR=debug.info(_kQ,_lc(158))if _kR==_lc(159)or tostring(_kR):find(_lc(160))then local _kS=_d.CurrentCamera or _i local _kT=_kS.CFrame local _kU=CFrame.lookAt(_kS.CFrame.Position,_cq.Position)_kS.CFrame=_kT:Lerp(_kU,_J.HitSmooth or 0.82)task.defer(function()_e.RenderStepped:Wait()_kS.CFrame=_kT end)break end end end)end return _ct(...)end)end)end for _kV,_kW in ipairs(_c:GetPlayers())do _dh(_kW)end table.insert(_cp,_c.PlayerAdded:Connect(_dh))table.insert(_cp,_c.PlayerRemoving:Connect(_dp))table.insert(_cp,_e.RenderStepped:Connect(_jX))task.spawn(function()local _kX=(3284-3284)while _kX<(5915-5910)do _kX+=_e.RenderStepped:Wait()local _kY=math.clamp(_kX/(2444-2439),(6375-6375),(-3326+3327))_bY.Size=UDim2.new(_kY,(-222+222),(-2650+2651),(9605-9605))_bW.Text=string.format(_lc(161),math.floor(_kY*(-4061+4161)))end _bK.Visible=false _ea.Visible=true _eB.Visible=true end)_G.STARLIGHT_V7_UNLOAD=function()for _kZ,_la in ipairs(_cp)do pcall(function()_la:Disconnect()end)end for _lb in pairs(_co)do _dp(_lb)end pcall(function()_cm:Destroy()end)if _ct and hookfunction then pcall(function()hookfunction(os.clock,_ct)end)end pcall(function()_bJ:Destroy()end)_G.STARLIGHT_V7_UNLOAD=nil end
+if _G.STARLIGHT_V7_UNLOAD then pcall(_G.STARLIGHT_V7_UNLOAD) end
+
+local _cloneref = cloneref or function(ref) return ref end
+local Players = _cloneref(game:GetService("Players"))
+local Workspace = _cloneref(game:GetService("Workspace"))
+local RunService = _cloneref(game:GetService("RunService"))
+local UserInputService = _cloneref(game:GetService("UserInputService"))
+local HttpService = _cloneref(game:GetService("HttpService"))
+
+local LocalPlayer = Players.LocalPlayer
+local Camera = Workspace.CurrentCamera
+local PlayerGui = LocalPlayer:WaitForChild("PlayerGui")
+
+local SCRIPT_TITLE = "Aveorà.fun"
+local LOGO_ASSET = "rbxassetid://109176645065256"
+local RECOMMENDED_FOV = 35
+local UID = tostring(LocalPlayer.UserId)
+local CFG_PREFIX = "AVEORA_V7_" .. UID .. "_"
+local AUTO_PATH = "AVEORA_V7_" .. UID .. "_auto.json"
+
+local LUCIDE_ICONS = {
+    aim = "rbxassetid://10734886735",
+    visuals = "rbxassetid://10723346959",
+    settings = "rbxassetid://10734950309",
+    configs = "rbxassetid://10723434711",
+    logs = "rbxassetid://10723434557",
+}
+
+local function detectMobile()
+    return UserInputService.TouchEnabled and not UserInputService.KeyboardEnabled
+end
+
+local IS_MOBILE = detectMobile()
+
+local THEMES = {
+    ["Soft Black"] = {
+        bg = Color3.fromRGB(10, 11, 13),
+        bgTransp = 0.08,
+        sidebar = Color3.fromRGB(13, 14, 17),
+        sidebarTransp = 0.10,
+        card = Color3.fromRGB(17, 18, 22),
+        cardTransp = 0.12,
+        control = Color3.fromRGB(24, 26, 31),
+        stroke = Color3.fromRGB(38, 41, 48),
+        text = Color3.fromRGB(240, 243, 248),
+        subText = Color3.fromRGB(132, 138, 150),
+        accent = Color3.fromRGB(240, 243, 248),
+        accentDark = Color3.fromRGB(11, 12, 15),
+        trackOff = Color3.fromRGB(36, 39, 46),
+    },
+    ["Pitch Black"] = {
+        bg = Color3.fromRGB(4, 4, 5),
+        bgTransp = 0.04,
+        sidebar = Color3.fromRGB(6, 6, 7),
+        sidebarTransp = 0.05,
+        card = Color3.fromRGB(10, 10, 12),
+        cardTransp = 0.06,
+        control = Color3.fromRGB(16, 16, 19),
+        stroke = Color3.fromRGB(28, 28, 33),
+        text = Color3.fromRGB(245, 247, 250),
+        subText = Color3.fromRGB(122, 127, 138),
+        accent = Color3.fromRGB(245, 247, 250),
+        accentDark = Color3.fromRGB(4, 4, 5),
+        trackOff = Color3.fromRGB(26, 26, 30),
+    },
+    ["Matte Glass"] = {
+        bg = Color3.fromRGB(12, 13, 16),
+        bgTransp = 0.34,
+        sidebar = Color3.fromRGB(14, 15, 19),
+        sidebarTransp = 0.38,
+        card = Color3.fromRGB(20, 22, 27),
+        cardTransp = 0.36,
+        control = Color3.fromRGB(28, 30, 36),
+        stroke = Color3.fromRGB(52, 56, 66),
+        text = Color3.fromRGB(240, 243, 248),
+        subText = Color3.fromRGB(140, 146, 158),
+        accent = Color3.fromRGB(240, 243, 248),
+        accentDark = Color3.fromRGB(12, 13, 16),
+        trackOff = Color3.fromRGB(44, 48, 56),
+    },
+}
+
+local DEFAULT_CFG = {
+    Theme = "Soft Black",
+    SilentAim = false,
+    WallCheck = false,
+    TeamCheck = false,
+    ShowFOV = false,
+    FOVPixels = RECOMMENDED_FOV,
+    FOVStyle = 1,
+    SmartHitChance = false,
+    HitChance = 72,
+    ShowHitTag = false,
+    HitSmooth = 0.82,
+    AimPartMode = "Head",
+    FOVColor = {235, 240, 248},
+    SpinSpeed = 1400,
+
+    ESPEnabled = false,
+    Box3D = false,
+    GlowChams = false,
+    ESPInfo = false,
+    MaxDist = 1000,
+    BoxColor = {235, 240, 248},
+    ChamsPrimary = {125, 185, 245},
+    ChamsSecondary = {235, 240, 248},
+    TextColor = {240, 244, 250},
+
+    StreamProof = false,
+    Keybinds = {
+        ToggleUI = "RightShift",
+        SilentAim = "E",
+        WallCheck = "None",
+        SmartHitChance = "None",
+        ESPEnabled = "None",
+        Box3D = "None",
+        GlowChams = "None",
+        StreamProof = "F8",
+    },
+}
+
+local function cloneData(v)
+    if type(v) ~= "table" then return v end
+    local copy = {}
+    for k, x in pairs(v) do copy[k] = cloneData(x) end
+    return copy
+end
+
+local function toColor(rgb)
+    if typeof(rgb) == "Color3" then return rgb end
+    if type(rgb) == "table" and #rgb >= 3 then
+        return Color3.fromRGB(
+            math.clamp(tonumber(rgb[1]) or 235, 0, 255),
+            math.clamp(tonumber(rgb[2]) or 240, 0, 255),
+            math.clamp(tonumber(rgb[3]) or 248, 0, 255)
+        )
+    end
+    return Color3.fromRGB(235, 240, 248)
+end
+
+local function parseRGB(txt, fb)
+    local r, g, b = txt:match("^%s*(%d+)%s*,%s*(%d+)%s*,%s*(%d+)%s*$")
+    if r and g and b then
+        return {
+            math.clamp(tonumber(r), 0, 255),
+            math.clamp(tonumber(g), 0, 255),
+            math.clamp(tonumber(b), 0, 255),
+        }
+    end
+    return fb
+end
+
+local Cfg = cloneData(DEFAULT_CFG)
+
+local fsOK = (type(writefile) == "function")
+    and (type(readfile) == "function")
+    and (type(isfile) == "function")
+    and (type(listfiles) == "function")
+    and (type(delfile) == "function")
+
+local function cleanId(s)
+    local out = tostring(s or ""):gsub("[^%w_%-]", "")
+    return out ~= "" and out or "default"
+end
+
+local function fileFor(name)
+    return CFG_PREFIX .. cleanId(name) .. ".json"
+end
+
+local function saveProfile(name)
+    local n = cleanId(name)
+    local encoded = HttpService:JSONEncode(Cfg)
+    if fsOK then pcall(writefile, fileFor(n), encoded) end
+    return n
+end
+
+local function loadProfile(name)
+    local n = cleanId(name)
+    local p = fileFor(n)
+    if not (fsOK and pcall(isfile, p) and isfile(p)) then return false end
+    local okR, raw = pcall(readfile, p)
+    if not okR or not raw then return false end
+    local okJ, tbl = pcall(function() return HttpService:JSONDecode(raw) end)
+    if not okJ or type(tbl) ~= "table" then return false end
+    for k, v in pairs(tbl) do
+        if DEFAULT_CFG[k] ~= nil then Cfg[k] = cloneData(v) end
+    end
+    if type(Cfg.Keybinds) ~= "table" then
+        Cfg.Keybinds = cloneData(DEFAULT_CFG.Keybinds)
+    else
+        for k, v in pairs(DEFAULT_CFG.Keybinds) do
+            if Cfg.Keybinds[k] == nil then Cfg.Keybinds[k] = v end
+        end
+    end
+    if not THEMES[Cfg.Theme] then Cfg.Theme = "Soft Black" end
+    Cfg.FOVPixels = math.clamp(tonumber(Cfg.FOVPixels) or RECOMMENDED_FOV, 10, 600)
+    Cfg.HitChance = math.clamp(tonumber(Cfg.HitChance) or 72, 10, 94)
+    Cfg.FOVStyle = math.clamp(tonumber(Cfg.FOVStyle) or 1, 1, 5)
+    if Cfg.AimPartMode ~= "Head" and Cfg.AimPartMode ~= "HumanoidRootPart" then
+        Cfg.AimPartMode = "Head"
+    end
+    return true
+end
+
+local function deleteProfile(name)
+    local n = cleanId(name)
+    local p = fileFor(n)
+    if fsOK and pcall(isfile, p) and isfile(p) then
+        pcall(delfile, p)
+        return true
+    end
+    return false
+end
+
+local function renameProfile(oldName, newName)
+    local o = cleanId(oldName)
+    local n = cleanId(newName)
+    if o == n then return n end
+    local oldP = fileFor(o)
+    if fsOK and pcall(isfile, oldP) and isfile(oldP) then
+        local okR, raw = pcall(readfile, oldP)
+        if okR and raw then
+            pcall(writefile, fileFor(n), raw)
+            pcall(delfile, oldP)
+            return n
+        end
+    end
+    return saveProfile(n)
+end
+
+local function getProfileList()
+    local list = {}
+    if not fsOK then return list end
+    local ok, files = pcall(listfiles, "")
+    if not ok or type(files) ~= "table" then return list end
+    for _, full in ipairs(files) do
+        local base = tostring(full):match("([^/\\]+)$") or tostring(full)
+        local nm = base:match("^" .. CFG_PREFIX .. "(.+)%.json$")
+        if nm and nm ~= "auto" then table.insert(list, nm) end
+    end
+    table.sort(list)
+    return list
+end
+
+local autoLoadState = false
+local activeProfile = "default"
+
+local function saveAutoFlag(en, nm)
+    if not fsOK then return end
+    pcall(writefile, AUTO_PATH, HttpService:JSONEncode({
+        enabled = en and true or false,
+        name = cleanId(nm or activeProfile),
+    }))
+end
+
+if fsOK and pcall(isfile, AUTO_PATH) and isfile(AUTO_PATH) then
+    local okR, raw = pcall(readfile, AUTO_PATH)
+    if okR and raw then
+        local okJ, d = pcall(function() return HttpService:JSONDecode(raw) end)
+        if okJ and type(d) == "table" and d.enabled and loadProfile(d.name) then
+            autoLoadState = true
+            activeProfile = cleanId(d.name)
+        end
+    end
+end
+
+local gui = Instance.new("ScreenGui")
+gui.Name = "AveoraV7UI"
+gui.ResetOnSpawn = false
+gui.IgnoreGuiInset = true
+gui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+gui.Parent = PlayerGui
+
+-- Intro with Custom Logo, Falling Stars, Script Name, and Smooth Loader
+local introOverlay = Instance.new("Frame")
+introOverlay.Size = UDim2.new(1, 0, 1, 0)
+introOverlay.BackgroundColor3 = Color3.fromRGB(8, 9, 11)
+introOverlay.BackgroundTransparency = 0.08
+introOverlay.BorderSizePixel = 0
+introOverlay.ZIndex = 60
+introOverlay.Parent = gui
+
+local introCard = Instance.new("Frame")
+introCard.Size = UDim2.new(0, 410, 0, 205)
+introCard.AnchorPoint = Vector2.new(0.5, 0.5)
+introCard.Position = UDim2.new(0.5, 0, 0.5, 0)
+introCard.BackgroundColor3 = Color3.fromRGB(14, 15, 18)
+introCard.BackgroundTransparency = 0.06
+introCard.BorderSizePixel = 0
+introCard.ClipsDescendants = true
+introCard.ZIndex = 61
+introCard.Parent = introOverlay
+Instance.new("UICorner", introCard).CornerRadius = UDim.new(0, 14)
+
+local introStroke = Instance.new("UIStroke", introCard)
+introStroke.Color = Color3.fromRGB(40, 43, 50)
+introStroke.Thickness = 1
+
+local starHolder = Instance.new("Frame")
+starHolder.Size = UDim2.new(1, 0, 1, 0)
+starHolder.BackgroundTransparency = 1
+starHolder.ZIndex = 62
+starHolder.Parent = introCard
+
+local stars = {}
+for i = 1, 20 do
+    local st = Instance.new("Frame")
+    local sz = (i % 3 == 0) and 4 or 3
+    st.Size = UDim2.new(0, sz, 0, sz)
+    st.Position = UDim2.new((i * 0.05) % 0.94 + 0.03, 0, ((i * 0.13) % 0.85), 0)
+    st.BackgroundColor3 = Color3.fromRGB(240, 244, 250)
+    st.BackgroundTransparency = 0.25
+    st.BorderSizePixel = 0
+    st.ZIndex = 62
+    st.Parent = starHolder
+    Instance.new("UICorner", st).CornerRadius = UDim.new(1, 0)
+    table.insert(stars, {
+        obj = st,
+        x = ((i * 0.05) % 0.92 + 0.04),
+        y = ((i * 0.17) % 1.0),
+        speed = 0.28 + ((i % 5) * 0.08),
+    })
+end
+
+local logoBox = Instance.new("Frame")
+logoBox.Size = UDim2.new(0, 58, 0, 58)
+logoBox.Position = UDim2.new(0.5, -29, 0, 20)
+logoBox.BackgroundColor3 = Color3.fromRGB(20, 22, 26)
+logoBox.BorderSizePixel = 0
+logoBox.ClipsDescendants = true
+logoBox.ZIndex = 63
+logoBox.Parent = introCard
+Instance.new("UICorner", logoBox).CornerRadius = UDim.new(0, 12)
+
+local logoStroke = Instance.new("UIStroke", logoBox)
+logoStroke.Color = Color3.fromRGB(58, 62, 72)
+logoStroke.Thickness = 1
+
+local logoImg = Instance.new("ImageLabel")
+logoImg.Size = UDim2.new(1, -6, 1, -6)
+logoImg.Position = UDim2.new(0, 3, 0, 3)
+logoImg.BackgroundTransparency = 1
+logoImg.Image = LOGO_ASSET
+logoImg.ScaleType = Enum.ScaleType.Fit
+logoImg.ZIndex = 64
+logoImg.Parent = logoBox
+Instance.new("UICorner", logoImg).CornerRadius = UDim.new(0, 10)
+
+local scriptNameLbl = Instance.new("TextLabel")
+scriptNameLbl.Size = UDim2.new(1, -32, 0, 28)
+scriptNameLbl.Position = UDim2.new(0, 16, 0, 86)
+scriptNameLbl.BackgroundTransparency = 1
+scriptNameLbl.Text = SCRIPT_TITLE
+scriptNameLbl.TextColor3 = Color3.fromRGB(245, 248, 255)
+scriptNameLbl.TextSize = 20
+scriptNameLbl.Font = Enum.Font.GothamBold
+scriptNameLbl.ZIndex = 63
+scriptNameLbl.Parent = introCard
+
+local subLoadLbl = Instance.new("TextLabel")
+subLoadLbl.Size = UDim2.new(1, -32, 0, 18)
+subLoadLbl.Position = UDim2.new(0, 16, 0, 116)
+subLoadLbl.BackgroundTransparency = 1
+subLoadLbl.Text = "Loading interface..."
+subLoadLbl.TextColor3 = Color3.fromRGB(145, 152, 166)
+subLoadLbl.TextSize = 11
+subLoadLbl.Font = Enum.Font.Gotham
+subLoadLbl.ZIndex = 63
+subLoadLbl.Parent = introCard
+
+local loaderBarBg = Instance.new("Frame")
+loaderBarBg.Size = UDim2.new(1, -64, 0, 6)
+loaderBarBg.Position = UDim2.new(0, 32, 0, 154)
+loaderBarBg.BackgroundColor3 = Color3.fromRGB(32, 35, 42)
+loaderBarBg.BorderSizePixel = 0
+loaderBarBg.ZIndex = 63
+loaderBarBg.Parent = introCard
+Instance.new("UICorner", loaderBarBg).CornerRadius = UDim.new(1, 0)
+
+local loaderBarFill = Instance.new("Frame")
+loaderBarFill.Size = UDim2.new(0, 0, 1, 0)
+loaderBarFill.BackgroundColor3 = Color3.fromRGB(242, 245, 250)
+loaderBarFill.BorderSizePixel = 0
+loaderBarFill.ZIndex = 64
+loaderBarFill.Parent = loaderBarBg
+Instance.new("UICorner", loaderBarFill).CornerRadius = UDim.new(1, 0)
+
+-- FOV Visuals (5 styles, immediate fast spin)
+local fovRoot = Instance.new("Frame")
+fovRoot.Name = "FOVVisual"
+fovRoot.AnchorPoint = Vector2.new(0.5, 0.5)
+fovRoot.Position = UDim2.new(0.5, 0, 0.5, 0)
+fovRoot.Size = UDim2.new(0, Cfg.FOVPixels * 2, 0, Cfg.FOVPixels * 2)
+fovRoot.BackgroundTransparency = 1
+fovRoot.BorderSizePixel = 0
+fovRoot.Visible = false
+fovRoot.Parent = gui
+Instance.new("UICorner", fovRoot).CornerRadius = UDim.new(1, 0)
+
+local fovStroke = Instance.new("UIStroke", fovRoot)
+fovStroke.Thickness = 2
+fovStroke.Transparency = 0
+
+local fovRotor = Instance.new("Frame")
+fovRotor.Name = "FOVRotor"
+fovRotor.AnchorPoint = Vector2.new(0.5, 0.5)
+fovRotor.Position = UDim2.new(0.5, 0, 0.5, 0)
+fovRotor.Size = UDim2.new(1, -4, 1, -4)
+fovRotor.BackgroundTransparency = 0.08
+fovRotor.BorderSizePixel = 0
+fovRotor.Parent = fovRoot
+Instance.new("UICorner", fovRotor).CornerRadius = UDim.new(1, 0)
+
+local rotorGrad = Instance.new("UIGradient", fovRotor)
+rotorGrad.Transparency = NumberSequence.new({
+    NumberSequenceKeypoint.new(0.00, 0.85),
+    NumberSequenceKeypoint.new(0.25, 0.05),
+    NumberSequenceKeypoint.new(0.50, 0.85),
+    NumberSequenceKeypoint.new(0.75, 0.05),
+    NumberSequenceKeypoint.new(1.00, 0.85),
+})
+
+local ringInner = Instance.new("Frame")
+ringInner.AnchorPoint = Vector2.new(0.5, 0.5)
+ringInner.Position = UDim2.new(0.5, 0, 0.5, 0)
+ringInner.Size = UDim2.new(0.80, 0, 0.80, 0)
+ringInner.BackgroundTransparency = 1
+ringInner.Parent = fovRoot
+Instance.new("UICorner", ringInner).CornerRadius = UDim.new(1, 0)
+local ringInnerStroke = Instance.new("UIStroke", ringInner)
+ringInnerStroke.Thickness = 1.6
+ringInnerStroke.Transparency = 0
+
+local diamondCore = Instance.new("Frame")
+diamondCore.AnchorPoint = Vector2.new(0.5, 0.5)
+diamondCore.Position = UDim2.new(0.5, 0, 0.5, 0)
+diamondCore.Size = UDim2.new(0.60, 0, 0.60, 0)
+diamondCore.BackgroundTransparency = 1
+diamondCore.Rotation = 45
+diamondCore.Parent = fovRoot
+local diamondStroke = Instance.new("UIStroke", diamondCore)
+diamondStroke.Thickness = 1.5
+diamondStroke.Transparency = 0
+
+local crossH = Instance.new("Frame")
+crossH.AnchorPoint = Vector2.new(0.5, 0.5)
+crossH.Position = UDim2.new(0.5, 0, 0.5, 0)
+crossH.Size = UDim2.new(1.14, 0, 0, 2)
+crossH.BorderSizePixel = 0
+crossH.Parent = fovRoot
+
+local crossV = Instance.new("Frame")
+crossV.AnchorPoint = Vector2.new(0.5, 0.5)
+crossV.Position = UDim2.new(0.5, 0, 0.5, 0)
+crossV.Size = UDim2.new(0, 2, 1.14, 0)
+crossV.BorderSizePixel = 0
+crossV.Parent = fovRoot
+
+local function setFOVStyleMode(idx)
+    idx = math.clamp(tonumber(idx) or 1, 1, 5)
+    Cfg.FOVStyle = idx
+    ringInner.Visible = (idx == 2 or idx == 5)
+    diamondCore.Visible = (idx == 3 or idx == 5)
+    crossH.Visible = (idx == 4 or idx == 5)
+    crossV.Visible = (idx == 4 or idx == 5)
+end
+
+-- 3D Box + Glow Chams
+local espOverlay = Instance.new("Frame")
+espOverlay.Name = "ESP3DOverlay"
+espOverlay.Size = UDim2.new(1, 0, 1, 0)
+espOverlay.BackgroundTransparency = 1
+espOverlay.Parent = gui
+
+local chamsFolder = Instance.new("Folder")
+chamsFolder.Name = "GlowChamsFolder"
+chamsFolder.Parent = gui
+
+local CUBE_EDGES = {
+    {1, 2}, {2, 3}, {3, 4}, {4, 1},
+    {5, 6}, {6, 7}, {7, 8}, {8, 5},
+    {1, 5}, {2, 6}, {3, 7}, {4, 8},
+}
+
+local espItems = {}
+local connections = {}
+local aimTarget = nil
+local aimPlayer = nil
+local aimChance = 0
+local origClock = nil
+local spinAngle = 0
+
+local function viewportMid()
+    local cam = Workspace.CurrentCamera or Camera
+    return Vector2.new(cam.ViewportSize.X * 0.5, cam.ViewportSize.Y * 0.5)
+end
+
+local function isAlly(plr)
+    if not Cfg.TeamCheck then return false end
+    if plr.Team and LocalPlayer.Team then return plr.Team == LocalPlayer.Team end
+    return false
+end
+
+local function aliveChar(char)
+    if not char then return false end
+    if char:GetAttribute("Dead") then return false end
+    local hp = char:GetAttribute("HP")
+    if hp and hp <= 0 then return false end
+    local hum = char:FindFirstChildOfClass("Humanoid")
+    if hum and hum.Health <= 0 then return false end
+    return true
+end
+
+local function getTargetPart(char)
+    if not char then return nil end
+    if Cfg.AimPartMode == "HumanoidRootPart" then
+        return char:FindFirstChild("HumanoidRootPart") or char:FindFirstChild("Head")
+    end
+    return char:FindFirstChild("Head") or char:FindFirstChild("HumanoidRootPart")
+end
+
+local function clearPath(origin, part, char)
+    if not Cfg.WallCheck then return true end
+    local cam = Workspace.CurrentCamera or Camera
+    local rp = RaycastParams.new()
+    rp.FilterType = Enum.RaycastFilterType.Exclude
+    rp.IgnoreWater = true
+    local excl = {cam}
+    if LocalPlayer.Character then table.insert(excl, LocalPlayer.Character) end
+    if char then table.insert(excl, char) end
+    rp.FilterDescendantsInstances = excl
+    local hit = Workspace:Raycast(origin, part.Position - origin, rp)
+    if not hit then return true end
+    return char and hit.Instance and hit.Instance:IsDescendantOf(char)
+end
+
+local function evalSmartChance(dist, fovDist, vis)
+    local base = math.clamp(math.round(tonumber(Cfg.HitChance) or 72), 10, 94)
+    if not Cfg.SmartHitChance then
+        return math.min(base, 94)
+    end
+    local centerScore = (1 - math.clamp(fovDist / math.max(Cfg.FOVPixels, 1), 0, 1)) * 10
+    local rangeScore = (dist >= 35 and dist <= 180) and 8 or (dist > 180 and 4 or 2)
+    local visScore = vis and 4 or -24
+    return math.clamp(math.round(52 + centerScore + rangeScore + visScore), 10, 92)
+end
+
+local function build3DCorners(root, head)
+    local cf = root.CFrame
+    local hw, hd = 1.35, 1.05
+    local topY = (head.Position.Y + head.Size.Y * 0.5 + 0.3) - root.Position.Y
+    local botY = -3.1
+    local localPts = {
+        Vector3.new(-hw, topY, -hd), Vector3.new(hw, topY, -hd),
+        Vector3.new(hw, topY, hd),  Vector3.new(-hw, topY, hd),
+        Vector3.new(-hw, botY, -hd), Vector3.new(hw, botY, -hd),
+        Vector3.new(hw, botY, hd),  Vector3.new(-hw, botY, hd),
+    }
+    local out = {}
+    for i, lp in ipairs(localPts) do out[i] = cf:PointToWorldSpace(lp) end
+    return out
+end
+
+local function mountESP(plr)
+    if plr == LocalPlayer or espItems[plr] then return end
+    local edges = {}
+    for i = 1, 12 do
+        local f = Instance.new("Frame")
+        f.AnchorPoint = Vector2.new(0.5, 0.5)
+        f.BorderSizePixel = 0
+        f.BackgroundTransparency = 0.05
+        f.Visible = false
+        f.Parent = espOverlay
+        edges[i] = f
+    end
+
+    local hl = Instance.new("Highlight")
+    hl.Name = "GlowChams"
+    hl.FillTransparency = 0.22
+    hl.OutlineTransparency = 0
+    hl.DepthMode = Enum.HighlightDepthMode.AlwaysOnTop
+    hl.Enabled = false
+    hl.Parent = chamsFolder
+
+    local statsLbl = Instance.new("TextLabel")
+    statsLbl.BackgroundTransparency = 1
+    statsLbl.Size = UDim2.new(0, 175, 0, 16)
+    statsLbl.AnchorPoint = Vector2.new(0.5, 1)
+    statsLbl.TextSize = 11
+    statsLbl.Font = Enum.Font.GothamBold
+    statsLbl.TextStrokeTransparency = 0.2
+    statsLbl.Visible = false
+    statsLbl.Parent = espOverlay
+
+    local pctLbl = Instance.new("TextLabel")
+    pctLbl.BackgroundTransparency = 1
+    pctLbl.Size = UDim2.new(0, 64, 0, 18)
+    pctLbl.AnchorPoint = Vector2.new(0.5, 1)
+    pctLbl.TextSize = 13
+    pctLbl.Font = Enum.Font.GothamBold
+    pctLbl.TextColor3 = Color3.fromRGB(235, 240, 248)
+    pctLbl.TextStrokeTransparency = 0.15
+    pctLbl.Visible = false
+    pctLbl.Parent = espOverlay
+
+    espItems[plr] = { edges = edges, hl = hl, statsLbl = statsLbl, pctLbl = pctLbl }
+end
+
+local function unmountESP(plr)
+    local item = espItems[plr]
+    if not item then return end
+    for _, b in ipairs(item.edges) do pcall(function() b:Destroy() end) end
+    pcall(function() item.hl:Destroy() end)
+    pcall(function() item.statsLbl:Destroy() end)
+    pcall(function() item.pctLbl:Destroy() end)
+    espItems[plr] = nil
+end
+
+local function hideESP(item)
+    for _, b in ipairs(item.edges) do b.Visible = false end
+    item.hl.Enabled = false
+    item.statsLbl.Visible = false
+    item.pctLbl.Visible = false
+end
+
+local function drawSegment(bar, a, b, col, thick)
+    local d = b - a
+    local len = d.Magnitude
+    if len < 1 or len > 2500 then
+        bar.Visible = false
+        return
+    end
+    local mid = (a + b) * 0.5
+    bar.Visible = true
+    bar.Size = UDim2.new(0, len, 0, thick)
+    bar.Position = UDim2.new(0, mid.X, 0, mid.Y)
+    bar.Rotation = math.deg(math.atan2(d.Y, d.X))
+    bar.BackgroundColor3 = col
+end
+
+local function findBestAim()
+    local bestR = Cfg.FOVPixels
+    local bestPart, bestPlr, bestPct = nil, nil, 0
+    local cam = Workspace.CurrentCamera or Camera
+    local mid = viewportMid()
+    local origin = cam.CFrame.Position
+    local myRoot = LocalPlayer.Character and LocalPlayer.Character:FindFirstChild("HumanoidRootPart")
+
+    for _, plr in ipairs(Players:GetPlayers()) do
+        if plr == LocalPlayer or isAlly(plr) then continue end
+        local char = plr.Character
+        if not aliveChar(char) then continue end
+        local part = getTargetPart(char)
+        local root = char:FindFirstChild("HumanoidRootPart")
+        if not part or not root then continue end
+
+        local sp, onScreen = cam:WorldToViewportPoint(part.Position)
+        if onScreen and sp.Z > 0 then
+            local fDist = (Vector2.new(sp.X, sp.Y) - mid).Magnitude
+            local vis = clearPath(origin, part, char)
+            if fDist <= bestR and vis then
+                bestR = fDist
+                bestPart = part
+                bestPlr = plr
+                local wDist = myRoot and (myRoot.Position - root.Position).Magnitude or 40
+                bestPct = evalSmartChance(wDist, fDist, vis)
+            end
+        end
+    end
+    return bestPart, bestPlr, bestPct
+end
+
+-- Main Window (Tactile Soft Black + Centered Title + Logo + Minimize & Close Buttons)
+local window = Instance.new("Frame")
+window.Name = "AveoraV7Window"
+window.Size = UDim2.new(0, 680, 0, 445)
+window.Position = UDim2.new(0.5, -340, 0.5, -222)
+window.BackgroundColor3 = Color3.fromRGB(10, 11, 13)
+window.BackgroundTransparency = 0.08
+window.BorderSizePixel = 0
+window.Active = true
+window.Visible = false
+window.Parent = gui
+Instance.new("UICorner", window).CornerRadius = UDim.new(0, 11)
+
+local windowStroke = Instance.new("UIStroke", window)
+windowStroke.Color = Color3.fromRGB(38, 41, 48)
+windowStroke.Thickness = 1
+
+-- Top Bar with Centered Title, Logo, Minimize (—), and Close (X)
+local topBar = Instance.new("Frame")
+topBar.Name = "TopBar"
+topBar.Size = UDim2.new(1, 0, 0, 36)
+topBar.Position = UDim2.new(0, 0, 0, 0)
+topBar.BackgroundColor3 = Color3.fromRGB(14, 15, 18)
+topBar.BackgroundTransparency = 0.1
+topBar.BorderSizePixel = 0
+topBar.Parent = window
+Instance.new("UICorner", topBar).CornerRadius = UDim.new(0, 11)
+
+local topBarStroke = Instance.new("UIStroke", topBar)
+topBarStroke.Color = Color3.fromRGB(36, 39, 46)
+topBarStroke.Thickness = 1
+
+local topTitleHolder = Instance.new("Frame")
+topTitleHolder.Size = UDim2.new(0, 220, 1, 0)
+topTitleHolder.AnchorPoint = Vector2.new(0.5, 0.5)
+topTitleHolder.Position = UDim2.new(0.5, 0, 0.5, 0)
+topTitleHolder.BackgroundTransparency = 1
+topTitleHolder.Parent = topBar
+
+local topLogo = Instance.new("ImageLabel")
+topLogo.Size = UDim2.new(0, 20, 0, 20)
+topLogo.Position = UDim2.new(0.5, -62, 0.5, -10)
+topLogo.BackgroundTransparency = 1
+topLogo.Image = LOGO_ASSET
+topLogo.ScaleType = Enum.ScaleType.Fit
+topLogo.Parent = topTitleHolder
+Instance.new("UICorner", topLogo).CornerRadius = UDim.new(0, 5)
+
+local topBrandLbl = Instance.new("TextLabel")
+topBrandLbl.Size = UDim2.new(0, 130, 1, 0)
+topBrandLbl.Position = UDim2.new(0.5, -36, 0, 0)
+topBrandLbl.BackgroundTransparency = 1
+topBrandLbl.Text = SCRIPT_TITLE
+topBrandLbl.TextColor3 = Color3.fromRGB(240, 243, 248)
+topBrandLbl.TextSize = 13
+topBrandLbl.Font = Enum.Font.GothamBold
+topBrandLbl.TextXAlignment = Enum.TextXAlignment.Left
+topBrandLbl.Parent = topTitleHolder
+
+local winControls = Instance.new("Frame")
+winControls.Size = UDim2.new(0, 56, 0, 22)
+winControls.Position = UDim2.new(1, -64, 0.5, -11)
+winControls.BackgroundTransparency = 1
+winControls.Parent = topBar
+
+local minBtn = Instance.new("TextButton")
+minBtn.Name = "MinimizeBtn"
+minBtn.Size = UDim2.new(0, 24, 0, 22)
+minBtn.Position = UDim2.new(0, 0, 0, 0)
+minBtn.BackgroundColor3 = Color3.fromRGB(24, 26, 31)
+minBtn.Text = "—"
+minBtn.TextColor3 = Color3.fromRGB(240, 243, 248)
+minBtn.TextSize = 11
+minBtn.Font = Enum.Font.GothamBold
+minBtn.BorderSizePixel = 0
+minBtn.Parent = winControls
+Instance.new("UICorner", minBtn).CornerRadius = UDim.new(0, 5)
+
+local minStroke = Instance.new("UIStroke", minBtn)
+minStroke.Color = Color3.fromRGB(45, 48, 56)
+minStroke.Thickness = 1
+
+local closeBtn = Instance.new("TextButton")
+closeBtn.Name = "CloseBtn"
+closeBtn.Size = UDim2.new(0, 24, 0, 22)
+closeBtn.Position = UDim2.new(0, 30, 0, 0)
+closeBtn.BackgroundColor3 = Color3.fromRGB(32, 18, 21)
+closeBtn.Text = "X"
+closeBtn.TextColor3 = Color3.fromRGB(248, 130, 130)
+closeBtn.TextSize = 11
+closeBtn.Font = Enum.Font.GothamBold
+closeBtn.BorderSizePixel = 0
+closeBtn.Parent = winControls
+Instance.new("UICorner", closeBtn).CornerRadius = UDim.new(0, 5)
+
+local closeStroke = Instance.new("UIStroke", closeBtn)
+closeStroke.Color = Color3.fromRGB(75, 36, 42)
+closeStroke.Thickness = 1
+
+local sidebar = Instance.new("Frame")
+sidebar.Size = UDim2.new(0, 174, 1, -36)
+sidebar.Position = UDim2.new(0, 0, 0, 36)
+sidebar.BackgroundColor3 = Color3.fromRGB(13, 14, 17)
+sidebar.BackgroundTransparency = 0.10
+sidebar.BorderSizePixel = 0
+sidebar.Parent = window
+Instance.new("UICorner", sidebar).CornerRadius = UDim.new(0, 10)
+
+local sidebarStroke = Instance.new("UIStroke", sidebar)
+sidebarStroke.Color = Color3.fromRGB(34, 37, 44)
+sidebarStroke.Thickness = 1
+
+local function addGroupLabel(text, yPos)
+    local l = Instance.new("TextLabel")
+    l.Size = UDim2.new(1, -24, 0, 16)
+    l.Position = UDim2.new(0, 14, 0, yPos)
+    l.BackgroundTransparency = 1
+    l.Text = text
+    l.TextColor3 = Color3.fromRGB(132, 138, 150)
+    l.TextSize = 11
+    l.Font = Enum.Font.GothamMedium
+    l.TextXAlignment = Enum.TextXAlignment.Left
+    l.Parent = sidebar
+    return l
+end
+
+local grpMain = addGroupLabel("Main", 12)
+local grpVis = addGroupLabel("Visuals", 76)
+local grpSet = addGroupLabel("Settings", 140)
+
+local contentArea = Instance.new("Frame")
+contentArea.Size = UDim2.new(1, -192, 1, -54)
+contentArea.Position = UDim2.new(0, 182, 0, 44)
+contentArea.BackgroundTransparency = 1
+contentArea.Parent = window
+
+local headerBox = Instance.new("Frame")
+headerBox.Size = UDim2.new(1, 0, 0, 42)
+headerBox.BackgroundTransparency = 1
+headerBox.Parent = contentArea
+
+local headerIcon = Instance.new("ImageLabel")
+headerIcon.Size = UDim2.new(0, 20, 0, 20)
+headerIcon.Position = UDim2.new(0, 2, 0, 6)
+headerIcon.BackgroundTransparency = 1
+headerIcon.Image = LUCIDE_ICONS.aim
+headerIcon.Parent = headerBox
+
+local headerTitle = Instance.new("TextLabel")
+headerTitle.Size = UDim2.new(1, -36, 0, 18)
+headerTitle.Position = UDim2.new(0, 30, 0, 1)
+headerTitle.BackgroundTransparency = 1
+headerTitle.Text = "Aim Silent"
+headerTitle.TextColor3 = Color3.fromRGB(240, 243, 248)
+headerTitle.TextSize = 14
+headerTitle.Font = Enum.Font.GothamBold
+headerTitle.TextXAlignment = Enum.TextXAlignment.Left
+headerTitle.Parent = headerBox
+
+local headerSub = Instance.new("TextLabel")
+headerSub.Size = UDim2.new(1, -36, 0, 16)
+headerSub.Position = UDim2.new(0, 30, 0, 21)
+headerSub.BackgroundTransparency = 1
+headerSub.Text = "Silent targeting and hitbox configuration"
+headerSub.TextColor3 = Color3.fromRGB(132, 138, 150)
+headerSub.TextSize = 11
+headerSub.Font = Enum.Font.Gotham
+headerSub.TextXAlignment = Enum.TextXAlignment.Left
+headerSub.Parent = headerBox
+
+local pillTabBtn = Instance.new("TextButton")
+pillTabBtn.Size = UDim2.new(0, 88, 0, 24)
+pillTabBtn.Position = UDim2.new(0, 0, 0, 48)
+pillTabBtn.BackgroundColor3 = Color3.fromRGB(24, 26, 31)
+pillTabBtn.BackgroundTransparency = 0.12
+pillTabBtn.Text = "General"
+pillTabBtn.TextColor3 = Color3.fromRGB(240, 243, 248)
+pillTabBtn.TextSize = 11
+pillTabBtn.Font = Enum.Font.GothamMedium
+pillTabBtn.BorderSizePixel = 0
+pillTabBtn.Parent = contentArea
+Instance.new("UICorner", pillTabBtn).CornerRadius = UDim.new(0, 6)
+
+-- Movable Toggle Button at Top Center
+local toggleBtn = Instance.new("TextButton")
+toggleBtn.Name = "MovableToggle"
+toggleBtn.Size = UDim2.new(0, 128, 0, 32)
+toggleBtn.AnchorPoint = Vector2.new(0.5, 0)
+toggleBtn.Position = UDim2.new(0.5, 0, 0, 12)
+toggleBtn.BackgroundColor3 = Color3.fromRGB(14, 15, 18)
+toggleBtn.BackgroundTransparency = 0.08
+toggleBtn.Text = SCRIPT_TITLE
+toggleBtn.TextColor3 = Color3.fromRGB(240, 244, 250)
+toggleBtn.TextSize = 11
+toggleBtn.Font = Enum.Font.GothamBold
+toggleBtn.BorderSizePixel = 0
+toggleBtn.Active = true
+toggleBtn.Visible = false
+toggleBtn.ZIndex = 25
+toggleBtn.Parent = gui
+Instance.new("UICorner", toggleBtn).CornerRadius = UDim.new(0, 8)
+local toggleStroke = Instance.new("UIStroke", toggleBtn)
+toggleStroke.Color = Color3.fromRGB(45, 48, 56)
+toggleStroke.Thickness = 1
+
+local tDrag, tStart, tOrigin = false, nil, nil
+toggleBtn.InputBegan:Connect(function(inp)
+    if inp.UserInputType == Enum.UserInputType.MouseButton1 or inp.UserInputType == Enum.UserInputType.Touch then
+        tDrag = true
+        tStart = inp.Position
+        tOrigin = toggleBtn.Position
+        inp.Changed:Connect(function()
+            if inp.UserInputState == Enum.UserInputState.End then tDrag = false end
+        end)
+    end
+end)
+UserInputService.InputChanged:Connect(function(inp)
+    if tDrag and (inp.UserInputType == Enum.UserInputType.MouseMovement or inp.UserInputType == Enum.UserInputType.Touch) then
+        local d = inp.Position - tStart
+        toggleBtn.Position = UDim2.new(tOrigin.X.Scale, tOrigin.X.Offset + d.X, tOrigin.Y.Scale, tOrigin.Y.Offset + d.Y)
+    end
+end)
+
+local function attachDrag(frameObj)
+    local dragging, dStart, dOrigin = false, nil, nil
+    frameObj.InputBegan:Connect(function(inp)
+        if inp.UserInputType == Enum.UserInputType.MouseButton1 or inp.UserInputType == Enum.UserInputType.Touch then
+            dragging = true
+            dStart = inp.Position
+            dOrigin = window.Position
+            inp.Changed:Connect(function()
+                if inp.UserInputState == Enum.UserInputState.End then dragging = false end
+            end)
+        end
+    end)
+    UserInputService.InputChanged:Connect(function(inp)
+        if dragging and (inp.UserInputType == Enum.UserInputType.MouseMovement or inp.UserInputType == Enum.UserInputType.Touch) then
+            local d = inp.Position - dStart
+            window.Position = UDim2.new(dOrigin.X.Scale, dOrigin.X.Offset + d.X, dOrigin.Y.Scale, dOrigin.Y.Offset + d.Y)
+        end
+    end)
+end
+
+attachDrag(topBar)
+attachDrag(sidebar)
+
+local pages = {}
+local navBtns = {}
+local themedCards = {}
+local themedControls = {}
+local themedLabels = {}
+local themedSubLabels = {}
+local switchSyncers = {}
+local sliderSyncers = {}
+local styleCardSyncers = {}
+
+local function applyTheme()
+    local th = THEMES[Cfg.Theme] or THEMES["Soft Black"]
+    window.BackgroundColor3 = th.bg
+    window.BackgroundTransparency = th.bgTransp
+    windowStroke.Color = th.stroke
+    topBar.BackgroundColor3 = th.sidebar
+    topBar.BackgroundTransparency = th.sidebarTransp
+    topBarStroke.Color = th.stroke
+    topBrandLbl.TextColor3 = th.text
+
+    minBtn.BackgroundColor3 = th.control
+    minBtn.TextColor3 = th.text
+    minStroke.Color = th.stroke
+
+    sidebar.BackgroundColor3 = th.sidebar
+    sidebar.BackgroundTransparency = th.sidebarTransp
+    sidebarStroke.Color = th.stroke
+
+    toggleBtn.BackgroundColor3 = th.sidebar
+    toggleBtn.BackgroundTransparency = th.sidebarTransp
+    toggleBtn.TextColor3 = th.text
+    toggleStroke.Color = th.stroke
+
+    pillTabBtn.BackgroundColor3 = th.control
+    pillTabBtn.BackgroundTransparency = math.clamp(th.cardTransp, 0.05, 0.65)
+    pillTabBtn.TextColor3 = th.text
+
+    for _, g in ipairs({grpMain, grpVis, grpSet}) do g.TextColor3 = th.subText end
+    headerTitle.TextColor3 = th.text
+    headerSub.TextColor3 = th.subText
+    headerIcon.ImageColor3 = th.text
+
+    for _, c in ipairs(themedCards) do
+        c.BackgroundColor3 = th.card
+        c.BackgroundTransparency = th.cardTransp
+        local st = c:FindFirstChildOfClass("UIStroke")
+        if st then st.Color = th.stroke end
+    end
+    for _, ctrl in ipairs(themedControls) do
+        ctrl.BackgroundColor3 = th.control
+        ctrl.BackgroundTransparency = math.clamp(th.cardTransp, 0.05, 0.65)
+        ctrl.TextColor3 = th.text
+    end
+    for _, l in ipairs(themedLabels) do l.TextColor3 = th.text end
+    for _, sl in ipairs(themedSubLabels) do sl.TextColor3 = th.subText end
+
+    for name, b in pairs(navBtns) do
+        local isAct = (pages[name] and pages[name].root.Visible)
+        b.BackgroundColor3 = isAct and th.control or th.sidebar
+        b.BackgroundTransparency = isAct and 0.08 or th.sidebarTransp
+        b.TextColor3 = isAct and th.text or th.subText
+        local ic = b:FindFirstChildOfClass("ImageLabel")
+        if ic then ic.ImageColor3 = isAct and th.text or th.subText end
+        local bLbl = b:FindFirstChildOfClass("TextLabel")
+        if bLbl then bLbl.TextColor3 = isAct and th.text or th.subText end
+    end
+
+    for _, fn in ipairs(switchSyncers) do fn() end
+    for _, fn in ipairs(sliderSyncers) do fn() end
+    for _, fn in ipairs(styleCardSyncers) do fn() end
+end
+
+local function makeDualPage(name)
+    local holder = Instance.new("Frame")
+    holder.Name = name
+    holder.Size = UDim2.new(1, 0, 1, -80)
+    holder.Position = UDim2.new(0, 0, 0, 80)
+    holder.BackgroundTransparency = 1
+    holder.Visible = false
+    holder.Parent = contentArea
+
+    local function makeSecCol(xScale)
+        local sec = Instance.new("ScrollingFrame")
+        sec.Size = UDim2.new(0.49, 0, 1, 0)
+        sec.Position = UDim2.new(xScale, 0, 0, 0)
+        sec.BackgroundColor3 = Color3.fromRGB(17, 18, 22)
+        sec.BackgroundTransparency = 0.12
+        sec.BorderSizePixel = 0
+        sec.ScrollBarThickness = 2
+        sec.ScrollBarImageColor3 = Color3.fromRGB(70, 75, 86)
+        sec.CanvasSize = UDim2.new(0, 0, 0, 0)
+        sec.AutomaticCanvasSize = Enum.AutomaticSize.Y
+        sec.Parent = holder
+        Instance.new("UICorner", sec).CornerRadius = UDim.new(0, 8)
+        local colStroke = Instance.new("UIStroke", sec)
+        colStroke.Color = Color3.fromRGB(36, 39, 46)
+        colStroke.Thickness = 1
+        table.insert(themedCards, sec)
+
+        local pad = Instance.new("UIPadding", sec)
+        pad.PaddingLeft = UDim.new(0, 12)
+        pad.PaddingRight = UDim.new(0, 12)
+        pad.PaddingTop = UDim.new(0, 10)
+        pad.PaddingBottom = UDim.new(0, 10)
+
+        local lay = Instance.new("UIListLayout", sec)
+        lay.Padding = UDim.new(0, 7)
+
+        local secLbl = Instance.new("TextLabel")
+        secLbl.Size = UDim2.new(1, 0, 0, 16)
+        secLbl.BackgroundTransparency = 1
+        secLbl.Text = "SECTION"
+        secLbl.TextColor3 = Color3.fromRGB(132, 138, 150)
+        secLbl.TextSize = 10
+        secLbl.Font = Enum.Font.GothamBold
+        secLbl.TextXAlignment = Enum.TextXAlignment.Left
+        secLbl.Parent = sec
+        table.insert(themedSubLabels, secLbl)
+
+        return sec
+    end
+
+    local leftCol = makeSecCol(0)
+    local rightCol = makeSecCol(0.51)
+    pages[name] = { root = holder, left = leftCol, right = rightCol }
+    return leftCol, rightCol
+end
+
+local pageMeta = {
+    ["Aim Silent"] = { sub = "Silent targeting and hitbox configuration", pill = "General", icon = LUCIDE_ICONS.aim },
+    ["Visuals"] = { sub = "3D box, glow chams, and ESP info", pill = "Overlay", icon = LUCIDE_ICONS.visuals },
+    ["Settings"] = { sub = "Themes and editable keybinds", pill = "Settings", icon = LUCIDE_ICONS.settings },
+    ["Configs"] = { sub = "Per-account profiles and auto load", pill = "Profiles", icon = LUCIDE_ICONS.configs },
+    ["Changelogs"] = { sub = "Latest script updates and fixes", pill = "Updates", icon = LUCIDE_ICONS.logs },
+}
+
+local function selectTab(name)
+    for k, p in pairs(pages) do p.root.Visible = (k == name) end
+    local m = pageMeta[name]
+    if m then
+        headerTitle.Text = name
+        headerSub.Text = m.sub
+        pillTabBtn.Text = m.pill
+        headerIcon.Image = m.icon
+    end
+    applyTheme()
+end
+
+local navSpecs = {
+    { name = "Aim Silent", y = 32, icon = LUCIDE_ICONS.aim },
+    { name = "Visuals", y = 96, icon = LUCIDE_ICONS.visuals },
+    { name = "Settings", y = 160, icon = LUCIDE_ICONS.settings },
+    { name = "Configs", y = 192, icon = LUCIDE_ICONS.configs },
+    { name = "Changelogs", y = 224, icon = LUCIDE_ICONS.logs },
+}
+
+for _, spec in ipairs(navSpecs) do
+    local b = Instance.new("TextButton")
+    b.Size = UDim2.new(1, -16, 0, 28)
+    b.Position = UDim2.new(0, 8, 0, spec.y)
+    b.BackgroundColor3 = Color3.fromRGB(13, 14, 17)
+    b.BackgroundTransparency = 0.10
+    b.Text = ""
+    b.BorderSizePixel = 0
+    b.Parent = sidebar
+    Instance.new("UICorner", b).CornerRadius = UDim.new(0, 6)
+
+    local ic = Instance.new("ImageLabel")
+    ic.Size = UDim2.new(0, 14, 0, 14)
+    ic.Position = UDim2.new(0, 10, 0.5, -7)
+    ic.BackgroundTransparency = 1
+    ic.Image = spec.icon
+    ic.Parent = b
+
+    local bLbl = Instance.new("TextLabel")
+    bLbl.Size = UDim2.new(1, -34, 1, 0)
+    bLbl.Position = UDim2.new(0, 30, 0, 0)
+    bLbl.BackgroundTransparency = 1
+    bLbl.Text = spec.name
+    bLbl.TextColor3 = Color3.fromRGB(150, 155, 166)
+    bLbl.TextSize = 12
+    bLbl.Font = Enum.Font.GothamMedium
+    bLbl.TextXAlignment = Enum.TextXAlignment.Left
+    bLbl.TextTruncate = Enum.TextTruncate.AtEnd
+    bLbl.Parent = b
+
+    navBtns[spec.name] = b
+    b.MouseButton1Click:Connect(function() selectTab(spec.name) end)
+end
+
+local listeningKey = nil
+local kbRefreshers = {}
+
+local function addSwitch(parent, title, desc, kbKey, getter, setter)
+    local th = THEMES[Cfg.Theme] or THEMES["Soft Black"]
+    local hasDesc = desc ~= nil and desc ~= ""
+    local row = Instance.new("Frame")
+    row.Size = UDim2.new(1, 0, 0, hasDesc and 42 or 28)
+    row.BackgroundTransparency = 1
+    row.Parent = parent
+
+    local rightReserve = (not IS_MOBILE and kbKey) and 92 or 44
+    local lbl = Instance.new("TextLabel")
+    lbl.Size = UDim2.new(1, -rightReserve, 0, 17)
+    lbl.Position = UDim2.new(0, 0, 0, hasDesc and 1 or 5)
+    lbl.BackgroundTransparency = 1
+    lbl.Text = title
+    lbl.TextColor3 = th.text
+    lbl.TextSize = 12
+    lbl.Font = Enum.Font.GothamMedium
+    lbl.TextXAlignment = Enum.TextXAlignment.Left
+    lbl.TextTruncate = Enum.TextTruncate.AtEnd
+    lbl.Parent = row
+    table.insert(themedLabels, lbl)
+
+    if hasDesc then
+        local dLbl = Instance.new("TextLabel")
+        dLbl.Size = UDim2.new(1, -46, 0, 16)
+        dLbl.Position = UDim2.new(0, 0, 0, 21)
+        dLbl.BackgroundTransparency = 1
+        dLbl.Text = desc
+        dLbl.TextColor3 = th.subText
+        dLbl.TextSize = 10
+        dLbl.Font = Enum.Font.Gotham
+        dLbl.TextXAlignment = Enum.TextXAlignment.Left
+        dLbl.TextTruncate = Enum.TextTruncate.AtEnd
+        dLbl.Parent = row
+        table.insert(themedSubLabels, dLbl)
+    end
+
+    local track = Instance.new("TextButton")
+    track.Size = UDim2.new(0, 38, 0, 20)
+    track.Position = UDim2.new(1, -38, 0.5, -10)
+    track.Text = ""
+    track.BorderSizePixel = 0
+    track.Parent = row
+    Instance.new("UICorner", track).CornerRadius = UDim.new(1, 0)
+
+    local knob = Instance.new("Frame")
+    knob.Size = UDim2.new(0, 14, 0, 14)
+    knob.BorderSizePixel = 0
+    knob.Parent = track
+    Instance.new("UICorner", knob).CornerRadius = UDim.new(1, 0)
+
+    local function syncSwitch()
+        local curTh = THEMES[Cfg.Theme] or THEMES["Soft Black"]
+        local on = getter()
+        track.BackgroundColor3 = on and curTh.accent or curTh.trackOff
+        knob.BackgroundColor3 = on and curTh.accentDark or curTh.text
+        knob.Position = on and UDim2.new(1, -17, 0.5, -7) or UDim2.new(0, 3, 0.5, -7)
+    end
+    syncSwitch()
+    table.insert(switchSyncers, syncSwitch)
+
+    track.MouseButton1Click:Connect(function()
+        setter(not getter())
+        syncSwitch()
+    end)
+
+    if (not IS_MOBILE) and kbKey then
+        local kbBtn = Instance.new("TextButton")
+        kbBtn.Size = UDim2.new(0, 44, 0, 20)
+        kbBtn.Position = UDim2.new(1, -86, 0.5, -10)
+        kbBtn.BackgroundColor3 = th.control
+        kbBtn.TextColor3 = th.subText
+        kbBtn.TextSize = 10
+        kbBtn.Font = Enum.Font.GothamMedium
+        kbBtn.BorderSizePixel = 0
+        kbBtn.Parent = row
+        Instance.new("UICorner", kbBtn).CornerRadius = UDim.new(0, 5)
+        table.insert(themedControls, kbBtn)
+
+        local function syncKb()
+            kbBtn.Text = tostring(Cfg.Keybinds[kbKey] or "None")
+        end
+        syncKb()
+        kbRefreshers[kbKey] = syncKb
+
+        kbBtn.MouseButton1Click:Connect(function()
+            listeningKey = kbKey
+            kbBtn.Text = "..."
+        end)
+    end
+
+    return syncSwitch
+end
+
+local function addSlider(parent, label, minVal, maxVal, getter, setter, suffix)
+    local th = THEMES[Cfg.Theme] or THEMES["Soft Black"]
+    local row = Instance.new("Frame")
+    row.Size = UDim2.new(1, 0, 0, 36)
+    row.BackgroundTransparency = 1
+    row.Parent = parent
+
+    local nameLbl = Instance.new("TextLabel")
+    nameLbl.Size = UDim2.new(0.7, 0, 0, 16)
+    nameLbl.Position = UDim2.new(0, 0, 0, 0)
+    nameLbl.BackgroundTransparency = 1
+    nameLbl.Text = label
+    nameLbl.TextColor3 = th.text
+    nameLbl.TextSize = 12
+    nameLbl.Font = Enum.Font.GothamMedium
+    nameLbl.TextXAlignment = Enum.TextXAlignment.Left
+    nameLbl.TextTruncate = Enum.TextTruncate.AtEnd
+    nameLbl.Parent = row
+    table.insert(themedLabels, nameLbl)
+
+    local valLbl = Instance.new("TextLabel")
+    valLbl.Size = UDim2.new(0.28, 0, 0, 16)
+    valLbl.Position = UDim2.new(0.72, 0, 0, 0)
+    valLbl.BackgroundTransparency = 1
+    valLbl.TextColor3 = th.subText
+    valLbl.TextSize = 11
+    valLbl.Font = Enum.Font.GothamMedium
+    valLbl.TextXAlignment = Enum.TextXAlignment.Right
+    valLbl.Parent = row
+    table.insert(themedSubLabels, valLbl)
+
+    local track = Instance.new("Frame")
+    track.Size = UDim2.new(1, 0, 0, 3)
+    track.Position = UDim2.new(0, 0, 0, 24)
+    track.BackgroundColor3 = th.trackOff
+    track.BorderSizePixel = 0
+    track.Parent = row
+
+    local knob = Instance.new("Frame")
+    knob.Size = UDim2.new(0, 11, 0, 11)
+    knob.AnchorPoint = Vector2.new(0.5, 0.5)
+    knob.Position = UDim2.new(0, 0, 0.5, 0)
+    knob.BackgroundColor3 = th.accent
+    knob.BorderSizePixel = 0
+    knob.Parent = track
+    Instance.new("UICorner", knob).CornerRadius = UDim.new(1, 0)
+
+    local function syncSlider()
+        local curTh = THEMES[Cfg.Theme] or THEMES["Soft Black"]
+        track.BackgroundColor3 = curTh.trackOff
+        knob.BackgroundColor3 = curTh.accent
+        local cur = math.clamp(math.round(tonumber(getter()) or minVal), minVal, maxVal)
+        local ratio = (cur - minVal) / math.max(maxVal - minVal, 1)
+        knob.Position = UDim2.new(ratio, 0, 0.5, 0)
+        valLbl.Text = tostring(cur) .. (suffix or "")
+    end
+    syncSlider()
+    table.insert(sliderSyncers, syncSlider)
+
+    local draggingS = false
+    track.InputBegan:Connect(function(inp)
+        if inp.UserInputType == Enum.UserInputType.MouseButton1 or inp.UserInputType == Enum.UserInputType.Touch then
+            draggingS = true
+            local r = math.clamp((inp.Position.X - track.AbsolutePosition.X) / math.max(track.AbsoluteSize.X, 1), 0, 1)
+            setter(math.clamp(math.round(minVal + r * (maxVal - minVal)), minVal, maxVal))
+            syncSlider()
+        end
+    end)
+    UserInputService.InputChanged:Connect(function(inp)
+        if draggingS and (inp.UserInputType == Enum.UserInputType.MouseMovement or inp.UserInputType == Enum.UserInputType.Touch) then
+            local r = math.clamp((inp.Position.X - track.AbsolutePosition.X) / math.max(track.AbsoluteSize.X, 1), 0, 1)
+            setter(math.clamp(math.round(minVal + r * (maxVal - minVal)), minVal, maxVal))
+            syncSlider()
+        end
+    end)
+    UserInputService.InputEnded:Connect(function(inp)
+        if inp.UserInputType == Enum.UserInputType.MouseButton1 or inp.UserInputType == Enum.UserInputType.Touch then
+            draggingS = false
+        end
+    end)
+
+    return syncSlider
+end
+
+local function addRgbInput(parent, label, getter, setter)
+    local th = THEMES[Cfg.Theme] or THEMES["Soft Black"]
+    local row = Instance.new("Frame")
+    row.Size = UDim2.new(1, 0, 0, 28)
+    row.BackgroundTransparency = 1
+    row.Parent = parent
+
+    local lbl = Instance.new("TextLabel")
+    lbl.Size = UDim2.new(0.42, 0, 1, 0)
+    lbl.BackgroundTransparency = 1
+    lbl.Text = label
+    lbl.TextColor3 = th.text
+    lbl.TextSize = 11
+    lbl.Font = Enum.Font.GothamMedium
+    lbl.TextXAlignment = Enum.TextXAlignment.Left
+    lbl.TextTruncate = Enum.TextTruncate.AtEnd
+    lbl.Parent = row
+    table.insert(themedLabels, lbl)
+
+    local box = Instance.new("TextBox")
+    box.Size = UDim2.new(0.55, 0, 0, 22)
+    box.Position = UDim2.new(0.45, 0, 0.5, -11)
+    box.BackgroundColor3 = th.control
+    box.TextColor3 = th.text
+    box.TextSize = 10
+    box.Font = Enum.Font.Code
+    box.BorderSizePixel = 0
+    box.ClearTextOnFocus = false
+    box.Parent = row
+    Instance.new("UICorner", box).CornerRadius = UDim.new(0, 6)
+    table.insert(themedControls, box)
+
+    local function syncC()
+        local t = getter()
+        box.Text = string.format("%d, %d, %d", t[1] or 235, t[2] or 240, t[3] or 248)
+    end
+    syncC()
+    box.FocusLost:Connect(function()
+        setter(parseRGB(box.Text, getter()))
+        syncC()
+    end)
+    return syncC
+end
+
+local function addKeybindEditor(parent, label, kbKey, presets)
+    local th = THEMES[Cfg.Theme] or THEMES["Soft Black"]
+    local block = Instance.new("Frame")
+    block.Size = UDim2.new(1, 0, 0, (presets and #presets > 0) and 48 or 28)
+    block.BackgroundColor3 = th.control
+    block.BackgroundTransparency = 0.2
+    block.BorderSizePixel = 0
+    block.Parent = parent
+    Instance.new("UICorner", block).CornerRadius = UDim.new(0, 6)
+    table.insert(themedCards, block)
+
+    local lbl = Instance.new("TextLabel")
+    lbl.Size = UDim2.new(0.58, -8, 0, 20)
+    lbl.Position = UDim2.new(0, 8, 0, 4)
+    lbl.BackgroundTransparency = 1
+    lbl.Text = label
+    lbl.TextColor3 = th.text
+    lbl.TextSize = 11
+    lbl.Font = Enum.Font.GothamMedium
+    lbl.TextXAlignment = Enum.TextXAlignment.Left
+    lbl.TextTruncate = Enum.TextTruncate.AtEnd
+    lbl.Parent = block
+    table.insert(themedLabels, lbl)
+
+    local bindBtn = Instance.new("TextButton")
+    bindBtn.Size = UDim2.new(0, 76, 0, 20)
+    bindBtn.Position = UDim2.new(1, -82, 0, 4)
+    bindBtn.BackgroundColor3 = th.card
+    bindBtn.TextColor3 = th.text
+    bindBtn.TextSize = 10
+    bindBtn.Font = Enum.Font.GothamBold
+    bindBtn.BorderSizePixel = 0
+    bindBtn.Parent = block
+    Instance.new("UICorner", bindBtn).CornerRadius = UDim.new(0, 5)
+    table.insert(themedControls, bindBtn)
+
+    local function refreshBind()
+        bindBtn.Text = tostring(Cfg.Keybinds[kbKey] or "None")
+    end
+    refreshBind()
+
+    local prevRefresh = kbRefreshers[kbKey]
+    kbRefreshers[kbKey] = function()
+        if prevRefresh then prevRefresh() end
+        refreshBind()
+    end
+
+    bindBtn.MouseButton1Click:Connect(function()
+        listeningKey = kbKey
+        bindBtn.Text = "Press Key..."
+    end)
+
+    if presets and #presets > 0 then
+        local pRow = Instance.new("Frame")
+        pRow.Size = UDim2.new(1, -16, 0, 18)
+        pRow.Position = UDim2.new(0, 8, 0, 26)
+        pRow.BackgroundTransparency = 1
+        pRow.Parent = block
+
+        local count = #presets
+        local gap = 4
+        local totalGap = gap * (count - 1)
+        for idx, pName in ipairs(presets) do
+            local pb = Instance.new("TextButton")
+            pb.Size = UDim2.new(1 / count, -totalGap / count, 1, 0)
+            pb.Position = UDim2.new((idx - 1) / count, (idx - 1) * (gap - totalGap / count), 0, 0)
+            pb.BackgroundColor3 = th.card
+            pb.TextColor3 = th.subText
+            pb.Text = pName
+            pb.TextSize = 9
+            pb.Font = Enum.Font.GothamMedium
+            pb.BorderSizePixel = 0
+            pb.Parent = pRow
+            Instance.new("UICorner", pb).CornerRadius = UDim.new(0, 4)
+            table.insert(themedControls, pb)
+
+            pb.MouseButton1Click:Connect(function()
+                Cfg.Keybinds[kbKey] = pName
+                if kbRefreshers[kbKey] then kbRefreshers[kbKey]() end
+            end)
+        end
+    end
+end
+
+local aimL, aimR = makeDualPage("Aim Silent")
+local visL, visR = makeDualPage("Visuals")
+local setL, setR = makeDualPage("Settings")
+local cfgL, cfgR = makeDualPage("Configs")
+local logL, logR = makeDualPage("Changelogs")
+
+-- Aim Silent Left Column
+local syncSilent = addSwitch(aimL, "Aim Silent", nil, "SilentAim", function() return Cfg.SilentAim end, function(v) Cfg.SilentAim = v end)
+local syncWall = addSwitch(aimL, "Wall Check", nil, "WallCheck", function() return Cfg.WallCheck end, function(v) Cfg.WallCheck = v end)
+local syncDrawFov = addSwitch(aimL, "Draw FOV", nil, nil, function() return Cfg.ShowFOV end, function(v) Cfg.ShowFOV = v end)
+local syncSmart = addSwitch(aimL, "Hit Chances Smart", "Dynamic hit % below 100%", "SmartHitChance", function() return Cfg.SmartHitChance end, function(v) Cfg.SmartHitChance = v end)
+local syncTag = addSwitch(aimL, "Hit % Over Target", nil, nil, function() return Cfg.ShowHitTag end, function(v) Cfg.ShowHitTag = v end)
+
+local fovRow = Instance.new("Frame")
+fovRow.Size = UDim2.new(1, 0, 0, 28)
+fovRow.BackgroundTransparency = 1
+fovRow.Parent = aimL
+
+local fovLbl = Instance.new("TextLabel")
+fovLbl.Size = UDim2.new(0.18, 0, 1, 0)
+fovLbl.BackgroundTransparency = 1
+fovLbl.Text = "FOV"
+fovLbl.TextColor3 = Color3.fromRGB(240, 243, 248)
+fovLbl.TextSize = 12
+fovLbl.Font = Enum.Font.GothamMedium
+fovLbl.TextXAlignment = Enum.TextXAlignment.Left
+fovLbl.Parent = fovRow
+table.insert(themedLabels, fovLbl)
+
+local fovBox = Instance.new("TextBox")
+fovBox.Size = UDim2.new(0, 46, 0, 22)
+fovBox.Position = UDim2.new(0.19, 0, 0.5, -11)
+fovBox.BackgroundColor3 = Color3.fromRGB(24, 26, 31)
+fovBox.Text = tostring(Cfg.FOVPixels)
+fovBox.TextColor3 = Color3.fromRGB(240, 243, 248)
+fovBox.TextSize = 11
+fovBox.Font = Enum.Font.GothamBold
+fovBox.BorderSizePixel = 0
+fovBox.Parent = fovRow
+Instance.new("UICorner", fovBox).CornerRadius = UDim.new(0, 6)
+table.insert(themedControls, fovBox)
+
+local recTag = Instance.new("TextLabel")
+recTag.Size = UDim2.new(0.54, 0, 1, 0)
+recTag.Position = UDim2.new(0.46, 0, 0, 0)
+recTag.BackgroundTransparency = 1
+recTag.Text = "recommended 35"
+recTag.TextColor3 = Color3.fromRGB(132, 138, 150)
+recTag.TextSize = 10
+recTag.Font = Enum.Font.Gotham
+recTag.TextXAlignment = Enum.TextXAlignment.Right
+recTag.Parent = fovRow
+table.insert(themedSubLabels, recTag)
+
+fovBox.FocusLost:Connect(function()
+    local n = tonumber(fovBox.Text)
+    if n then Cfg.FOVPixels = math.clamp(n, 10, 600) end
+    fovBox.Text = tostring(Cfg.FOVPixels)
+end)
+
+local syncChanceSlider = addSlider(aimL, "Hit Chances Smart", 10, 94, function() return Cfg.HitChance end, function(v) Cfg.HitChance = math.min(v, 94) end, "%")
+
+-- Aim Silent Right Column: Target Part + FOV Style + RGB + Stream Proof
+local partPanel = Instance.new("Frame")
+partPanel.Size = UDim2.new(1, 0, 0, 56)
+partPanel.BackgroundColor3 = Color3.fromRGB(24, 26, 31)
+partPanel.BackgroundTransparency = 0.15
+partPanel.BorderSizePixel = 0
+partPanel.Parent = aimR
+Instance.new("UICorner", partPanel).CornerRadius = UDim.new(0, 7)
+
+local partHeader = Instance.new("TextLabel")
+partHeader.Size = UDim2.new(1, -16, 0, 16)
+partHeader.Position = UDim2.new(0, 10, 0, 4)
+partHeader.BackgroundTransparency = 1
+partHeader.Text = "Aim Target Part"
+partHeader.TextColor3 = Color3.fromRGB(240, 243, 248)
+partHeader.TextSize = 11
+partHeader.Font = Enum.Font.GothamBold
+partHeader.TextXAlignment = Enum.TextXAlignment.Left
+partHeader.Parent = partPanel
+table.insert(themedLabels, partHeader)
+
+local partRow = Instance.new("Frame")
+partRow.Size = UDim2.new(1, -16, 0, 24)
+partRow.Position = UDim2.new(0, 8, 0, 24)
+partRow.BackgroundTransparency = 1
+partRow.Parent = partPanel
+
+local partModes = {
+    { id = "Head", label = "Head" },
+    { id = "HumanoidRootPart", label = "HumanoidRootPart" },
+}
+local partBtns = {}
+
+local function syncPartButtons()
+    local curTh = THEMES[Cfg.Theme] or THEMES["Soft Black"]
+    partPanel.BackgroundColor3 = curTh.control
+    partPanel.BackgroundTransparency = math.clamp(curTh.cardTransp, 0.05, 0.65)
+    for _, pm in ipairs(partModes) do
+        local btn = partBtns[pm.id]
+        if btn then
+            local act = (Cfg.AimPartMode == pm.id)
+            btn.BackgroundColor3 = act and curTh.accent or curTh.card
+            btn.BackgroundTransparency = act and 0.05 or math.clamp(curTh.cardTransp, 0.05, 0.65)
+            btn.TextColor3 = act and curTh.accentDark or curTh.text
+        end
+    end
+end
+table.insert(styleCardSyncers, syncPartButtons)
+
+for idx, pm in ipairs(partModes) do
+    local pb = Instance.new("TextButton")
+    pb.Size = UDim2.new(0.485, 0, 1, 0)
+    pb.Position = UDim2.new((idx - 1) * 0.515, 0, 0, 0)
+    pb.Text = pm.label
+    pb.TextSize = 10
+    pb.Font = Enum.Font.GothamMedium
+    pb.BorderSizePixel = 0
+    pb.Parent = partRow
+    Instance.new("UICorner", pb).CornerRadius = UDim.new(0, 5)
+    partBtns[pm.id] = pb
+    pb.MouseButton1Click:Connect(function()
+        Cfg.AimPartMode = pm.id
+        syncPartButtons()
+    end)
+end
+
+local stylePanel = Instance.new("Frame")
+stylePanel.Size = UDim2.new(1, 0, 0, 96)
+stylePanel.BackgroundColor3 = Color3.fromRGB(24, 26, 31)
+stylePanel.BackgroundTransparency = 0.15
+stylePanel.BorderSizePixel = 0
+stylePanel.Parent = aimR
+Instance.new("UICorner", stylePanel).CornerRadius = UDim.new(0, 7)
+
+local styleHeader = Instance.new("TextLabel")
+styleHeader.Size = UDim2.new(1, -16, 0, 16)
+styleHeader.Position = UDim2.new(0, 10, 0, 5)
+styleHeader.BackgroundTransparency = 1
+styleHeader.Text = "FOV Style"
+styleHeader.TextColor3 = Color3.fromRGB(240, 243, 248)
+styleHeader.TextSize = 11
+styleHeader.Font = Enum.Font.GothamBold
+styleHeader.TextXAlignment = Enum.TextXAlignment.Left
+styleHeader.Parent = stylePanel
+table.insert(themedLabels, styleHeader)
+
+local styleGrid = Instance.new("Frame")
+styleGrid.Size = UDim2.new(1, -16, 0, 64)
+styleGrid.Position = UDim2.new(0, 8, 0, 25)
+styleGrid.BackgroundTransparency = 1
+styleGrid.Parent = stylePanel
+
+local gl = Instance.new("UIGridLayout", styleGrid)
+gl.CellSize = UDim2.new(0.315, 0, 0, 29)
+gl.CellPadding = UDim2.new(0.025, 0, 0, 6)
+
+local styleBtns = {}
+local function syncStyleButtons()
+    local curTh = THEMES[Cfg.Theme] or THEMES["Soft Black"]
+    stylePanel.BackgroundColor3 = curTh.control
+    stylePanel.BackgroundTransparency = math.clamp(curTh.cardTransp, 0.05, 0.65)
+    for i, b in ipairs(styleBtns) do
+        local on = (i == Cfg.FOVStyle)
+        b.BackgroundColor3 = on and curTh.accent or curTh.card
+        b.BackgroundTransparency = on and 0.05 or math.clamp(curTh.cardTransp, 0.05, 0.65)
+        b.TextColor3 = on and curTh.accentDark or curTh.text
+    end
+end
+table.insert(styleCardSyncers, syncStyleButtons)
+
+for i = 1, 5 do
+    local sb = Instance.new("TextButton")
+    sb.Text = "Style " .. tostring(i)
+    sb.TextSize = 11
+    sb.Font = Enum.Font.GothamMedium
+    sb.BorderSizePixel = 0
+    sb.Parent = styleGrid
+    Instance.new("UICorner", sb).CornerRadius = UDim.new(0, 6)
+    styleBtns[i] = sb
+    sb.MouseButton1Click:Connect(function()
+        setFOVStyleMode(i)
+        syncStyleButtons()
+    end)
+end
+
+local syncFovRgb = addRgbInput(aimR, "FOV RGB", function() return Cfg.FOVColor end, function(v) Cfg.FOVColor = v end)
+local syncStream = addSwitch(aimR, "Stream Proof", "Hides ESP, FOV, and menu during recording", "StreamProof", function() return Cfg.StreamProof end, function(v) Cfg.StreamProof = v end)
+
+-- Visuals Columns (3D Box, Glow Chams, ESP Info & RGB)
+local syncEsp = addSwitch(visL, "ESP Enabled", nil, "ESPEnabled", function() return Cfg.ESPEnabled end, function(v) Cfg.ESPEnabled = v end)
+local syncBox3D = addSwitch(visL, "3D Box", nil, "Box3D", function() return Cfg.Box3D end, function(v) Cfg.Box3D = v end)
+local syncChams = addSwitch(visL, "Glow Chams", nil, "GlowChams", function() return Cfg.GlowChams end, function(v) Cfg.GlowChams = v end)
+local syncInfo = addSwitch(visL, "Name & Distance", nil, nil, function() return Cfg.ESPInfo end, function(v) Cfg.ESPInfo = v end)
+
+local syncBoxRgb = addRgbInput(visR, "3D Box RGB", function() return Cfg.BoxColor end, function(v) Cfg.BoxColor = v end)
+local syncChamsRgb1 = addRgbInput(visR, "Glow Fill RGB", function() return Cfg.ChamsPrimary end, function(v) Cfg.ChamsPrimary = v end)
+local syncChamsRgb2 = addRgbInput(visR, "Glow Edge RGB", function() return Cfg.ChamsSecondary end, function(v) Cfg.ChamsSecondary = v end)
+local syncTextRgb = addRgbInput(visR, "Info Text RGB", function() return Cfg.TextColor end, function(v) Cfg.TextColor = v end)
+
+-- Settings Tab: Themes (Left) + Editable Keybinds (Right)
+local themeCard = Instance.new("Frame")
+themeCard.Size = UDim2.new(1, 0, 0, 108)
+themeCard.BackgroundColor3 = Color3.fromRGB(24, 26, 31)
+themeCard.BackgroundTransparency = 0.15
+themeCard.BorderSizePixel = 0
+themeCard.Parent = setL
+Instance.new("UICorner", themeCard).CornerRadius = UDim.new(0, 7)
+
+local themeTitle = Instance.new("TextLabel")
+themeTitle.Size = UDim2.new(1, -16, 0, 18)
+themeTitle.Position = UDim2.new(0, 10, 0, 6)
+themeTitle.BackgroundTransparency = 1
+themeTitle.Text = "Themes"
+themeTitle.TextColor3 = Color3.fromRGB(240, 243, 248)
+themeTitle.TextSize = 12
+themeTitle.Font = Enum.Font.GothamBold
+themeTitle.TextXAlignment = Enum.TextXAlignment.Left
+themeTitle.Parent = themeCard
+table.insert(themedLabels, themeTitle)
+
+local themeGrid = Instance.new("Frame")
+themeGrid.Size = UDim2.new(1, -16, 0, 72)
+themeGrid.Position = UDim2.new(0, 8, 0, 28)
+themeGrid.BackgroundTransparency = 1
+themeGrid.Parent = themeCard
+
+local tgl = Instance.new("UIGridLayout", themeGrid)
+tgl.CellSize = UDim2.new(0.485, 0, 0, 32)
+tgl.CellPadding = UDim2.new(0.03, 0, 0, 6)
+
+local themeNames = {"Soft Black", "Pitch Black", "Matte Glass"}
+local themeBtns = {}
+local function syncThemeButtons()
+    local curTh = THEMES[Cfg.Theme] or THEMES["Soft Black"]
+    themeCard.BackgroundColor3 = curTh.control
+    themeCard.BackgroundTransparency = math.clamp(curTh.cardTransp, 0.05, 0.65)
+    for _, tName in ipairs(themeNames) do
+        local btn = themeBtns[tName]
+        if btn then
+            local act = (Cfg.Theme == tName)
+            btn.BackgroundColor3 = act and curTh.accent or curTh.card
+            btn.BackgroundTransparency = act and 0.05 or math.clamp(curTh.cardTransp, 0.05, 0.65)
+            btn.TextColor3 = act and curTh.accentDark or curTh.text
+        end
+    end
+end
+table.insert(styleCardSyncers, syncThemeButtons)
+
+for _, tName in ipairs(themeNames) do
+    local tb = Instance.new("TextButton")
+    tb.Text = tName
+    tb.TextSize = 11
+    tb.Font = Enum.Font.GothamMedium
+    tb.BorderSizePixel = 0
+    tb.Parent = themeGrid
+    Instance.new("UICorner", tb).CornerRadius = UDim.new(0, 6)
+    themeBtns[tName] = tb
+    tb.MouseButton1Click:Connect(function()
+        Cfg.Theme = tName
+        applyTheme()
+    end)
+end
+
+local kbHintLbl = Instance.new("TextLabel")
+kbHintLbl.Size = UDim2.new(1, 0, 0, 32)
+kbHintLbl.BackgroundTransparency = 1
+kbHintLbl.Text = "Click any keybind button and press a key (or pick E / RightShift / LeftAlt / RightAlt)."
+kbHintLbl.TextColor3 = Color3.fromRGB(132, 138, 150)
+kbHintLbl.TextSize = 10
+kbHintLbl.Font = Enum.Font.Gotham
+kbHintLbl.TextWrapped = true
+kbHintLbl.TextXAlignment = Enum.TextXAlignment.Left
+kbHintLbl.Parent = setL
+table.insert(themedSubLabels, kbHintLbl)
+
+addKeybindEditor(setR, "Toggle Menu", "ToggleUI", {"RightShift", "LeftAlt", "RightAlt", "E"})
+addKeybindEditor(setR, "Silent Aim", "SilentAim", {"E", "RightShift", "None"})
+addKeybindEditor(setR, "Wall Check", "WallCheck", {"None", "E", "RightAlt"})
+addKeybindEditor(setR, "ESP Enabled", "ESPEnabled", {"None", "RightShift", "RightAlt"})
+addKeybindEditor(setR, "3D Box", "Box3D", {"None", "E", "LeftAlt"})
+addKeybindEditor(setR, "Glow Chams", "GlowChams", {"None", "RightAlt", "None"})
+
+-- Configs Columns
+local cfgNameBox = Instance.new("TextBox")
+cfgNameBox.Size = UDim2.new(1, 0, 0, 28)
+cfgNameBox.BackgroundColor3 = Color3.fromRGB(24, 26, 31)
+cfgNameBox.Text = activeProfile
+cfgNameBox.PlaceholderText = "Config name..."
+cfgNameBox.TextColor3 = Color3.fromRGB(240, 243, 248)
+cfgNameBox.TextSize = 11
+cfgNameBox.Font = Enum.Font.GothamMedium
+cfgNameBox.BorderSizePixel = 0
+cfgNameBox.ClearTextOnFocus = false
+cfgNameBox.Parent = cfgL
+Instance.new("UICorner", cfgNameBox).CornerRadius = UDim.new(0, 6)
+table.insert(themedControls, cfgNameBox)
+
+local cfgRow1 = Instance.new("Frame")
+cfgRow1.Size = UDim2.new(1, 0, 0, 26)
+cfgRow1.BackgroundTransparency = 1
+cfgRow1.Parent = cfgL
+
+local saveCfgBtn = Instance.new("TextButton")
+saveCfgBtn.Size = UDim2.new(0.485, 0, 1, 0)
+saveCfgBtn.Position = UDim2.new(0, 0, 0, 0)
+saveCfgBtn.BackgroundColor3 = Color3.fromRGB(24, 26, 31)
+saveCfgBtn.Text = "Save"
+saveCfgBtn.TextColor3 = Color3.fromRGB(240, 243, 248)
+saveCfgBtn.TextSize = 11
+saveCfgBtn.Font = Enum.Font.GothamBold
+saveCfgBtn.BorderSizePixel = 0
+saveCfgBtn.Parent = cfgRow1
+Instance.new("UICorner", saveCfgBtn).CornerRadius = UDim.new(0, 6)
+table.insert(themedControls, saveCfgBtn)
+
+local delCfgBtn = Instance.new("TextButton")
+delCfgBtn.Size = UDim2.new(0.485, 0, 1, 0)
+delCfgBtn.Position = UDim2.new(0.515, 0, 0, 0)
+delCfgBtn.BackgroundColor3 = Color3.fromRGB(24, 26, 31)
+delCfgBtn.Text = "Delete"
+delCfgBtn.TextColor3 = Color3.fromRGB(240, 243, 248)
+delCfgBtn.TextSize = 11
+delCfgBtn.Font = Enum.Font.GothamBold
+delCfgBtn.BorderSizePixel = 0
+delCfgBtn.Parent = cfgRow1
+Instance.new("UICorner", delCfgBtn).CornerRadius = UDim.new(0, 6)
+table.insert(themedControls, delCfgBtn)
+
+local cfgRow2 = Instance.new("Frame")
+cfgRow2.Size = UDim2.new(1, 0, 0, 26)
+cfgRow2.BackgroundTransparency = 1
+cfgRow2.Parent = cfgL
+
+local renCfgBtn = Instance.new("TextButton")
+renCfgBtn.Size = UDim2.new(0.485, 0, 1, 0)
+renCfgBtn.Position = UDim2.new(0, 0, 0, 0)
+renCfgBtn.BackgroundColor3 = Color3.fromRGB(24, 26, 31)
+renCfgBtn.Text = "Rename"
+renCfgBtn.TextColor3 = Color3.fromRGB(240, 243, 248)
+renCfgBtn.TextSize = 11
+renCfgBtn.Font = Enum.Font.GothamMedium
+renCfgBtn.BorderSizePixel = 0
+renCfgBtn.Parent = cfgRow2
+Instance.new("UICorner", renCfgBtn).CornerRadius = UDim.new(0, 6)
+table.insert(themedControls, renCfgBtn)
+
+local resetCfgBtn = Instance.new("TextButton")
+resetCfgBtn.Size = UDim2.new(0.485, 0, 1, 0)
+resetCfgBtn.Position = UDim2.new(0.515, 0, 0, 0)
+resetCfgBtn.BackgroundColor3 = Color3.fromRGB(24, 26, 31)
+resetCfgBtn.Text = "Reset"
+resetCfgBtn.TextColor3 = Color3.fromRGB(240, 243, 248)
+resetCfgBtn.TextSize = 11
+resetCfgBtn.Font = Enum.Font.GothamMedium
+resetCfgBtn.BorderSizePixel = 0
+resetCfgBtn.Parent = cfgRow2
+Instance.new("UICorner", resetCfgBtn).CornerRadius = UDim.new(0, 6)
+table.insert(themedControls, resetCfgBtn)
+
+local syncAutoLoad = addSwitch(cfgL, "Auto Load", nil, nil, function() return autoLoadState end, function(v)
+    autoLoadState = v
+    saveAutoFlag(autoLoadState, activeProfile)
+end)
+
+local cfgStatus = Instance.new("TextLabel")
+cfgStatus.Size = UDim2.new(1, 0, 0, 18)
+cfgStatus.BackgroundTransparency = 1
+cfgStatus.Text = "ID: " .. UID .. " (" .. (IS_MOBILE and "Mobile" or "PC") .. ")"
+cfgStatus.TextColor3 = Color3.fromRGB(132, 138, 150)
+cfgStatus.TextSize = 10
+cfgStatus.Font = Enum.Font.Gotham
+cfgStatus.TextXAlignment = Enum.TextXAlignment.Left
+cfgStatus.TextTruncate = Enum.TextTruncate.AtEnd
+cfgStatus.Parent = cfgR
+table.insert(themedSubLabels, cfgStatus)
+
+local cfgScroll = Instance.new("ScrollingFrame")
+cfgScroll.Size = UDim2.new(1, 0, 0, 82)
+cfgScroll.BackgroundTransparency = 1
+cfgScroll.ScrollBarThickness = 0
+cfgScroll.CanvasSize = UDim2.new(0, 0, 0, 0)
+cfgScroll.AutomaticCanvasSize = Enum.AutomaticSize.Y
+cfgScroll.Parent = cfgR
+Instance.new("UIListLayout", cfgScroll).Padding = UDim.new(0, 5)
+
+local jsonBox = Instance.new("TextBox")
+jsonBox.Size = UDim2.new(1, 0, 0, 42)
+jsonBox.BackgroundColor3 = Color3.fromRGB(24, 26, 31)
+jsonBox.Text = ""
+jsonBox.PlaceholderText = "JSON preset..."
+jsonBox.TextColor3 = Color3.fromRGB(240, 243, 248)
+jsonBox.TextSize = 10
+jsonBox.Font = Enum.Font.Code
+jsonBox.MultiLine = true
+jsonBox.TextWrapped = true
+jsonBox.BorderSizePixel = 0
+jsonBox.ClearTextOnFocus = false
+jsonBox.Parent = cfgR
+Instance.new("UICorner", jsonBox).CornerRadius = UDim.new(0, 6)
+table.insert(themedControls, jsonBox)
+
+local ioRow = Instance.new("Frame")
+ioRow.Size = UDim2.new(1, 0, 0, 24)
+ioRow.BackgroundTransparency = 1
+ioRow.Parent = cfgR
+
+local expBtn = Instance.new("TextButton")
+expBtn.Size = UDim2.new(0.485, 0, 1, 0)
+expBtn.Position = UDim2.new(0, 0, 0, 0)
+expBtn.BackgroundColor3 = Color3.fromRGB(24, 26, 31)
+expBtn.Text = "Export"
+expBtn.TextColor3 = Color3.fromRGB(240, 243, 248)
+expBtn.TextSize = 11
+expBtn.Font = Enum.Font.GothamMedium
+expBtn.BorderSizePixel = 0
+expBtn.Parent = ioRow
+Instance.new("UICorner", expBtn).CornerRadius = UDim.new(0, 6)
+table.insert(themedControls, expBtn)
+
+local impBtn = Instance.new("TextButton")
+impBtn.Size = UDim2.new(0.485, 0, 1, 0)
+impBtn.Position = UDim2.new(0.515, 0, 0, 0)
+impBtn.BackgroundColor3 = Color3.fromRGB(24, 26, 31)
+impBtn.Text = "Import"
+impBtn.TextColor3 = Color3.fromRGB(240, 243, 248)
+impBtn.TextSize = 11
+impBtn.Font = Enum.Font.GothamMedium
+impBtn.BorderSizePixel = 0
+impBtn.Parent = ioRow
+Instance.new("UICorner", impBtn).CornerRadius = UDim.new(0, 6)
+table.insert(themedControls, impBtn)
+
+-- Changelogs Page
+local logLinesL = {
+    "v7.2 - Added Minimize (—) and Close (X) top bar buttons",
+    "v7.1 - Tactile soft black UI & Aveorà.fun title",
+    "v7.1 - Custom logo in intro and top bar",
+    "v7.1 - Dedicated Settings tab for Themes & Keybinds",
+}
+for _, txt in ipairs(logLinesL) do
+    local l = Instance.new("TextLabel")
+    l.Size = UDim2.new(1, 0, 0, 20)
+    l.BackgroundTransparency = 1
+    l.Text = "• " .. txt
+    l.TextColor3 = Color3.fromRGB(240, 243, 248)
+    l.TextSize = 11
+    l.Font = Enum.Font.GothamMedium
+    l.TextXAlignment = Enum.TextXAlignment.Left
+    l.TextTruncate = Enum.TextTruncate.AtEnd
+    l.Parent = logL
+    table.insert(themedLabels, l)
+end
+
+local logLinesR = {
+    "v7.0 - Aim Target Part set to Head & HumanoidRootPart",
+    "v6.0 - Dark & Transparent function tabs",
+    "v5.0 - Falling stars intro & wider loader",
+    "v4.0 - Per-account configs, export & auto load",
+}
+for _, txt in ipairs(logLinesR) do
+    local l = Instance.new("TextLabel")
+    l.Size = UDim2.new(1, 0, 0, 20)
+    l.BackgroundTransparency = 1
+    l.Text = "• " .. txt
+    l.TextColor3 = Color3.fromRGB(132, 138, 150)
+    l.TextSize = 11
+    l.Font = Enum.Font.Gotham
+    l.TextXAlignment = Enum.TextXAlignment.Left
+    l.TextTruncate = Enum.TextTruncate.AtEnd
+    l.Parent = logR
+    table.insert(themedSubLabels, l)
+end
+
+local selectedCfg = activeProfile
+
+local function refreshAllControls()
+    fovBox.Text = tostring(Cfg.FOVPixels)
+    syncFovRgb()
+    syncBoxRgb()
+    syncChamsRgb1()
+    syncChamsRgb2()
+    syncTextRgb()
+    for _, fn in pairs(kbRefreshers) do fn() end
+    applyTheme()
+end
+
+local function refreshConfigList()
+    local curTh = THEMES[Cfg.Theme] or THEMES["Soft Black"]
+    for _, ch in ipairs(cfgScroll:GetChildren()) do
+        if ch:IsA("TextButton") then ch:Destroy() end
+    end
+    for _, nm in ipairs(getProfileList()) do
+        local item = Instance.new("TextButton")
+        item.Size = UDim2.new(1, 0, 0, 24)
+        item.BackgroundColor3 = (nm == selectedCfg) and curTh.accent or curTh.control
+        item.Text = nm .. (nm == activeProfile and " [Active]" or "")
+        item.TextColor3 = (nm == selectedCfg) and curTh.accentDark or curTh.text
+        item.TextSize = 11
+        item.Font = Enum.Font.GothamMedium
+        item.BorderSizePixel = 0
+        item.Parent = cfgScroll
+        Instance.new("UICorner", item).CornerRadius = UDim.new(0, 6)
+
+        item.MouseButton1Click:Connect(function()
+            selectedCfg = nm
+            cfgNameBox.Text = nm
+            if loadProfile(nm) then
+                activeProfile = nm
+                if autoLoadState then saveAutoFlag(true, activeProfile) end
+                refreshAllControls()
+                cfgStatus.Text = "Loaded: " .. nm
+            end
+            refreshConfigList()
+        end)
+    end
+end
+
+saveCfgBtn.MouseButton1Click:Connect(function()
+    local saved = saveProfile(cfgNameBox.Text)
+    activeProfile = saved
+    selectedCfg = saved
+    cfgNameBox.Text = saved
+    if autoLoadState then saveAutoFlag(true, saved) end
+    cfgStatus.Text = "Saved: " .. saved
+    refreshConfigList()
+end)
+
+delCfgBtn.MouseButton1Click:Connect(function()
+    local targetDel = cleanId(selectedCfg ~= "" and selectedCfg or cfgNameBox.Text)
+    if deleteProfile(targetDel) then
+        if activeProfile == targetDel then activeProfile = "default" end
+        if selectedCfg == targetDel then selectedCfg = "default" end
+        cfgStatus.Text = "Deleted: " .. targetDel
+    else
+        cfgStatus.Text = "Not found: " .. targetDel
+    end
+    refreshConfigList()
+end)
+
+renCfgBtn.MouseButton1Click:Connect(function()
+    local newName = renameProfile(selectedCfg ~= "" and selectedCfg or activeProfile, cfgNameBox.Text)
+    activeProfile = newName
+    selectedCfg = newName
+    cfgNameBox.Text = newName
+    if autoLoadState then saveAutoFlag(true, newName) end
+    cfgStatus.Text = "Renamed: " .. newName
+    refreshConfigList()
+end)
+
+resetCfgBtn.MouseButton1Click:Connect(function()
+    Cfg = cloneData(DEFAULT_CFG)
+    refreshAllControls()
+    cfgStatus.Text = "Reset to default"
+end)
+
+expBtn.MouseButton1Click:Connect(function()
+    local enc = HttpService:JSONEncode(Cfg)
+    jsonBox.Text = enc
+    if type(setclipboard) == "function" then pcall(setclipboard, enc) end
+    cfgStatus.Text = "Exported JSON"
+end)
+
+impBtn.MouseButton1Click:Connect(function()
+    local okJ, tbl = pcall(function() return HttpService:JSONDecode(jsonBox.Text) end)
+    if okJ and type(tbl) == "table" then
+        for k, v in pairs(tbl) do
+            if DEFAULT_CFG[k] ~= nil then Cfg[k] = cloneData(v) end
+        end
+        if not THEMES[Cfg.Theme] then Cfg.Theme = "Soft Black" end
+        refreshAllControls()
+        cfgStatus.Text = "Imported JSON"
+    else
+        cfgStatus.Text = "Invalid JSON"
+    end
+end)
+
+refreshConfigList()
+selectTab("Aim Silent")
+
+minBtn.MouseButton1Click:Connect(function()
+    window.Visible = false
+    toggleBtn.Visible = true
+end)
+
+closeBtn.MouseButton1Click:Connect(function()
+    if _G.STARLIGHT_V7_UNLOAD then
+        pcall(_G.STARLIGHT_V7_UNLOAD)
+    end
+end)
+
+toggleBtn.MouseButton1Click:Connect(function()
+    window.Visible = not window.Visible
+end)
+
+table.insert(connections, UserInputService.InputBegan:Connect(function(inp, gpe)
+    if inp.UserInputType == Enum.UserInputType.Keyboard then
+        local kName = inp.KeyCode.Name
+        if listeningKey then
+            if inp.KeyCode == Enum.KeyCode.Escape or inp.KeyCode == Enum.KeyCode.Backspace then
+                Cfg.Keybinds[listeningKey] = "None"
+            else
+                Cfg.Keybinds[listeningKey] = kName
+            end
+            if kbRefreshers[listeningKey] then kbRefreshers[listeningKey]() end
+            listeningKey = nil
+            return
+        end
+        if not gpe and not IS_MOBILE then
+            if kName == tostring(Cfg.Keybinds.ToggleUI) then
+                window.Visible = not window.Visible
+            elseif kName == tostring(Cfg.Keybinds.SilentAim) then
+                Cfg.SilentAim = not Cfg.SilentAim
+                syncSilent()
+            elseif kName == tostring(Cfg.Keybinds.WallCheck) then
+                Cfg.WallCheck = not Cfg.WallCheck
+                syncWall()
+            elseif kName == tostring(Cfg.Keybinds.SmartHitChance) then
+                Cfg.SmartHitChance = not Cfg.SmartHitChance
+                syncSmart()
+            elseif kName == tostring(Cfg.Keybinds.ESPEnabled) then
+                Cfg.ESPEnabled = not Cfg.ESPEnabled
+                syncEsp()
+            elseif kName == tostring(Cfg.Keybinds.Box3D) then
+                Cfg.Box3D = not Cfg.Box3D
+                syncBox3D()
+            elseif kName == tostring(Cfg.Keybinds.GlowChams) then
+                Cfg.GlowChams = not Cfg.GlowChams
+                syncChams()
+            elseif kName == tostring(Cfg.Keybinds.StreamProof) then
+                Cfg.StreamProof = not Cfg.StreamProof
+                syncStream()
+            end
+        end
+    end
+end))
+
+local function renderStep(dt)
+    if introOverlay.Visible then
+        for _, st in ipairs(stars) do
+            st.y += st.speed * dt
+            if st.y > 1.05 then
+                st.y = -0.05
+            end
+            st.obj.Position = UDim2.new(st.x, 0, st.y, 0)
+        end
+    end
+
+    local cam = Workspace.CurrentCamera or Camera
+    local mid = viewportMid()
+    local myChar = LocalPlayer.Character
+    local myRoot = myChar and myChar:FindFirstChild("HumanoidRootPart")
+
+    aimTarget, aimPlayer, aimChance = findBestAim()
+    local locked = aimTarget ~= nil
+
+    if Cfg.SmartHitChance and locked and aimPlayer and aimPlayer.Character then
+        local tRoot = aimPlayer.Character:FindFirstChild("HumanoidRootPart")
+        if tRoot and myRoot then
+            local dist = (myRoot.Position - tRoot.Position).Magnitude
+            local sp, _ = cam:WorldToViewportPoint(aimTarget.Position)
+            local fDist = (Vector2.new(sp.X, sp.Y) - mid).Magnitude
+            Cfg.HitChance = evalSmartChance(dist, fDist, true)
+            syncChanceSlider()
+        end
+    end
+
+    local hidden = Cfg.StreamProof == true
+    local fovCol = toColor(Cfg.FOVColor)
+    local boxCol = toColor(Cfg.BoxColor)
+    local chams1 = toColor(Cfg.ChamsPrimary)
+    local chams2 = toColor(Cfg.ChamsSecondary)
+    local txtCol = toColor(Cfg.TextColor)
+
+    local rate = locked and (Cfg.SpinSpeed * 1.65) or Cfg.SpinSpeed
+    spinAngle = (spinAngle + (rate * dt)) % 360
+
+    setFOVStyleMode(Cfg.FOVStyle)
+    fovRoot.Visible = (not hidden) and Cfg.ShowFOV and Cfg.SilentAim
+    fovRoot.Size = UDim2.new(0, Cfg.FOVPixels * 2, 0, Cfg.FOVPixels * 2)
+    fovRoot.Position = UDim2.new(0, mid.X, 0, mid.Y)
+    fovStroke.Color = fovCol
+    fovRotor.BackgroundColor3 = fovCol
+    rotorGrad.Rotation = spinAngle
+    ringInnerStroke.Color = fovCol
+    diamondStroke.Color = fovCol
+    crossH.BackgroundColor3 = fovCol
+    crossV.BackgroundColor3 = fovCol
+    diamondCore.Rotation = 45 + spinAngle * 0.5
+
+    for plr, item in pairs(espItems) do
+        local char = plr.Character
+        local head = char and char:FindFirstChild("Head")
+        local root = char and char:FindFirstChild("HumanoidRootPart")
+
+        if (not hidden) and Cfg.ESPEnabled and not isAlly(plr) and head and root and aliveChar(char) then
+            local dist = myRoot and (myRoot.Position - root.Position).Magnitude or 0
+            if dist <= Cfg.MaxDist then
+                item.hl.Enabled = Cfg.GlowChams
+                if Cfg.GlowChams then
+                    item.hl.Adornee = char
+                    item.hl.FillColor = chams1
+                    item.hl.OutlineColor = chams2
+                end
+
+                local topSp, topVis = cam:WorldToViewportPoint(head.Position + Vector3.new(0, 0.55, 0))
+                if topVis and topSp.Z > 0 then
+                    if Cfg.Box3D then
+                        local corners = build3DCorners(root, head)
+                        local sPts = {}
+                        local allOk = true
+                        for i = 1, 8 do
+                            local sp, vis = cam:WorldToViewportPoint(corners[i])
+                            if sp.Z <= 0 or not vis then allOk = false end
+                            sPts[i] = Vector2.new(sp.X, sp.Y)
+                        end
+                        if allOk then
+                            for idx, edge in ipairs(CUBE_EDGES) do
+                                local isVert = (edge[1] <= 4 and edge[2] > 4)
+                                drawSegment(item.edges[idx], sPts[edge[1]], sPts[edge[2]], boxCol, isVert and 1.8 or 1.4)
+                            end
+                        else
+                            for _, b in ipairs(item.edges) do b.Visible = false end
+                        end
+                    else
+                        for _, b in ipairs(item.edges) do b.Visible = false end
+                    end
+
+                    if Cfg.ESPInfo then
+                        item.statsLbl.Text = string.format("%s [%d]", plr.DisplayName, math.floor(dist))
+                        item.statsLbl.Position = UDim2.new(0, topSp.X, 0, topSp.Y - 4)
+                        item.statsLbl.TextColor3 = txtCol
+                        item.statsLbl.Visible = true
+                    else
+                        item.statsLbl.Visible = false
+                    end
+
+                    if Cfg.ShowHitTag and locked and aimPlayer == plr then
+                        item.pctLbl.Text = tostring(aimChance) .. "%"
+                        item.pctLbl.Position = UDim2.new(0, topSp.X, 0, topSp.Y - 20)
+                        item.pctLbl.Visible = true
+                    else
+                        item.pctLbl.Visible = false
+                    end
+                else
+                    for _, b in ipairs(item.edges) do b.Visible = false end
+                    item.statsLbl.Visible = false
+                    item.pctLbl.Visible = false
+                end
+            else
+                hideESP(item)
+            end
+        else
+            hideESP(item)
+        end
+    end
+end
+
+if hookfunction and debug and debug.info then
+    pcall(function()
+        origClock = hookfunction(os.clock, function(...)
+            if Cfg.SilentAim and aimTarget and aimTarget.Parent then
+                pcall(function()
+                    for i = 1, 12 do
+                        local fn = debug.info(i, "f")
+                        if not fn then break end
+                        local fname = debug.info(fn, "n")
+                        if fname == "AttemptThrow" or tostring(fname):find("Throw") then
+                            local cam = Workspace.CurrentCamera or Camera
+                            local oldcf = cam.CFrame
+                            local look = CFrame.lookAt(cam.CFrame.Position, aimTarget.Position)
+                            cam.CFrame = oldcf:Lerp(look, Cfg.HitSmooth or 0.82)
+                            task.defer(function()
+                                RunService.RenderStepped:Wait()
+                                cam.CFrame = oldcf
+                            end)
+                            break
+                        end
+                    end
+                end)
+            end
+            return origClock(...)
+        end)
+    end)
+end
+
+for _, p in ipairs(Players:GetPlayers()) do mountESP(p) end
+table.insert(connections, Players.PlayerAdded:Connect(mountESP))
+table.insert(connections, Players.PlayerRemoving:Connect(unmountESP))
+table.insert(connections, RunService.RenderStepped:Connect(renderStep))
+
+task.spawn(function()
+    local elapsed = 0
+    while elapsed < 5 do
+        elapsed += RunService.RenderStepped:Wait()
+        local pct = math.clamp(elapsed / 5, 0, 1)
+        loaderBarFill.Size = UDim2.new(pct, 0, 1, 0)
+        subLoadLbl.Text = string.format("Loading interface... %d%%", math.floor(pct * 100))
+    end
+    introOverlay.Visible = false
+    window.Visible = true
+    toggleBtn.Visible = true
+end)
+
+_G.STARLIGHT_V7_UNLOAD = function()
+    for _, c in ipairs(connections) do pcall(function() c:Disconnect() end) end
+    for plr in pairs(espItems) do unmountESP(plr) end
+    pcall(function() chamsFolder:Destroy() end)
+    if origClock and hookfunction then
+        pcall(function() hookfunction(os.clock, origClock) end)
+    end
+    pcall(function() gui:Destroy() end)
+    _G.STARLIGHT_V7_UNLOAD = nil
+end
