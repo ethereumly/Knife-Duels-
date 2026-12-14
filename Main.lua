@@ -126,16 +126,28 @@ local function cloneData(v)
     return copy
 end
 
-local function toColor(rgb)
-    if typeof(rgb) == "Color3" then return rgb end
-    if type(rgb) == "table" and #rgb >= 3 then
-        return Color3.fromRGB(
-            math.clamp(tonumber(rgb[1]) or 235, 0, 255),
-            math.clamp(tonumber(rgb[2]) or 240, 0, 255),
-            math.clamp(tonumber(rgb[3]) or 248, 0, 255)
-        )
+local function normalizeRgb(rgb, fb)
+    local fallback = fb or {235, 240, 248}
+    if typeof(rgb) == "Color3" then
+        return {
+            math.clamp(math.round(rgb.R * 255), 0, 255),
+            math.clamp(math.round(rgb.G * 255), 0, 255),
+            math.clamp(math.round(rgb.B * 255), 0, 255),
+        }
     end
-    return Color3.fromRGB(235, 240, 248)
+    if type(rgb) == "table" and #rgb >= 3 then
+        return {
+            math.clamp(math.round(tonumber(rgb[1]) or fallback[1]), 0, 255),
+            math.clamp(math.round(tonumber(rgb[2]) or fallback[2]), 0, 255),
+            math.clamp(math.round(tonumber(rgb[3]) or fallback[3]), 0, 255),
+        }
+    end
+    return {fallback[1], fallback[2], fallback[3]}
+end
+
+local function toColor(rgb)
+    local n = normalizeRgb(rgb)
+    return Color3.fromRGB(n[1], n[2], n[3])
 end
 
 local function parseRGB(txt, fb)
@@ -147,10 +159,45 @@ local function parseRGB(txt, fb)
             math.clamp(tonumber(b), 0, 255),
         }
     end
-    return fb
+    return normalizeRgb(fb)
 end
 
 local Cfg = cloneData(DEFAULT_CFG)
+
+local function sanitizeCfg()
+    if type(Cfg) ~= "table" then Cfg = cloneData(DEFAULT_CFG) end
+    for k, v in pairs(DEFAULT_CFG) do
+        if Cfg[k] == nil then
+            Cfg[k] = cloneData(v)
+        elseif type(v) == "boolean" and type(Cfg[k]) ~= "boolean" then
+            Cfg[k] = v
+        end
+    end
+    if type(Cfg.Keybinds) ~= "table" then
+        Cfg.Keybinds = cloneData(DEFAULT_CFG.Keybinds)
+    else
+        for k, v in pairs(DEFAULT_CFG.Keybinds) do
+            if type(Cfg.Keybinds[k]) ~= "string" or Cfg.Keybinds[k] == "" then
+                Cfg.Keybinds[k] = v
+            end
+        end
+    end
+    if not THEMES[Cfg.Theme] then Cfg.Theme = "Soft Black" end
+    Cfg.FOVPixels = math.clamp(math.round(tonumber(Cfg.FOVPixels) or RECOMMENDED_FOV), 10, 600)
+    Cfg.HitChance = math.clamp(math.round(tonumber(Cfg.HitChance) or 72), 10, 94)
+    Cfg.FOVStyle = math.clamp(math.round(tonumber(Cfg.FOVStyle) or 1), 1, 5)
+    Cfg.HitSmooth = math.clamp(tonumber(Cfg.HitSmooth) or 0.82, 0.05, 1)
+    Cfg.MaxDist = math.clamp(tonumber(Cfg.MaxDist) or 1000, 50, 10000)
+    Cfg.SpinSpeed = math.clamp(tonumber(Cfg.SpinSpeed) or 1400, 0, 5000)
+    if Cfg.AimPartMode ~= "Head" and Cfg.AimPartMode ~= "HumanoidRootPart" then
+        Cfg.AimPartMode = "Head"
+    end
+    Cfg.FOVColor = normalizeRgb(Cfg.FOVColor, DEFAULT_CFG.FOVColor)
+    Cfg.BoxColor = normalizeRgb(Cfg.BoxColor, DEFAULT_CFG.BoxColor)
+    Cfg.ChamsPrimary = normalizeRgb(Cfg.ChamsPrimary, DEFAULT_CFG.ChamsPrimary)
+    Cfg.ChamsSecondary = normalizeRgb(Cfg.ChamsSecondary, DEFAULT_CFG.ChamsSecondary)
+    Cfg.TextColor = normalizeRgb(Cfg.TextColor, DEFAULT_CFG.TextColor)
+end
 
 local fsOK = (type(writefile) == "function")
     and (type(readfile) == "function")
@@ -168,6 +215,7 @@ local function fileFor(name)
 end
 
 local function saveProfile(name)
+    sanitizeCfg()
     local n = cleanId(name)
     local encoded = HttpService:JSONEncode(Cfg)
     if fsOK then pcall(writefile, fileFor(n), encoded) end
@@ -182,23 +230,11 @@ local function loadProfile(name)
     if not okR or not raw then return false end
     local okJ, tbl = pcall(function() return HttpService:JSONDecode(raw) end)
     if not okJ or type(tbl) ~= "table" then return false end
+    Cfg = cloneData(DEFAULT_CFG)
     for k, v in pairs(tbl) do
         if DEFAULT_CFG[k] ~= nil then Cfg[k] = cloneData(v) end
     end
-    if type(Cfg.Keybinds) ~= "table" then
-        Cfg.Keybinds = cloneData(DEFAULT_CFG.Keybinds)
-    else
-        for k, v in pairs(DEFAULT_CFG.Keybinds) do
-            if Cfg.Keybinds[k] == nil then Cfg.Keybinds[k] = v end
-        end
-    end
-    if not THEMES[Cfg.Theme] then Cfg.Theme = "Soft Black" end
-    Cfg.FOVPixels = math.clamp(tonumber(Cfg.FOVPixels) or RECOMMENDED_FOV, 10, 600)
-    Cfg.HitChance = math.clamp(tonumber(Cfg.HitChance) or 72, 10, 94)
-    Cfg.FOVStyle = math.clamp(tonumber(Cfg.FOVStyle) or 1, 1, 5)
-    if Cfg.AimPartMode ~= "Head" and Cfg.AimPartMode ~= "HumanoidRootPart" then
-        Cfg.AimPartMode = "Head"
-    end
+    sanitizeCfg()
     return true
 end
 
@@ -215,7 +251,7 @@ end
 local function renameProfile(oldName, newName)
     local o = cleanId(oldName)
     local n = cleanId(newName)
-    if o == n then return n end
+    if o == n then return saveProfile(n) end
     local oldP = fileFor(o)
     if fsOK and pcall(isfile, oldP) and isfile(oldP) then
         local okR, raw = pcall(readfile, oldP)
@@ -257,12 +293,16 @@ if fsOK and pcall(isfile, AUTO_PATH) and isfile(AUTO_PATH) then
     local okR, raw = pcall(readfile, AUTO_PATH)
     if okR and raw then
         local okJ, d = pcall(function() return HttpService:JSONDecode(raw) end)
-        if okJ and type(d) == "table" and d.enabled and loadProfile(d.name) then
-            autoLoadState = true
-            activeProfile = cleanId(d.name)
+        if okJ and type(d) == "table" then
+            autoLoadState = d.enabled and true or false
+            if autoLoadState and d.name and loadProfile(d.name) then
+                activeProfile = cleanId(d.name)
+            end
         end
     end
 end
+
+sanitizeCfg()
 
 local gui = Instance.new("ScreenGui")
 gui.Name = "AveoraV7UI"
@@ -271,7 +311,7 @@ gui.IgnoreGuiInset = true
 gui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
 gui.Parent = PlayerGui
 
--- Intro with Custom Logo, Falling Stars, Script Name, and Smooth Loader
+-- Intro with Custom Logo, Falling Stars, and Script Name
 local introOverlay = Instance.new("Frame")
 introOverlay.Size = UDim2.new(1, 0, 1, 0)
 introOverlay.BackgroundColor3 = Color3.fromRGB(8, 9, 11)
@@ -281,7 +321,7 @@ introOverlay.ZIndex = 60
 introOverlay.Parent = gui
 
 local introCard = Instance.new("Frame")
-introCard.Size = UDim2.new(0, 410, 0, 205)
+introCard.Size = UDim2.new(0, 410, 0, 180)
 introCard.AnchorPoint = Vector2.new(0.5, 0.5)
 introCard.Position = UDim2.new(0.5, 0, 0.5, 0)
 introCard.BackgroundColor3 = Color3.fromRGB(14, 15, 18)
@@ -324,7 +364,7 @@ end
 
 local logoBox = Instance.new("Frame")
 logoBox.Size = UDim2.new(0, 58, 0, 58)
-logoBox.Position = UDim2.new(0.5, -29, 0, 20)
+logoBox.Position = UDim2.new(0.5, -29, 0, 24)
 logoBox.BackgroundColor3 = Color3.fromRGB(20, 22, 26)
 logoBox.BorderSizePixel = 0
 logoBox.ClipsDescendants = true
@@ -348,7 +388,7 @@ Instance.new("UICorner", logoImg).CornerRadius = UDim.new(0, 10)
 
 local scriptNameLbl = Instance.new("TextLabel")
 scriptNameLbl.Size = UDim2.new(1, -32, 0, 28)
-scriptNameLbl.Position = UDim2.new(0, 16, 0, 86)
+scriptNameLbl.Position = UDim2.new(0, 16, 0, 92)
 scriptNameLbl.BackgroundTransparency = 1
 scriptNameLbl.Text = SCRIPT_TITLE
 scriptNameLbl.TextColor3 = Color3.fromRGB(245, 248, 255)
@@ -359,7 +399,7 @@ scriptNameLbl.Parent = introCard
 
 local subLoadLbl = Instance.new("TextLabel")
 subLoadLbl.Size = UDim2.new(1, -32, 0, 18)
-subLoadLbl.Position = UDim2.new(0, 16, 0, 116)
+subLoadLbl.Position = UDim2.new(0, 16, 0, 124)
 subLoadLbl.BackgroundTransparency = 1
 subLoadLbl.Text = "Loading interface..."
 subLoadLbl.TextColor3 = Color3.fromRGB(145, 152, 166)
@@ -367,23 +407,6 @@ subLoadLbl.TextSize = 11
 subLoadLbl.Font = Enum.Font.Gotham
 subLoadLbl.ZIndex = 63
 subLoadLbl.Parent = introCard
-
-local loaderBarBg = Instance.new("Frame")
-loaderBarBg.Size = UDim2.new(1, -64, 0, 6)
-loaderBarBg.Position = UDim2.new(0, 32, 0, 154)
-loaderBarBg.BackgroundColor3 = Color3.fromRGB(32, 35, 42)
-loaderBarBg.BorderSizePixel = 0
-loaderBarBg.ZIndex = 63
-loaderBarBg.Parent = introCard
-Instance.new("UICorner", loaderBarBg).CornerRadius = UDim.new(1, 0)
-
-local loaderBarFill = Instance.new("Frame")
-loaderBarFill.Size = UDim2.new(0, 0, 1, 0)
-loaderBarFill.BackgroundColor3 = Color3.fromRGB(242, 245, 250)
-loaderBarFill.BorderSizePixel = 0
-loaderBarFill.ZIndex = 64
-loaderBarFill.Parent = loaderBarBg
-Instance.new("UICorner", loaderBarFill).CornerRadius = UDim.new(1, 0)
 
 -- FOV Visuals (5 styles, immediate fast spin)
 local fovRoot = Instance.new("Frame")
@@ -457,7 +480,7 @@ crossV.BorderSizePixel = 0
 crossV.Parent = fovRoot
 
 local function setFOVStyleMode(idx)
-    idx = math.clamp(tonumber(idx) or 1, 1, 5)
+    idx = math.clamp(math.round(tonumber(idx) or 1), 1, 5)
     Cfg.FOVStyle = idx
     ringInner.Visible = (idx == 2 or idx == 5)
     diamondCore.Visible = (idx == 3 or idx == 5)
@@ -1048,7 +1071,7 @@ local pageMeta = {
     ["Aim Silent"] = { sub = "Silent targeting and hitbox configuration", pill = "General", icon = LUCIDE_ICONS.aim },
     ["Visuals"] = { sub = "3D box, glow chams, and ESP info", pill = "Overlay", icon = LUCIDE_ICONS.visuals },
     ["Settings"] = { sub = "Themes and editable keybinds", pill = "Settings", icon = LUCIDE_ICONS.settings },
-    ["Configs"] = { sub = "Per-account profiles and auto load", pill = "Profiles", icon = LUCIDE_ICONS.configs },
+    ["Configs"] = { sub = "Per-account profiles, reload, and auto load", pill = "Profiles", icon = LUCIDE_ICONS.configs },
     ["Changelogs"] = { sub = "Latest script updates and fixes", pill = "Updates", icon = LUCIDE_ICONS.logs },
 }
 
@@ -1162,7 +1185,7 @@ local function addSwitch(parent, title, desc, kbKey, getter, setter)
 
     local function syncSwitch()
         local curTh = THEMES[Cfg.Theme] or THEMES["Soft Black"]
-        local on = getter()
+        local on = getter() and true or false
         track.BackgroundColor3 = on and curTh.accent or curTh.trackOff
         knob.BackgroundColor3 = on and curTh.accentDark or curTh.text
         knob.Position = on and UDim2.new(1, -17, 0.5, -7) or UDim2.new(0, 3, 0.5, -7)
@@ -1320,8 +1343,8 @@ local function addRgbInput(parent, label, getter, setter)
     table.insert(themedControls, box)
 
     local function syncC()
-        local t = getter()
-        box.Text = string.format("%d, %d, %d", t[1] or 235, t[2] or 240, t[3] or 248)
+        local t = normalizeRgb(getter())
+        box.Text = string.format("%d, %d, %d", t[1], t[2], t[3])
     end
     syncC()
     box.FocusLost:Connect(function()
@@ -1471,7 +1494,7 @@ table.insert(themedSubLabels, recTag)
 
 fovBox.FocusLost:Connect(function()
     local n = tonumber(fovBox.Text)
-    if n then Cfg.FOVPixels = math.clamp(n, 10, 600) end
+    if n then Cfg.FOVPixels = math.clamp(math.round(n), 10, 600) end
     fovBox.Text = tostring(Cfg.FOVPixels)
 end)
 
@@ -1699,7 +1722,7 @@ addKeybindEditor(setR, "ESP Enabled", "ESPEnabled", {"None", "RightShift", "Righ
 addKeybindEditor(setR, "3D Box", "Box3D", {"None", "E", "LeftAlt"})
 addKeybindEditor(setR, "Glow Chams", "GlowChams", {"None", "RightAlt", "None"})
 
--- Configs Columns
+-- Configs Columns (With Reload + Save / Delete / Rename / Reset / Auto Load / Export / Import)
 local cfgNameBox = Instance.new("TextBox")
 cfgNameBox.Size = UDim2.new(1, 0, 0, 28)
 cfgNameBox.BackgroundColor3 = Color3.fromRGB(24, 26, 31)
@@ -1720,7 +1743,7 @@ cfgRow1.BackgroundTransparency = 1
 cfgRow1.Parent = cfgL
 
 local saveCfgBtn = Instance.new("TextButton")
-saveCfgBtn.Size = UDim2.new(0.485, 0, 1, 0)
+saveCfgBtn.Size = UDim2.new(0.315, 0, 1, 0)
 saveCfgBtn.Position = UDim2.new(0, 0, 0, 0)
 saveCfgBtn.BackgroundColor3 = Color3.fromRGB(24, 26, 31)
 saveCfgBtn.Text = "Save"
@@ -1732,9 +1755,22 @@ saveCfgBtn.Parent = cfgRow1
 Instance.new("UICorner", saveCfgBtn).CornerRadius = UDim.new(0, 6)
 table.insert(themedControls, saveCfgBtn)
 
+local reloadCfgBtn = Instance.new("TextButton")
+reloadCfgBtn.Size = UDim2.new(0.315, 0, 1, 0)
+reloadCfgBtn.Position = UDim2.new(0.3425, 0, 0, 0)
+reloadCfgBtn.BackgroundColor3 = Color3.fromRGB(24, 26, 31)
+reloadCfgBtn.Text = "Reload"
+reloadCfgBtn.TextColor3 = Color3.fromRGB(240, 243, 248)
+reloadCfgBtn.TextSize = 11
+reloadCfgBtn.Font = Enum.Font.GothamBold
+reloadCfgBtn.BorderSizePixel = 0
+reloadCfgBtn.Parent = cfgRow1
+Instance.new("UICorner", reloadCfgBtn).CornerRadius = UDim.new(0, 6)
+table.insert(themedControls, reloadCfgBtn)
+
 local delCfgBtn = Instance.new("TextButton")
-delCfgBtn.Size = UDim2.new(0.485, 0, 1, 0)
-delCfgBtn.Position = UDim2.new(0.515, 0, 0, 0)
+delCfgBtn.Size = UDim2.new(0.315, 0, 1, 0)
+delCfgBtn.Position = UDim2.new(0.685, 0, 0, 0)
 delCfgBtn.BackgroundColor3 = Color3.fromRGB(24, 26, 31)
 delCfgBtn.Text = "Delete"
 delCfgBtn.TextColor3 = Color3.fromRGB(240, 243, 248)
@@ -1777,7 +1813,7 @@ Instance.new("UICorner", resetCfgBtn).CornerRadius = UDim.new(0, 6)
 table.insert(themedControls, resetCfgBtn)
 
 local syncAutoLoad = addSwitch(cfgL, "Auto Load", nil, nil, function() return autoLoadState end, function(v)
-    autoLoadState = v
+    autoLoadState = v and true or false
     saveAutoFlag(autoLoadState, activeProfile)
 end)
 
@@ -1851,10 +1887,10 @@ table.insert(themedControls, impBtn)
 
 -- Changelogs Page
 local logLinesL = {
+    "v7.3 - Added Config Reload & clean UI without loader bars",
     "v7.2 - Added Minimize (—) and Close (X) top bar buttons",
     "v7.1 - Tactile soft black UI & Aveorà.fun title",
     "v7.1 - Custom logo in intro and top bar",
-    "v7.1 - Dedicated Settings tab for Themes & Keybinds",
 }
 for _, txt in ipairs(logLinesL) do
     local l = Instance.new("TextLabel")
@@ -1871,9 +1907,9 @@ for _, txt in ipairs(logLinesL) do
 end
 
 local logLinesR = {
+    "v7.1 - Dedicated Settings tab for Themes & Keybinds",
     "v7.0 - Aim Target Part set to Head & HumanoidRootPart",
     "v6.0 - Dark & Transparent function tabs",
-    "v5.0 - Falling stars intro & wider loader",
     "v4.0 - Per-account configs, export & auto load",
 }
 for _, txt in ipairs(logLinesR) do
@@ -1893,7 +1929,10 @@ end
 local selectedCfg = activeProfile
 
 local function refreshAllControls()
+    sanitizeCfg()
     fovBox.Text = tostring(Cfg.FOVPixels)
+    setFOVStyleMode(Cfg.FOVStyle)
+    syncChanceSlider()
     syncFovRgb()
     syncBoxRgb()
     syncChamsRgb1()
@@ -1928,6 +1967,8 @@ local function refreshConfigList()
                 if autoLoadState then saveAutoFlag(true, activeProfile) end
                 refreshAllControls()
                 cfgStatus.Text = "Loaded: " .. nm
+            else
+                cfgStatus.Text = "Failed to load: " .. nm
             end
             refreshConfigList()
         end)
@@ -1944,11 +1985,28 @@ saveCfgBtn.MouseButton1Click:Connect(function()
     refreshConfigList()
 end)
 
+reloadCfgBtn.MouseButton1Click:Connect(function()
+    local target = cleanId(cfgNameBox.Text ~= "" and cfgNameBox.Text or (selectedCfg ~= "" and selectedCfg or activeProfile))
+    if loadProfile(target) then
+        activeProfile = target
+        selectedCfg = target
+        cfgNameBox.Text = target
+        if autoLoadState then saveAutoFlag(true, target) end
+        refreshAllControls()
+        cfgStatus.Text = "Reloaded: " .. target
+    else
+        refreshConfigList()
+        cfgStatus.Text = "No saved file: " .. target
+    end
+    refreshConfigList()
+end)
+
 delCfgBtn.MouseButton1Click:Connect(function()
     local targetDel = cleanId(selectedCfg ~= "" and selectedCfg or cfgNameBox.Text)
     if deleteProfile(targetDel) then
         if activeProfile == targetDel then activeProfile = "default" end
         if selectedCfg == targetDel then selectedCfg = "default" end
+        if autoLoadState then saveAutoFlag(true, activeProfile) end
         cfgStatus.Text = "Deleted: " .. targetDel
     else
         cfgStatus.Text = "Not found: " .. targetDel
@@ -1957,7 +2015,8 @@ delCfgBtn.MouseButton1Click:Connect(function()
 end)
 
 renCfgBtn.MouseButton1Click:Connect(function()
-    local newName = renameProfile(selectedCfg ~= "" and selectedCfg or activeProfile, cfgNameBox.Text)
+    local oldTarget = cleanId(selectedCfg ~= "" and selectedCfg or activeProfile)
+    local newName = renameProfile(oldTarget, cfgNameBox.Text)
     activeProfile = newName
     selectedCfg = newName
     cfgNameBox.Text = newName
@@ -1973,6 +2032,7 @@ resetCfgBtn.MouseButton1Click:Connect(function()
 end)
 
 expBtn.MouseButton1Click:Connect(function()
+    sanitizeCfg()
     local enc = HttpService:JSONEncode(Cfg)
     jsonBox.Text = enc
     if type(setclipboard) == "function" then pcall(setclipboard, enc) end
@@ -1982,10 +2042,10 @@ end)
 impBtn.MouseButton1Click:Connect(function()
     local okJ, tbl = pcall(function() return HttpService:JSONDecode(jsonBox.Text) end)
     if okJ and type(tbl) == "table" then
+        Cfg = cloneData(DEFAULT_CFG)
         for k, v in pairs(tbl) do
             if DEFAULT_CFG[k] ~= nil then Cfg[k] = cloneData(v) end
         end
-        if not THEMES[Cfg.Theme] then Cfg.Theme = "Soft Black" end
         refreshAllControls()
         cfgStatus.Text = "Imported JSON"
     else
@@ -1994,6 +2054,7 @@ impBtn.MouseButton1Click:Connect(function()
 end)
 
 refreshConfigList()
+refreshAllControls()
 selectTab("Aim Silent")
 
 minBtn.MouseButton1Click:Connect(function()
@@ -2209,11 +2270,9 @@ table.insert(connections, RunService.RenderStepped:Connect(renderStep))
 
 task.spawn(function()
     local elapsed = 0
-    while elapsed < 5 do
+    while elapsed < 3.5 do
         elapsed += RunService.RenderStepped:Wait()
-        local pct = math.clamp(elapsed / 5, 0, 1)
-        loaderBarFill.Size = UDim2.new(pct, 0, 1, 0)
-        subLoadLbl.Text = string.format("Loading interface... %d%%", math.floor(pct * 100))
+        subLoadLbl.Text = "Loading interface..."
     end
     introOverlay.Visible = false
     window.Visible = true
